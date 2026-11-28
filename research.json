@@ -128,7 +128,7 @@
     },
     {
       "id": "ti",
-      "title": "True Intelligence",
+      "title": "Wearable Measurement and Formal Verification",
       "accent": "green",
       "subtitle": "DIY-TI-001",
       "description": "Pinned repository records source hash/size and finite exact checks for TI-02,03,04,05,09,12,13,14. Candidate Lean infrastructure present; checked execution evidence requires reconciliation. No physical validation.",

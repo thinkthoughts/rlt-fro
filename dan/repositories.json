@@ -147,7 +147,7 @@
     "repository": "https://github.com/thinkthoughts/rlt-fns",
     "links": [
       {
-        "label": "DIY pilot",
+        "label": "DIY research record",
         "url": "https://immunesystem.now/pilots/FNS-003/"
       },
       {
@@ -163,14 +163,14 @@
   },
   {
     "id": "rlt-ti",
-    "title": "True Intelligence",
+    "title": "Wearable Measurement and Formal Verification",
     "group": "Internal",
     "status": "finite checks recorded; formal and experimental acceptance pending",
     "summary": "Pinned repository records source hash/size and finite exact checks for TI-02,03,04,05,09,12,13,14. Candidate Lean infrastructure present; checked execution evidence requires reconciliation. No physical validation.",
     "repository": "https://github.com/thinkthoughts/rlt-ti",
     "links": [
       {
-        "label": "DIY pilot",
+        "label": "DIY research record",
         "url": "https://immunesystem.now/pilots/TI-001/"
       },
       {
