@@ -6,6 +6,25 @@
   },
   "entries": [
     {
+      "id": "mut",
+      "title": "Mutation-Guided Verification Test Development",
+      "accent": "green",
+      "subtitle": "RLT-MUT-001",
+      "description": "Fixed 56-guard population: 24, 66 and 77 component tests detected 6, 46 and 56 mutations respectively. Three original records and 168 classifications passed the operator-run comparative checker.",
+      "url": "/RLT-MUT-001/",
+      "status": "Operator-reported VPS execution and comparative record verification passed; independent reproduction pending; DIY release HOLD.",
+      "repositories": [
+        {
+          "name": "Pinned research report",
+          "url": "https://github.com/thinkthoughts/rlt-diy/blob/d2aa93a837224b468d94e3eaecb6507a923bccf8/research/diy-ver-015g/RLT-MUT-001.md"
+        },
+        {
+          "name": "Comparative checker and register",
+          "url": "https://github.com/thinkthoughts/rlt-diy/tree/d2aa93a837224b468d94e3eaecb6507a923bccf8/research/diy-ver-015g"
+        }
+      ]
+    },
+    {
       "id": "cworthy",
       "title": "[C]Worthy",
       "accent": "green",
