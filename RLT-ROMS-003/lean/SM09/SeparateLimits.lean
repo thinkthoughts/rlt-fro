@@ -56,13 +56,13 @@ theorem surfaceNorm_continuousAt_zero (s : ℝ) :
       simpa using normalizedSinh_continuousAt_zero
     have hi : ContinuousAt (fun a : ℝ => a * s / 2) 0 := by
       exact (continuousAt_id.mul continuousAt_const).div_const 2
-    exact hc.comp hi
+    exact ContinuousAt.comp (f := fun a : ℝ => a * s / 2) (x := (0 : ℝ)) hc hi
   have h2 : ContinuousAt (fun a : ℝ => normalizedSinh (a / 2)) 0 := by
     have hc : ContinuousAt normalizedSinh ((fun a : ℝ => a / 2) 0) := by
       simpa using normalizedSinh_continuousAt_zero
     have hi : ContinuousAt (fun a : ℝ => a / 2) 0 := by
       exact continuousAt_id.div_const 2
-    exact hc.comp hi
+    exact ContinuousAt.comp (f := fun a : ℝ => a / 2) (x := (0 : ℝ)) hc hi
   unfold surfaceNorm
   exact (((continuousAt_const.mul h1).div h2 (by simp)).pow 2).neg
 
@@ -73,7 +73,7 @@ theorem bottomNorm_continuousAt_zero (u : ℝ) :
       simpa using normalizedExpm1_continuousAt_zero
     have hi : ContinuousAt (fun b : ℝ => b * u) 0 :=
       continuousAt_id.mul continuousAt_const
-    exact hc.comp hi
+    exact ContinuousAt.comp (f := fun b : ℝ => b * u) (x := (0 : ℝ)) hc hi
   have h2 : ContinuousAt (fun b : ℝ => normalizedExpm1 (-b)) 0 := by
     have hc : ContinuousAt normalizedExpm1 ((fun b : ℝ => -b) 0) := by
       simpa using normalizedExpm1_continuousAt_zero
