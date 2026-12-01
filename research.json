@@ -10,9 +10,9 @@
       "title": "Reproducible numerical verification — SM09",
       "accent": "green",
       "subtitle": "RLT-ROMS-002",
-      "description": "GNU Fortran 13.3.0: 116,756 evaluations; each baseline had 6,868 nonfinite outputs, each candidate zero. Candidate maximum absolute error 9.686e-16 against an 80-digit reference. Saved harness replay pending; exact scientific benchmark remains FAIL.",
+      "description": "GNU Fortran 13.3.0: 116,756 evaluations; each baseline had 6,868 nonfinite outputs, each candidate zero. Candidate maximum absolute error 9.686e-16 against an 80-digit reference. Operator replay PASS (15/15 evidence checksums); exact scientific benchmark remains FAIL.",
       "url": "/RLT-ROMS-002/",
-      "status": "Historical operator-reported numerical PASS; saved harness replay pending; exact scientific benchmark FAIL.",
+      "status": "Operator historical experiment and saved harness replay PASS; 15/15 evidence checksums verified; independent reproduction pending; exact scientific benchmark FAIL.",
       "repositories": [
         {
           "name": "Reproduction harness",
