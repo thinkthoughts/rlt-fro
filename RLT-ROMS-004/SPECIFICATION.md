@@ -1,6 +1,6 @@
 # RLT-ROMS-004 — Mathematical-to-implementation correspondence
 
-Initial restricted correspondence checker (004a); replay pending. December 1, 2026.
+Historical initial restricted correspondence checker (004a); operator replay passed, subsequently challenged by 004b. December 1, 2026.
 
 ## Registered mapping
 
@@ -38,4 +38,4 @@ python3 /var/www/rlt-fro/RLT-ROMS-004/check_correspondence.py \
 (cd "$HOME/rlt-research/roms004a-replay-001" && sha256sum -c SHA256SUMS)
 ```
 
-The checker is newly authored; operator replay and independent review are pending. RLT-ROMS-003 real-valued proof replay PASS and RLT-ROMS-002 numerical replay PASS are separate results. Integration-001 exact benchmark FAIL remains unchanged. No new upstream PR or physical validation is implied.
+The initial checker replay passed but 004b identified 16 policy mismatches. See [CONSOLIDATED-004f.md](CONSOLIDATED-004f.md) for subsequent repaired checker, context experiments and their scope. Independent review remains pending. RLT-ROMS-003 real-valued proof replay PASS and RLT-ROMS-002 numerical replay PASS are separate results. Integration-001 exact benchmark FAIL remains unchanged. No new upstream PR or physical validation is implied.
