@@ -1,6 +1,6 @@
 # RLT-ROMS-003 — SM09 mathematical specification
 
-Status: initial specification and informal derivations; no Lean proof has been checked. December 1, 2026.
+Status: all six registered propositions kernel-verified; operator replay PASS. December 1, 2026. See [replay report](REPLAY-REPORT.md).
 
 ## Scope and source identity
 
@@ -25,12 +25,12 @@ Define expm1(x)=exp(x)-1 mathematically, not as a statement about the C library 
 
 | ID | Exact intended claim | Status |
 |---|---|---|
-| SM09-01 | For every real x, cosh(x)-1=2*sinh(x/2)^2. | Informal derivation |
-| SM09-02 | C_old(s,a,b)=C_new(s,a,b) on registered domain. | Informal derivation |
-| SM09-03 | C_new(-1,a,b)=-1 and C_new(0,a,b)=0. | Informal derivation |
-| SM09-04 | -1 <= C_new(s,a,b) <= 0. | Informal derivation |
-| SM09-05 | If -1 <= s1 <= s2 <= 0 then C_new(s1,a,b) <= C_new(s2,a,b). | Informal derivation |
-| SM09-06 | For fixed admissible s,b, right limit as a tends to 0 is C_new(s,0,b); for fixed admissible s,a, right limit as b tends to 0 is C_new(s,a,0); joint right limit as (a,b) tends to (0,0) is -s^2. | Informal derivation |
+| SM09-01 | For every real x, cosh(x)-1=2*sinh(x/2)^2. | Kernel-verified; operator replay PASS |
+| SM09-02 | C_old(s,a,b)=C_new(s,a,b) on registered domain. | Kernel-verified; operator replay PASS |
+| SM09-03 | C_new(-1,a,b)=-1 and C_new(0,a,b)=0. | Kernel-verified; operator replay PASS |
+| SM09-04 | -1 <= C_new(s,a,b) <= 0. | Kernel-verified; operator replay PASS |
+| SM09-05 | If -1 <= s1 <= s2 <= 0 then C_new(s1,a,b) <= C_new(s2,a,b). | Kernel-verified; operator replay PASS |
+| SM09-06 | For fixed admissible s,b, right limit as a tends to 0 is C_new(s,0,b); for fixed admissible s,a, right limit as b tends to 0 is C_new(s,a,0); joint right limit as (a,b) tends to (0,0) is -s^2. | Kernel-verified; operator replay PASS |
 
 ## Derivations (not kernel certificates)
 
@@ -46,9 +46,9 @@ Define expm1(x)=exp(x)-1 mathematically, not as a statement about the C library 
 
 06. Define normalized functions H(x)=sinh(x)/x and E(x)=(exp(x)-1)/x for x!=0, extended by 1 at zero. Their continuity at zero follows from the derivatives of sinh and exp at zero. For a>0 the surface ratio rewrites as s*H(a*s/2)/H(a/2), including s=0 by the extension. For b>0, B(u,b)=u*E(b*u)/E(-b), including u=0. These expressions also equal the zero branches. For fixed s, continuity of these normalized expressions near a=b=0, with denominators tending to 1, yields the separate and joint limits; for the surface limit at a fixed positive b use continuity of B in u. No claim about uniform convergence or arbitrary finite-precision inputs is made.
 
-## Lean roadmap
+## Lean proof roadmap (historical)
 
-Pin Lean and mathlib revisions in a separate research project before claiming a build. Define the real-valued piecewise expressions and expm1 explicitly. Prove 01 and denominator positivity first, then 02, endpoints, bounds and monotonicity. For 06 register normalized functions and prove their continuous extensions using derivative/limit lemmas, then prove the separate right limits and joint limit on the nonnegative quadrant. Record exact theorem types, proof dependencies, axiom inspection, source correspondence and clean replay. No sorry, admit or new axioms as substitutes for proof. Library lemma names and formal statements have not yet been compiled. Do not treat numerical evidence as a proof or real identities as floating-point equivalence.
+Pin Lean and mathlib revisions in a separate research project before claiming a build. Define the real-valued piecewise expressions and expm1 explicitly. Prove 01 and denominator positivity first, then 02, endpoints, bounds and monotonicity. For 06 register normalized functions and prove their continuous extensions using derivative/limit lemmas, then prove the separate right limits and joint limit on the nonnegative quadrant. Record exact theorem types, proof dependencies, axiom inspection, source correspondence and clean replay. No sorry, admit or new axioms as substitutes for proof. This roadmap has been executed for all six claims in the pinned Lean project; see the replay report. Do not treat numerical evidence as a proof or real identities as floating-point equivalence.
 
 ## Acceptance boundary
 

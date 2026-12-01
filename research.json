@@ -10,13 +10,21 @@
       "title": "SM09 mathematical specification",
       "accent": "green",
       "subtitle": "RLT-ROMS-003",
-      "description": "Six registered real-analysis obligations for SM09 stretching: identity, equivalence, endpoints, bounds, monotonicity and zero-parameter limits. Mathematical derivations recorded; Lean kernel verification pending. Independent of upstream acceptance.",
+      "description": "All six SM09 real-analysis obligations proved in Lean 4.19.0. Operator replay PASS: fourteen axiom inspections, nine dependency identities and eight evidence checksums. Independent reproduction pending; UR-2 exact scientific benchmark remains FAIL.",
       "url": "/RLT-ROMS-003/",
-      "status": "Six obligations registered with informal derivations; Lean verification pending; scientific acceptance remains open.",
+      "status": "6/6 Lean proofs; operator replay PASS, 14/14 axiom inspections, 9/9 dependency identities, 8/8 evidence checksums. Independent reproduction pending.",
       "repositories": [
         {
           "name": "Mathematical specification",
           "url": "https://github.com/thinkthoughts/rlt-fro/blob/main/RLT-ROMS-003/SPECIFICATION.md"
+        },
+        {
+          "name": "Pinned Lean proofs",
+          "url": "https://github.com/thinkthoughts/rlt-fro/tree/02c0b31e5918191f7e6c7149561275ab59144689/RLT-ROMS-003/lean"
+        },
+        {
+          "name": "Pinned replay procedure",
+          "url": "https://github.com/thinkthoughts/rlt-fro/tree/8e4772fd5cabac85c3b91adf4d6af2a4b99129d0/RLT-ROMS-003/lean"
         }
       ]
     },
