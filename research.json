@@ -6,6 +6,21 @@
   },
   "entries": [
     {
+      "id": "roms002",
+      "title": "Reproducible numerical verification — SM09",
+      "accent": "green",
+      "subtitle": "RLT-ROMS-002",
+      "description": "GNU Fortran 13.3.0: 116,756 evaluations; each baseline had 6,868 nonfinite outputs, each candidate zero. Candidate maximum absolute error 9.686e-16 against an 80-digit reference. Saved harness replay pending; exact scientific benchmark remains FAIL.",
+      "url": "/RLT-ROMS-002/",
+      "status": "Historical operator-reported numerical PASS; saved harness replay pending; exact scientific benchmark FAIL.",
+      "repositories": [
+        {
+          "name": "Reproduction harness",
+          "url": "https://github.com/thinkthoughts/rlt-fro/tree/main/RLT-ROMS-002"
+        }
+      ]
+    },
+    {
       "id": "roms",
       "title": "UCLA-ROMS — numerical stability and scientific software verification",
       "accent": "green",
