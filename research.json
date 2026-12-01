@@ -6,6 +6,21 @@
   },
   "entries": [
     {
+      "id": "roms004",
+      "title": "Mathematical-to-implementation correspondence",
+      "accent": "green",
+      "subtitle": "RLT-ROMS-004",
+      "description": "Restricted SM09 source correspondence checker: four pinned Fortran functions, Lean definition identity, branch and binding checks, 39 registered negative mutations and four positive controls. Initial implementation; replay pending.",
+      "url": "/RLT-ROMS-004/",
+      "status": "Initial restricted checker; operator replay and independent review pending.",
+      "repositories": [
+        {
+          "name": "Specification and checker",
+          "url": "https://github.com/thinkthoughts/rlt-fro/tree/main/RLT-ROMS-004"
+        }
+      ]
+    },
+    {
       "id": "roms003",
       "title": "SM09 mathematical specification",
       "accent": "green",
