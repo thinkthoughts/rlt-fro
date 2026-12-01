@@ -52,13 +52,17 @@ for label in baseline candidate; do
   # Replicate only the example's source staging, not the full simulation.
   cd "$ROMS_ROOT/Examples/Rivers_ana/code_check"
   mkdir -p Compile
-  cp -p ../*.h . 2>/dev/null || :
+  for header in ../*.h; do
+    if [ -f "$header" ]; then cp -p "$header" .; fi
+  done
   cp -p ../cppdefs.opt ../param.opt .
   cp -p "$ROMS_ROOT/Examples/code_check/diag.opt" .
   cp -p "$ROMS_ROOT/Examples/Makefile" .
   rsync -a "$ROMS_ROOT"/src/*.F "$ROMS_ROOT"/src/*.h "$ROMS_ROOT"/src/*.opt Compile/
   rsync -a "$ROMS_ROOT"/src/Makefile "$ROMS_ROOT"/src/Makedefs.inc "$ROMS_ROOT"/src/Make.depend Compile/
-  cp -p ./*.h ./*.opt Compile/ 2>/dev/null || :
+  for input in ./*.h ./*.opt; do
+    if [ -f "$input" ]; then cp -p "$input" Compile/; fi
+  done
   cd Compile
   rm -f set_scoord.f
   make --trace "${args[@]}" set_scoord.f > "$dst/model-make.log" 2>&1
@@ -99,11 +103,28 @@ def main():
         with archive.open("wb") as f:
             subprocess.run(["git","-C",str(a.roms.resolve()),"archive","--format=tar",commit],stdout=f,check=True)
         with tarfile.open(archive) as t:
-            # Reject archive links and special files; allow only in-tree regular files/directories.
-            for member in t.getmembers():
-                require(member.isfile() or member.isdir(),"Unsupported archive member: "+member.name)
+            # Omit symlinks outside the leaf experiment rather than dereference them.
+            # None is needed by the registered source staging.
+            members = t.getmembers()
+            regular = []
+            omitted = []
+            for member in members:
                 require((tree/member.name).resolve().is_relative_to(tree),"Unsafe archive path")
-            t.extractall(tree)
+                if member.issym():
+                    require(not Path(member.linkname).is_absolute(),"Absolute symlink target")
+                    require((tree/member.name).parent.joinpath(member.linkname).resolve().is_relative_to(tree),
+                            "Escaping symlink target")
+                    require(not member.name.startswith(("src/","Tools-Roms/","ci/")),
+                            "Unexpected symlink in build input: "+member.name)
+                    require(checker.git(a.roms,"show",commit+":"+member.name)==member.linkname.encode(),
+                            "Symlink identity mismatch")
+                    omitted.append({"path":member.name,"target":member.linkname})
+                else:
+                    require(member.isfile() or member.isdir(),"Unsupported archive member: "+member.name)
+                    regular.append(member)
+            t.extractall(tree,members=regular)
+            (out/(label+"-omitted-links.json")).write_text(json.dumps(omitted,indent=2)+"\n")
+            print(label,"omitted registered-tree symlinks:",len(omitted),flush=True)
         archive.unlink()
         for path,blob in CONFIG.items():
             data=(tree/path).read_bytes()
@@ -146,12 +167,12 @@ def main():
                     reason=str(e)
             rows.append({"revision":label,"target":name+".f","count":count,"accepted":accepted,"reason":reason,"sha256":checker.sha(generated)})
             print(label,name,"ACCEPT" if accepted else "REJECT",reason,flush=True)
-    report={"schema":"RLT-ROMS-004e-1","status":"PASS_REGISTERED_MAKE_TARGETS" if all(r["accepted"] for r in rows) and len(rows)==4 else "HOLD","rows":rows,"compiler_evidence":probe,"image":context.IMAGE,"full_make_replay":False,"full_compilation":False,"scope":"Actual CI leaf Makefile preprocessing targets; explicitly staged Rivers_ana context; no simulation"}
+    report={"schema":"RLT-ROMS-004e-1a","status":"PASS_REGISTERED_MAKE_TARGETS" if all(r["accepted"] for r in rows) and len(rows)==4 else "HOLD","rows":rows,"compiler_evidence":probe,"image":context.IMAGE,"full_make_replay":False,"full_compilation":False,"scope":"Actual CI leaf Makefile preprocessing targets; explicitly staged Rivers_ana context; no simulation"}
     (out/"assessment.json").write_text(json.dumps(report,indent=2)+"\n")
-    # Preserve the entire staged tree as well as selected evidence.
+    # Preserve the staged regular-file tree as well as selected evidence.
     files=sorted(f for f in out.rglob("*") if f.is_file())
     (out/"SHA256SUMS").write_text("".join(checker.sha(f.read_bytes())+"  "+str(f.relative_to(out))+"\n" for f in files))
-    print("RLT-ROMS-004e-1:",report["status"],"—",sum(r["accepted"] for r in rows),"/ 4 Makefile targets",flush=True)
+    print("RLT-ROMS-004e-1a:",report["status"],"—",sum(r["accepted"] for r in rows),"/ 4 Makefile targets",flush=True)
     sys.exit(0 if report["status"]=="PASS_REGISTERED_MAKE_TARGETS" else 3)
 
 if __name__=="__main__":
