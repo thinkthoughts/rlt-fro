@@ -6,6 +6,21 @@
   },
   "entries": [
     {
+      "id": "roms003",
+      "title": "SM09 mathematical specification",
+      "accent": "green",
+      "subtitle": "RLT-ROMS-003",
+      "description": "Six registered real-analysis obligations for SM09 stretching: identity, equivalence, endpoints, bounds, monotonicity and zero-parameter limits. Mathematical derivations recorded; Lean kernel verification pending. Independent of upstream acceptance.",
+      "url": "/RLT-ROMS-003/",
+      "status": "Six obligations registered with informal derivations; Lean verification pending; scientific acceptance remains open.",
+      "repositories": [
+        {
+          "name": "Mathematical specification",
+          "url": "https://github.com/thinkthoughts/rlt-fro/blob/main/RLT-ROMS-003/SPECIFICATION.md"
+        }
+      ]
+    },
+    {
       "id": "roms002",
       "title": "Reproducible numerical verification — SM09",
       "accent": "green",
