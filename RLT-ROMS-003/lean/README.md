@@ -1,19 +1,14 @@
-# RLT-ROMS-003a — Lean statement registration
+# RLT-ROMS-003e — Formal verification replay
 
-Initial project scaffold. No compilation or theorem proof has yet been verified.
+The operator reported a successful build of proof commit 02c0b31e5918191f7e6c7149561275ab59144689, six proved claims, fourteen accepted axiom reports and unchanged registered statements/configuration. The saved replay procedure is new and has not yet been executed.
 
-Lean v4.19.0 and mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b (v4.19.0) were selected as a fixed, matching release pair, not as the latest release. The dependency manifest is adapted from that mathlib revision's lockfile with inherited dependencies. Its Lake compatibility and exact checkout identities must be checked on first replay.
-
-Use an existing trusted elan installation. From this directory:
+Run on a trusted Linux host with Python 3.10+, Git, elan and network access:
 
 ```bash
-lean --version
-lake --version
-lake exe cache get
-lake build
-git diff --exit-code -- lake-manifest.json lean-toolchain lakefile.toml
+python3 verify.py "$HOME/rlt-research/roms003e-replay-001"
+(cd "$HOME/rlt-research/roms003e-replay-001" && sha256sum -c SHA256SUMS)
 ```
 
-Do not run lake update before the first replay; that could alter dependency identities. Cache retrieval may require significant disk and network resources. If unavailable, report the blocker; do not silently change pins.
+The output directory must be new and outside the source repository. A new project is extracted from the pinned proof commit; no existing .lake build is reused. Mathlib's published cache is retrieved and trusted (not a source rebuild of the entire dependency closure). The script checks nine dependency revisions and tracked cleanliness, compares the five original registered files byte-for-byte, compiles the local proof modules and separately elaborates Audit.lean against all six registered claims. It requires exactly fourteen named axiom reports with no axiom outside the permitted set. It checks source hashes and dependency identities again before writing certificate.json and a local evidence checksum manifest. The certificate is an operator-generated replay record, not a signature or standalone proof object. The SHA256SUMS file covers the top-level evidence files; project source hashes are in the certificate. The verifier and audit are themselves trusted inputs; retain the repository revision when sharing results.
 
-SM09/Definitions.lean registers both surface expressions and both bottom expressions, including expm1 as a mathematical definition. SM09/Claims.lean registers six propositions corresponding to SPECIFICATION.md. The joint limit uses the nonnegative quadrant, including its axes. A successful build would certify elaboration only, not truth of the six propositions. No sorry, admit, or custom axioms have been introduced. Proof development and exact statement/axiom audit follow a successful build.
+No change to the scientific benchmark verdict or physical validation follows from this proof replay. Independent reproduction and a full dependency-source rebuild remain separate obligations. Do not run lake update or silently change pins.
