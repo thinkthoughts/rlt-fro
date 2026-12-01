@@ -6,6 +6,29 @@
   },
   "entries": [
     {
+      "id": "roms",
+      "title": "UCLA-ROMS — numerical stability and scientific software verification",
+      "accent": "green",
+      "subtitle": "RLT-ROMS-001",
+      "description": "UCLA-ROMS PR #112 submitted after a reproduced GNU compilation failure was corrected and Rivers_ana passed unchanged. Combined SM09 correction executed, but exact diagnostic equality failed; all four aggregate differences were within three ULPs.",
+      "url": "/RLT-ROMS-001/",
+      "status": "Operator-reported UR-3 Rivers_ana PASS; PR #112 submitted; combined exact benchmark FAIL; independent reproduction and review pending.",
+      "repositories": [
+        {
+          "name": "Upstream PR #112",
+          "url": "https://github.com/CESR-lab/ucla-roms/pull/112"
+        },
+        {
+          "name": "UR-2",
+          "url": "https://github.com/thinkthoughts/ucla-roms/tree/rlt-ucla/ur-002"
+        },
+        {
+          "name": "Integration-001",
+          "url": "https://github.com/thinkthoughts/ucla-roms/tree/rlt-ucla/integration-001"
+        }
+      ]
+    },
+    {
       "id": "mut",
       "title": "Mutation-Guided Verification Test Development",
       "accent": "green",
