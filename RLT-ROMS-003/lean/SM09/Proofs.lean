@@ -22,7 +22,7 @@ private theorem surface_eq (s a : ℝ) :
     have hd := prove01 a
     have hz := sinh_half_ne ha
     rw [show 1 - Real.cosh (a * s) = - (2 * Real.sinh (a * s / 2) ^ 2) by linarith, hd]
-    field_simp
+    field_simp <;> ring
   · rfl
 
 private theorem bottom_eq (u b : ℝ) :
