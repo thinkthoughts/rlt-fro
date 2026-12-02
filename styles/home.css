@@ -100,3 +100,7 @@
 .home .section .project a{color:var(--accent2)}
 .home .milestone .eyebrow{color:var(--warm)}
 @media(max-width:720px){.home .shell,.home .header .shell{width:min(100% - 30px,1090px)}.home .hero{padding:49px 0}.home .section{padding-top:48px}}
+
+/* Current research first; preserved examples remain available below. */
+.home .hero{padding:42px 0 38px}.home .hero h1{font-size:clamp(2.5rem,5vw,4.2rem)}.home #current{padding-top:32px}.home .contribution-head{margin-top:28px}.home .quick-links{display:flex;flex-wrap:wrap;gap:6px 14px}.home .archive-details{margin:0 0 18px;border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--paper)}.home .archive-details summary{cursor:pointer;font-weight:650;color:var(--text)}.home .archive-details[open] summary{margin-bottom:16px}.home .archive-details .audit{box-shadow:none}.home .section{padding-bottom:28px}.home .project{min-height:0}.home .navlinks{gap:14px}
+@media(max-width:720px){.home .hero{padding:34px 0}.home #current{padding-top:25px}.home .section{padding-bottom:22px}.home .archive-details{padding:12px}}

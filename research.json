@@ -6,6 +6,68 @@
   },
   "entries": [
     {
+      "id": "cworthy",
+      "title": "[C]Worthy",
+      "accent": "green",
+      "subtitle": "Formalization and verification in ocean carbon science",
+      "description": "Independent verification research for open-source ocean modeling and marine carbon dioxide removal infrastructure.",
+      "url": "https://carbondioxide.now/cworthy",
+      "status": "Independent research: UCLA-ROMS PRs #112 and #113 submitted; RLT-ROMS-004i consolidated verification record published. UR-2 exact benchmark FAIL; maintainer guidance and independent reproduction pending. Earlier C-Star and ROMS-Tools CI findings remain open.",
+      "repositories": [
+        {
+          "name": "UCLA-ROMS",
+          "url": "https://github.com/thinkthoughts/ucla-roms"
+        },
+        {
+          "name": "ROMS-Tools",
+          "url": "https://github.com/thinkthoughts/roms-tools"
+        },
+        {
+          "name": "C-Star",
+          "url": "https://github.com/thinkthoughts/C-Star"
+        },
+        {
+          "name": "ROMS research and maintainer review",
+          "url": "https://rlt-fro.now/RLT-ROMS-004/"
+        }
+      ]
+    },
+    {
+      "id": "roms",
+      "title": "UCLA-ROMS — numerical stability and scientific software verification",
+      "accent": "green",
+      "subtitle": "RLT-ROMS-001",
+      "description": "UCLA-ROMS PRs #112 and #113 submitted. UR-4 regression harness replay: 6/6 PASS; reproduced compilation failure exits 2; UR-3 + UR-4 passes unchanged Rivers_ana (exit 0). UR-2 + UR-3 fails exact diagnostic equality; aggregate differences are within three ULPs.",
+      "url": "/RLT-ROMS-001/",
+      "status": "PRs #112 and #113 submitted; operator-reported UR-4 saved harness 6/6 PASS, failure propagation PASS and Integration-002 exact Rivers_ana PASS; Integration-001 exact benchmark FAIL. Independent replay and upstream review pending.",
+      "repositories": [
+        {
+          "name": "Upstream PR #112",
+          "url": "https://github.com/CESR-lab/ucla-roms/pull/112"
+        },
+        {
+          "name": "UR-2",
+          "url": "https://github.com/thinkthoughts/ucla-roms/tree/rlt-ucla/ur-002"
+        },
+        {
+          "name": "Integration-001",
+          "url": "https://github.com/thinkthoughts/ucla-roms/tree/rlt-ucla/integration-001"
+        },
+        {
+          "name": "UR-4",
+          "url": "https://github.com/thinkthoughts/ucla-roms/tree/rlt-ucla/ur-004"
+        },
+        {
+          "name": "Integration-002",
+          "url": "https://github.com/thinkthoughts/ucla-roms/tree/rlt-ucla/integration-002"
+        },
+        {
+          "name": "Upstream PR #113",
+          "url": "https://github.com/CESR-lab/ucla-roms/pull/113"
+        }
+      ]
+    },
+    {
       "id": "roms004",
       "title": "Mathematical-to-implementation correspondence",
       "accent": "green",
@@ -67,41 +129,6 @@
       ]
     },
     {
-      "id": "roms",
-      "title": "UCLA-ROMS — numerical stability and scientific software verification",
-      "accent": "green",
-      "subtitle": "RLT-ROMS-001",
-      "description": "UCLA-ROMS PRs #112 and #113 submitted. UR-4 regression harness replay: 6/6 PASS; reproduced compilation failure exits 2; UR-3 + UR-4 passes unchanged Rivers_ana (exit 0). UR-2 + UR-3 fails exact diagnostic equality; aggregate differences are within three ULPs.",
-      "url": "/RLT-ROMS-001/",
-      "status": "PRs #112 and #113 submitted; operator-reported UR-4 saved harness 6/6 PASS, failure propagation PASS and Integration-002 exact Rivers_ana PASS; Integration-001 exact benchmark FAIL. Independent replay and upstream review pending.",
-      "repositories": [
-        {
-          "name": "Upstream PR #112",
-          "url": "https://github.com/CESR-lab/ucla-roms/pull/112"
-        },
-        {
-          "name": "UR-2",
-          "url": "https://github.com/thinkthoughts/ucla-roms/tree/rlt-ucla/ur-002"
-        },
-        {
-          "name": "Integration-001",
-          "url": "https://github.com/thinkthoughts/ucla-roms/tree/rlt-ucla/integration-001"
-        },
-        {
-          "name": "UR-4",
-          "url": "https://github.com/thinkthoughts/ucla-roms/tree/rlt-ucla/ur-004"
-        },
-        {
-          "name": "Integration-002",
-          "url": "https://github.com/thinkthoughts/ucla-roms/tree/rlt-ucla/integration-002"
-        },
-        {
-          "name": "Upstream PR #113",
-          "url": "https://github.com/CESR-lab/ucla-roms/pull/113"
-        }
-      ]
-    },
-    {
       "id": "mut",
       "title": "Mutation-Guided Verification Test Development",
       "accent": "green",
@@ -117,29 +144,6 @@
         {
           "name": "Comparative checker and register",
           "url": "https://github.com/thinkthoughts/rlt-diy/tree/d2aa93a837224b468d94e3eaecb6507a923bccf8/research/diy-ver-015g"
-        }
-      ]
-    },
-    {
-      "id": "cworthy",
-      "title": "[C]Worthy",
-      "accent": "green",
-      "subtitle": "Formalization and verification in ocean carbon science",
-      "description": "Independent verification research for open-source ocean modeling and marine carbon dioxide removal infrastructure.",
-      "url": "https://carbondioxide.now/cworthy",
-      "status": "C-Star CI-011 integration passed; macOS unit job cancelled. ROMS-Tools five correction runs share two failed jobs each. UCLA-ROMS CI-010 workflow succeeded with three skipped jobs; later fix untested in retrieved records. Scientific acceptance open.",
-      "repositories": [
-        {
-          "name": "UCLA-ROMS",
-          "url": "https://github.com/thinkthoughts/ucla-roms"
-        },
-        {
-          "name": "ROMS-Tools",
-          "url": "https://github.com/thinkthoughts/roms-tools"
-        },
-        {
-          "name": "C-Star",
-          "url": "https://github.com/thinkthoughts/C-Star"
         }
       ]
     },
@@ -192,6 +196,21 @@
       ]
     },
     {
+      "id": "rh",
+      "title": "Riemann Hypothesis — independent verification",
+      "accent": "green",
+      "subtitle": "RLT-RH-001",
+      "description": "Statement fidelity, source identity and independent verification of proof artifacts.",
+      "url": "/RLT-RH-001/",
+      "status": "Community edition and comparator policy inspected; independent comparison and replay pending.",
+      "repositories": [
+        {
+          "name": "RH research fork",
+          "url": "https://github.com/thinkthoughts/riemann-hypothesis-rlt"
+        }
+      ]
+    },
+    {
       "id": "geo",
       "title": "Surface intersections and singularities",
       "accent": "green",
@@ -212,17 +231,21 @@
       "repositories": []
     },
     {
-      "id": "rh",
-      "title": "Riemann Hypothesis — independent verification",
+      "id": "rlt",
+      "title": "Reading Level Test",
       "accent": "green",
-      "subtitle": "RLT-RH-001",
-      "description": "Statement fidelity, source identity and independent verification of proof artifacts.",
-      "url": "/RLT-RH-001/",
-      "status": "Community edition and comparator policy inspected; independent comparison and replay pending.",
+      "subtitle": "Independent proof checker and registered definitions",
+      "description": "RLT-PROVER-002 release audit records 387 tests, 126 accepted discovery theorems and seven unconditional ROBINSON-Q certificates, with selected Lean correspondence and fresh kernel replay. RLT-DEF-001a audit records independent PASS WITH NON-BLOCKING NOTES, with H1 repaired and follow-ups documented. Counts apply to audited milestones, not a fresh test of current main.",
+      "url": "https://github.com/thinkthoughts/rlt",
+      "status": "Audited release milestones; current HEAD not replayed here.",
       "repositories": [
         {
-          "name": "RH research fork",
-          "url": "https://github.com/thinkthoughts/riemann-hypothesis-rlt"
+          "name": "RLT",
+          "url": "https://github.com/thinkthoughts/rlt"
+        },
+        {
+          "name": "Release audit",
+          "url": "https://github.com/thinkthoughts/rlt/blob/58f1d40b3e07fb0e2681e5208da319a1f388a7ce/docs/RLT-PROVER-002-AUDIT.md"
         }
       ]
     },
@@ -253,25 +276,6 @@
         {
           "name": "RLT-TI",
           "url": "https://github.com/thinkthoughts/rlt-ti"
-        }
-      ]
-    },
-    {
-      "id": "rlt",
-      "title": "Reading Level Test",
-      "accent": "green",
-      "subtitle": "Independent proof checker and registered definitions",
-      "description": "RLT-PROVER-002 release audit records 387 tests, 126 accepted discovery theorems and seven unconditional ROBINSON-Q certificates, with selected Lean correspondence and fresh kernel replay. RLT-DEF-001a audit records independent PASS WITH NON-BLOCKING NOTES, with H1 repaired and follow-ups documented. Counts apply to audited milestones, not a fresh test of current main.",
-      "url": "https://github.com/thinkthoughts/rlt",
-      "status": "Audited release milestones; current HEAD not replayed here.",
-      "repositories": [
-        {
-          "name": "RLT",
-          "url": "https://github.com/thinkthoughts/rlt"
-        },
-        {
-          "name": "Release audit",
-          "url": "https://github.com/thinkthoughts/rlt/blob/58f1d40b3e07fb0e2681e5208da319a1f388a7ce/docs/RLT-PROVER-002-AUDIT.md"
         }
       ]
     }
