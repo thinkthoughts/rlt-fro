@@ -131,14 +131,14 @@
       "id": "RLT-CSTAR-002",
       "repository": "CWorthy-ocean/C-Star",
       "title": "Refuse non-divisible ROMS time-step windows and validate generated configurations",
-      "commit": "5591327a9da6522eaf153a47f54ed0ac1e8528bc",
+      "commit": "e6542de465f486b799557baa7c7c6055ae5f9c61",
       "pr": null,
       "status": "In progress",
       "github_state": null,
       "draft": null,
-      "verification": "Narrow runtime-only implementation independently audited PASS at c03532c7785ca21297fc2f7e06ba2516dd10424c (1,383 affected tests and pre-commit). Broader Forge and spinup integration candidate HOLD at fe321cce; repairs submitted for re-audit at 5591327a, verification pending.",
+      "verification": "Independent scoped integration audit PASS at exact commit: 58 targeted tests, unchanged AST versus previous audited candidate, formatting, lint and applicable pre-commit gates pass. Narrow runtime PASS at c03532c7785ca21297fc2f7e06ba2516dd10424c. Prior audit evidence: 200,000 exact-reference arithmetic cases, 5,003 ROMS/orchestration passes (one baseline failure), 77 release-note tests, Forge failures identical to narrow baseline due to blocked downloads.",
       "observed": "2026-12-02",
-      "observation": "Fork branch rlt-cstar-002-integration; no upstream PR. Upstream issue #266 is the source request; no ROMS GPU or physical measurement validation claimed."
+      "observation": "Fork branch rlt-cstar-002-integration; no upstream PR for issue #266. ntimes rejection limited to build_forge_blueprint; stored blueprints and direct configure_build remain outside scope. Restart timestamp correspondence, external blueprint overrides, very small dt and integer bounds remain open. ROMS integration tiers and actual model runs untested; no physical validation claimed."
     }
   ]
 }
