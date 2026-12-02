@@ -10,9 +10,9 @@
       "title": "[C]Worthy",
       "accent": "green",
       "subtitle": "Formalization and verification in ocean carbon science",
-      "description": "Independent verification research for open-source ocean modeling and marine carbon dioxide removal infrastructure.",
-      "url": "https://carbondioxide.now/cworthy",
-      "status": "Independent research: UCLA-ROMS PRs #112 and #113 submitted; RLT-ROMS-004i consolidated verification record published. UR-2 exact benchmark FAIL; maintainer guidance and independent reproduction pending. Earlier C-Star and ROMS-Tools CI findings remain open.",
+      "description": "Independent research and open-source contributions across C-Star, ROMS-Tools, UCLA-ROMS and the newly published ROMS-MARBL-GPU beta, separating mathematical proofs, reproducible software tests and physical evidence.",
+      "url": "https://carbondioxide.now/cworthy/",
+      "status": "December 2, 2026: [C]Worthy application submitted and automatically acknowledged; no subsequent outcome recorded. ROMS-Tools PRs #742/#743 and UCLA-ROMS PRs #112/#113 open, unmerged. RT-3/RT-5 independently audited but not submitted. C-Star #266 narrow implementation PASS; Forge/spinup integration HOLD repairs await re-audit. RLT-GPU-001 proposed: source-level comparison-tool audit, not GPU result validation.",
       "repositories": [
         {
           "name": "UCLA-ROMS",
@@ -29,6 +29,14 @@
         {
           "name": "ROMS research and maintainer review",
           "url": "https://rlt-fro.now/RLT-ROMS-004/"
+        },
+        {
+          "name": "ROMS-MARBL-GPU beta",
+          "url": "https://github.com/CWorthy-ocean/roms-marbl-gpu"
+        },
+        {
+          "name": "RLT-FRO [C]Worthy status",
+          "url": "https://rlt-fro.now/cross-fro/cworthy/"
         }
       ]
     },
@@ -295,6 +303,29 @@
         {
           "name": "Independent nanoda replay and axiom controls",
           "url": "https://github.com/VictorRielly/IntelligenceRegulation/pull/4"
+        }
+      ]
+    },
+    {
+      "id": "rlt-gpu-001",
+      "title": "ROMS-MARBL-GPU · CPU/GPU correspondence tooling",
+      "accent": "blue",
+      "subtitle": "RLT-GPU-001 · Proposed",
+      "description": "Prospective read-only verification of NetCDF comparison tools, missing-variable coverage, equality and process failure signaling. [C]Worthy's GPU model benchmarks and CPU parity claims are upstream-reported; no RLT GPU benchmarks or code patches have been completed.",
+      "url": "/cross-fro/cworthy/#gpu",
+      "status": "Initial source inspection only at upstream commit dae6c1a185de4e63f889e7cc0638ba3892ce8230 (December 2, 2026). No GPU build, numerical reproduction or upstream PR.",
+      "repositories": [
+        {
+          "name": "GPU source",
+          "url": "https://github.com/CWorthy-ocean/roms-marbl-gpu"
+        },
+        {
+          "name": "GPU comparison utility",
+          "url": "https://github.com/CWorthy-ocean/roms-marbl-gpu/blob/main/tools/cmp_nc.py"
+        },
+        {
+          "name": "[C]Worthy announcement",
+          "url": "https://www.cworthy.org/blog/towards-more-performant-regional-ocean-modeling-on-gpus"
         }
       ]
     }
