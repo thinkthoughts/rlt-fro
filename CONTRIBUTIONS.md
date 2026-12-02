@@ -10,3 +10,5 @@ Status tracks the contribution, not the author or research validity. A draft is 
 - **Merged:** GitHub confirms incorporation by merge.
 
 The machine-readable register is [contributions.json](contributions.json). Homepage status labels are a curated snapshot, not live polling. Historical evidence remains unchanged.
+
+Research authorship, citations, implementation credit, AI assistance and verification provenance follow the [Contribution Attribution Policy](https://rlt-fro.now/attribution/).
