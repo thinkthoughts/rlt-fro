@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observed": "2026-12-01",
+  "observed": "2026-12-02",
   "policy": {
     "In progress": "Preparing, testing, or draft PR not ready for review.",
     "Not acknowledged": "Non-draft contribution submitted; no substantive maintainer acknowledgment recorded in checked public upstream records.",
@@ -37,6 +37,19 @@
       "observation": "PR #113 head now includes audited log-preservation follow-up (tree identical to local c09d63be). Upstream acceptance not established."
     },
     {
+      "id": "RT-2",
+      "repository": "CWorthy-ocean/roms-tools",
+      "title": "Independent CO2-equivalent conversion regression test",
+      "commit": "3500f1dc7791fe07a17bc64d191a9056a90b4676",
+      "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/743",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "Independent audit PASS: mathematical/IUPAC source correspondence; 20 focused CDR tests including Dask; 11 pre-commit hooks; 30 CI tooling tests; 13/13 mutation errors detected. Wider data-dependent tests blocked by HTTP 403; no full upstream CI claim.",
+      "observed": "2026-12-02",
+      "observation": "GitHub PR #743 confirmed open, non-draft and unmerged at pinned head. Production code unchanged except comment; new independently derived exact-arithmetic test. No substantive maintainer acknowledgment established in this check."
+    },
+    {
       "id": "RT-4",
       "repository": "CWorthy-ocean/roms-tools",
       "title": "Zero-valued UCLA-ROMS stretching parameter support",
@@ -48,6 +61,19 @@
       "verification": "Independent audit PASS for PR readiness: all 11 pre-commit hooks, 15 focused vertical-coordinate tests, six Grid regressions and compiled UCLA-ROMS CSF comparisons; real ETOPO5/full suite and model run pending",
       "observed": "2026-12-01",
       "observation": "GitHub: upstream PR submitted, open and unmerged. Workflow checks report action_required; upstream execution/acceptance not yet established."
+    },
+    {
+      "id": "RT-5",
+      "repository": "CWorthy-ocean/roms-tools",
+      "title": "Numerically stable positive-parameter SM09 stretching",
+      "commit": "65597c611fe596f33b8bca8028f081a28b9a1abd",
+      "pr": null,
+      "status": "In progress",
+      "github_state": null,
+      "draft": null,
+      "verification": "Independent final audit PASS: 183,600-point bitwise replay versus previously audited implementation; 20 focused vertical-coordinate tests, all pre-commit hooks, 30 release-tooling tests, Towncrier, and 9 Grid/vertical-coordinate tests. Function-level compiled UCLA-ROMS CSF comparison carried over; no full ROMS build or Lean kernel proof.",
+      "observed": "2026-12-02",
+      "observation": "Audited fork branch rlt-cstar/rt5-stable-on-rt4; not submitted upstream. Depends on RT-4 PR #742; release as dependent draft or after #742 merges. Data-host and conda CI limitations remain."
     },
     {
       "id": "UR-2",
