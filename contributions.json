@@ -27,14 +27,27 @@
       "id": "UR-4",
       "repository": "CESR-lab/ucla-roms",
       "title": "Compilation and execution failure propagation",
-      "commit": "381352953a1c71492544304008bbafb53d07fa08",
+      "commit": "7734553384abb90d4cb1568aa036c278e372aafb",
       "pr": "https://github.com/CESR-lab/ucla-roms/pull/113",
       "status": "Not acknowledged",
       "github_state": "open",
       "draft": false,
-      "verification": "Operator-reported six regression tests and Integration-002 exact benchmark PASS",
+      "verification": "Operator-reported six regression tests and Integration-002 exact benchmark PASS; independently audited log preservation, SHA tree reproduced",
       "observed": "2026-12-01",
-      "observation": "GitHub: open, not merged; zero issue comments, inline review comments and submitted reviews."
+      "observation": "PR #113 head now includes audited log-preservation follow-up (tree identical to local c09d63be). Upstream acceptance not established."
+    },
+    {
+      "id": "RT-4",
+      "repository": "CWorthy-ocean/roms-tools",
+      "title": "Zero-valued UCLA-ROMS stretching parameter support",
+      "commit": "62ebefc9f98990b6a44df13670235ba404ce81de",
+      "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/742",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "Independent audit PASS for PR readiness: all 11 pre-commit hooks, 15 focused vertical-coordinate tests, six Grid regressions and compiled UCLA-ROMS CSF comparisons; real ETOPO5/full suite and model run pending",
+      "observed": "2026-12-01",
+      "observation": "GitHub: upstream PR submitted, open and unmerged. Workflow checks report action_required; upstream execution/acceptance not yet established."
     },
     {
       "id": "UR-2",
