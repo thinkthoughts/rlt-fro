@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "observed": "2026-12-01",
+  "policy": {
+    "In progress": "Preparing, testing, or draft PR not ready for review.",
+    "Not acknowledged": "Non-draft contribution submitted; no substantive maintainer acknowledgment recorded in checked public upstream records.",
+    "Under review": "Substantive maintainer acknowledgment or review recorded; acceptance not established.",
+    "Rejected": "Explicit maintainer refusal; closure alone is insufficient.",
+    "Accepted": "Explicit maintainer acceptance, not necessarily merged.",
+    "Merged": "GitHub confirms incorporation by merge."
+  },
+  "records": [
+    {
+      "id": "UR-3",
+      "repository": "CESR-lab/ucla-roms",
+      "title": "GNU Fortran continuation correction",
+      "commit": "dbee06dc1f69abd7e0b0a999bc316fb3e6bf3f2b",
+      "pr": "https://github.com/CESR-lab/ucla-roms/pull/112",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "Operator-reported exact Rivers_ana benchmark PASS",
+      "observed": "2026-12-01",
+      "observation": "GitHub: open, not merged; zero issue comments, inline review comments and submitted reviews."
+    },
+    {
+      "id": "UR-4",
+      "repository": "CESR-lab/ucla-roms",
+      "title": "Compilation and execution failure propagation",
+      "commit": "381352953a1c71492544304008bbafb53d07fa08",
+      "pr": "https://github.com/CESR-lab/ucla-roms/pull/113",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "Operator-reported six regression tests and Integration-002 exact benchmark PASS",
+      "observed": "2026-12-01",
+      "observation": "GitHub: open, not merged; zero issue comments, inline review comments and submitted reviews."
+    },
+    {
+      "id": "UR-2",
+      "repository": "CESR-lab/ucla-roms",
+      "title": "SM09 numerical stability",
+      "commit": "afc9c1055309e93937db78a374d443f3d4d7be5a",
+      "pr": null,
+      "status": "In progress",
+      "github_state": null,
+      "draft": null,
+      "verification": "Registered standalone numerical, mathematical and correspondence gates PASS; exact integration benchmark FAIL",
+      "observed": "2026-12-01",
+      "observation": "No upstream PR submitted."
+    },
+    {
+      "id": "IR-PR-001",
+      "repository": "VictorRielly/IntelligenceRegulation",
+      "title": "Per-module Lean kernel replay",
+      "commit": "21956b5d2a2c64617a74d82e01a8689ba86f4901",
+      "pr": "https://github.com/VictorRielly/IntelligenceRegulation/pull/3",
+      "status": "In progress",
+      "github_state": "open",
+      "draft": true,
+      "verification": "Adapted tool tests and current-upstream replay pending",
+      "observed": "2026-12-01",
+      "observation": "GitHub: open, not merged; zero issue comments, inline review comments and submitted reviews."
+    },
+    {
+      "id": "IR-PR-002",
+      "repository": "VictorRielly/IntelligenceRegulation",
+      "title": "Independent nanoda replay and axiom controls",
+      "commit": "d9ee0618ded5d4a4527bfd1206af2048e90c288e",
+      "pr": "https://github.com/VictorRielly/IntelligenceRegulation/pull/4",
+      "status": "In progress",
+      "github_state": "open",
+      "draft": true,
+      "verification": "Adapted tool regression and current-upstream replay pending",
+      "observed": "2026-12-01",
+      "observation": "GitHub: open, not merged; zero issue comments, inline review comments and submitted reviews."
+    }
+  ]
+}
