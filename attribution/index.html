@@ -29,13 +29,14 @@
 <main class="policy" id="main">
 <p class="eyebrow">RLT-FRO · Research practice</p>
 <h1>Contribution Attribution Policy</h1>
-<p class="meta">Version 1.0 · December 1, 2026 · Reading Level Test — independent research</p>
-<p class="intro">Scientific contributions begin with specifications. Attribute the originating research, cite the mathematics and sources actually used, disclose the roles of AI tools and people, and record what each verification result establishes.</p>
-<p class="principle"><strong>Specification → Implementation → Verification → Attribution.</strong><br>Research provenance and tool disclosure are complementary records, never substitutes for one another.</p>
+<p class="meta">Version 1.1 · December 2, 2026 · Reading Level Test — independent research</p>
+<p class="intro">Scientific contributions begin with specifications. Identify the accountable human researcher and name Reading Level Test (RLT) as the research framework when it was actually used. Cite the mathematics and sources, disclose AI and human roles, and record what each verification result establishes.</p>
+<p class="principle"><strong>Specification → Implementation → Verification → Attribution.</strong><br>Research provenance, human responsibility, methodology and tool disclosure are complementary records, never substitutes for one another.</p>
 
 <h2>1. Attribute originating research and specifications</h2>
-<p>Identify the author or research group responsible for the originating problem formulation, definitions, equations, assumptions, intended correspondence and acceptance criteria. For RLT-FRO-led investigations, identify Dan Hawkley's Reading Level Test (RLT) research where it is the actual source. Preserve the contributions of upstream authors, maintainers, collaborators and cited scientific work.</p>
-<p>Do not imply that naming RLT-FRO establishes authorship of upstream code or established mathematics. Attribute each contribution at the level supported by its actual provenance.</p>
+<p>Identify the person or research group responsible for the originating problem formulation, definitions, equations, assumptions, intended correspondence and acceptance criteria. For work in which Dan Hawkley uses Reading Level Test, use the standard attribution: <strong>Dan Hawkley — research and software contributions using Reading Level Test (RLT).</strong></p>
+<p>Dan Hawkley is the researcher and contributor; RLT is the research framework and methodology applied to the work. RLT-FRO identifies the research program and publication context, not an independent person or necessarily a separately incorporated legal organization. Preserve the contributions of upstream authors, maintainers, collaborators and cited scientific work.</p>
+<p>Do not imply that naming RLT-FRO establishes authorship of upstream code or established mathematics. Attribute each person and contribution at the level supported by its actual provenance.</p>
 
 <h2>2. Cite the mathematics and scientific literature used</h2>
 <p>Link the specific paper, formal statement, theorem, section, specification or research record that materially supports the change. Cite original and upstream authors appropriately. An RLT paper is cited when its content is used, not as a generic signature on unrelated changes.</p>
@@ -62,16 +63,16 @@
 <li>Originating specification and researcher(s).</li>
 <li>Relevant paper(s), theorem(s), research record(s) and upstream sources.</li>
 <li>Change description, repository, base and candidate identifiers.</li>
-<li>Who implemented, tested, reviewed or documented the work, including concrete AI assistance.</li>
+<li>The accountable human researcher, any research methodology used, and who implemented, tested, reviewed or documented the work, including concrete AI assistance.</li>
 <li>Verification method, outcomes, limitations and unresolved issues.</li>
 <li>Upstream contribution status, with observation date.</li>
 </ol>
 
 <h2>7. Example: UCLA-ROMS contributions</h2>
 <div class="sample">
-<p><strong>Research provenance:</strong> Dan Hawkley's RLT-FRO scientific software verification research, documented in <a href="/RLT-ROMS-001/">RLT-ROMS-001</a> and supporting records. Original UCLA-ROMS software and its scientific methods retain their upstream attribution.</p>
+<p><strong>Research provenance:</strong> Dan Hawkley — research and software contributions using Reading Level Test (RLT), documented in <a href="/RLT-ROMS-001/">RLT-ROMS-001</a> and supporting records. Original UCLA-ROMS software and its scientific methods retain their upstream attribution.</p>
 <p><strong>Engineering claims:</strong> <a href="https://github.com/CESR-lab/ucla-roms/pull/112">CESR-lab PR #112</a> addresses Fortran preprocessing and compilation; <a href="https://github.com/CESR-lab/ucla-roms/pull/113">PR #113</a> addresses propagation of test and execution failures and preservation of diagnostic logs. These are engineering verification claims; a kernel proof of these code changes is not asserted.</p>
-<p><strong>AI assistance:</strong> Credit ChatGPT (OpenAI) and Claude (Anthropic) with the roles they actually performed for each PR; distinguish the original implementation and reported benchmarks from later independent audits.</p>
+<p><strong>AI assistance:</strong> Credit ChatGPT (OpenAI) and Claude (Anthropic) with the roles they actually performed for each PR; distinguish the original implementation, reported benchmarks and later audits; do not attribute tool-run tests to personal execution without evidence.</p>
 <p><strong>Evidence boundary:</strong> Compile, exit-code and object-code comparisons are specific to recorded environments. The independent audit could not retrieve the Git LFS benchmark inputs; the author's earlier Rivers_ana benchmark remains separately attributed.</p>
 </div>
 
