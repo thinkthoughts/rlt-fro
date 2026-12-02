@@ -30,6 +30,32 @@
         "https://github.com/thinkthoughts/C-Star",
         "https://github.com/thinkthoughts/roms-tools",
         "https://github.com/thinkthoughts/ucla-roms"
+      ],
+      "entryPoints": [
+        {
+          "name": "C-Star",
+          "url": "https://github.com/CWorthy-ocean/C-Star",
+          "license": "Apache-2.0",
+          "note": "Grid partitioning.",
+          "kind": "repository",
+          "access": "Public repository confirmed, December 1, 2026"
+        },
+        {
+          "name": "ROMS-Tools",
+          "url": "https://github.com/CWorthy-ocean/roms-tools",
+          "license": "Apache-2.0",
+          "note": "Grid and configuration.",
+          "kind": "repository",
+          "access": "Public repository confirmed, December 1, 2026"
+        },
+        {
+          "name": "UCLA-ROMS",
+          "url": "https://github.com/CESR-lab/ucla-roms",
+          "license": "GPL-3.0",
+          "note": "Numerical stability and contributions.",
+          "kind": "repository",
+          "access": "Public repository confirmed, December 1, 2026"
+        }
       ]
     },
     {
@@ -58,7 +84,17 @@
       "page": "/cross-fro/dragonfly/",
       "membership": "active FRO listed by Convergent Research",
       "contributionIds": [],
-      "repositories": []
+      "repositories": [],
+      "entryPoints": [
+        {
+          "name": "dfcosmic",
+          "url": "https://github.com/DragonflyTelescope/dfcosmic",
+          "license": "GPL-3.0",
+          "note": "Image processing and numerical correspondence.",
+          "kind": "repository",
+          "access": "Public repository confirmed, December 1, 2026"
+        }
+      ]
     },
     {
       "id": "e11-bio",
@@ -72,7 +108,25 @@
       "page": "/cross-fro/e11-bio/",
       "membership": "active FRO listed by Convergent Research",
       "contributionIds": [],
-      "repositories": []
+      "repositories": [],
+      "entryPoints": [
+        {
+          "name": "Volara",
+          "url": "https://github.com/e11bio/volara",
+          "license": "MIT",
+          "note": "Block-wise arrays and boundary conditions.",
+          "kind": "repository",
+          "access": "Public repository confirmed, December 1, 2026"
+        },
+        {
+          "name": "E11 Bio code",
+          "url": "https://www.e11.bio/code",
+          "license": null,
+          "note": "Additional software leads.",
+          "kind": "reference",
+          "access": "Reference link"
+        }
+      ]
     },
     {
       "id": "echo-labs",
@@ -114,7 +168,17 @@
       "page": "/cross-fro/lean/",
       "membership": "active FRO listed by Convergent Research",
       "contributionIds": [],
-      "repositories": []
+      "repositories": [],
+      "entryPoints": [
+        {
+          "name": "Lean 4",
+          "url": "https://github.com/leanprover/lean4",
+          "license": "Apache-2.0",
+          "note": "Proof checking and statement fidelity.",
+          "kind": "repository",
+          "access": "Public repository confirmed, December 1, 2026"
+        }
+      ]
     },
     {
       "id": "melody",
@@ -156,7 +220,17 @@
       "page": "/cross-fro/oath/",
       "membership": "active FRO listed by Convergent Research",
       "contributionIds": [],
-      "repositories": []
+      "repositories": [],
+      "entryPoints": [
+        {
+          "name": "Oath profile",
+          "url": "https://www.convergentresearch.org/ecosystem/oath",
+          "license": null,
+          "note": "Public repository not yet identified.",
+          "kind": "reference",
+          "access": "Reference link"
+        }
+      ]
     },
     {
       "id": "pti",
@@ -170,7 +244,17 @@
       "page": "/cross-fro/pti/",
       "membership": "active FRO listed by Convergent Research",
       "contributionIds": [],
-      "repositories": []
+      "repositories": [],
+      "entryPoints": [
+        {
+          "name": "JMod",
+          "url": "https://github.com/ParallelSquared/JMod",
+          "license": "Apache-2.0",
+          "note": "Proteomics implementation correspondence.",
+          "kind": "repository",
+          "access": "Public repository confirmed, December 1, 2026"
+        }
+      ]
     },
     {
       "id": "rlt-fro",
@@ -187,6 +271,24 @@
       "repositories": [
         "https://github.com/thinkthoughts/rlt",
         "https://github.com/thinkthoughts/rlt-fro"
+      ],
+      "entryPoints": [
+        {
+          "name": "RLT",
+          "url": "https://github.com/thinkthoughts/rlt",
+          "license": "Apache-2.0",
+          "note": "Mathematical verification.",
+          "kind": "repository",
+          "access": "Public repository confirmed, December 1, 2026"
+        },
+        {
+          "name": "RLT-DIY",
+          "url": "https://github.com/thinkthoughts/rlt-diy",
+          "license": "Apache-2.0",
+          "note": "Independent engineering acceptance.",
+          "kind": "repository",
+          "access": "Public repository confirmed, December 1, 2026"
+        }
       ]
     }
   ]
