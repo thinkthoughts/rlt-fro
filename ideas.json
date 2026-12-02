@@ -27,7 +27,13 @@
         "/RLT-ROMS-004/",
         "/RLT-ROMS-001/",
         "https://github.com/thinkthoughts/rlt"
-      ]
+      ],
+      "draft": {
+        "version": "0.1",
+        "path": "proposals/RLT-FRO-IDEA-001.md",
+        "format": "markdown",
+        "status": "Working draft — not submitted"
+      }
     }
   ]
 }
