@@ -139,6 +139,32 @@
       "verification": "Independent scoped integration audit PASS at exact commit: 58 targeted tests, unchanged AST versus previous audited candidate, formatting, lint and applicable pre-commit gates pass. Narrow runtime PASS at c03532c7785ca21297fc2f7e06ba2516dd10424c. Prior audit evidence: 200,000 exact-reference arithmetic cases, 5,003 ROMS/orchestration passes (one baseline failure), 77 release-note tests, Forge failures identical to narrow baseline due to blocked downloads.",
       "observed": "2026-12-02",
       "observation": "Fork branch rlt-cstar-002-integration; no upstream PR for issue #266. ntimes rejection limited to build_forge_blueprint; stored blueprints and direct configure_build remain outside scope. Restart timestamp correspondence, external blueprint overrides, very small dt and integer bounds remain open. ROMS integration tiers and actual model runs untested; no physical validation claimed."
+    },
+    {
+      "id": "RLT-HVF-001",
+      "repository": "CWorthy-ocean/hvalfjordur-recipes",
+      "title": "Correct target longitude and latitude metadata",
+      "commit": "0318f158b3bbd0c29a57e7b9b09caeed6af98936",
+      "pr": null,
+      "status": "In progress",
+      "github_state": null,
+      "draft": null,
+      "verification": "Independent audit PASS: 3 baseline failures / 3 candidate passes; 20 mock equivalence and 8 real xESMF 0.9.2 comparisons; corrected CF coordinate identification. Actual Anvil model output untested.",
+      "observed": "2026-12-02",
+      "observation": "No upstream PR submitted. New pytest layout and SciPy dependency documented. Audit evidence: https://github.com/thinkthoughts/rlt-fro/tree/main/evidence/RLT-HVF-001"
+    },
+    {
+      "id": "RLT-CSTAR-002-runtime",
+      "repository": "CWorthy-ocean/C-Star",
+      "title": "Reject non-divisible ROMS simulation time windows",
+      "commit": "c03532c7785ca21297fc2f7e06ba2516dd10424c",
+      "pr": null,
+      "status": "Not acknowledged",
+      "github_state": null,
+      "draft": false,
+      "verification": "Independent audit PASS: 1,383 affected tests and reported pre-commit gates.",
+      "observed": "2026-12-02",
+      "observation": "Contributor-reported submitted; screenshot shows expected upstream checks pending. PR number not independently retrieved. Integration branch remains a separate unsubmitted candidate."
     }
   ]
 }
