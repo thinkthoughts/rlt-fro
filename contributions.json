@@ -50,6 +50,19 @@
       "observation": "GitHub PR #743 confirmed open, non-draft and unmerged at pinned head. Production code unchanged except comment; new independently derived exact-arithmetic test. No substantive maintainer acknowledgment established in this check."
     },
     {
+      "id": "RT-3",
+      "repository": "CWorthy-ocean/roms-tools",
+      "title": "Explicit CDR unit contract and prefix-aware upscaled efficiency",
+      "commit": "a8b7411d9ac4de61b7e3e9c907ec10abc6fb71dd",
+      "pr": null,
+      "status": "In progress",
+      "github_state": null,
+      "draft": null,
+      "verification": "Independent final audit PASS: 11/11 pre-commit hooks; 136 focused CDR/UpscaledCDR tests; 30 tooling tests; 4,096 independent prefix checks; 21/24 mutation errors detected; Towncrier builds and check pass; 1,088 full-suite passes and same 696 environmental non-passes as RT-2. No physical ocean validation claimed.",
+      "observed": "2026-12-02",
+      "observation": "RT-3 branch rlt-cstar/pr-cdr-units contains RT-2 PR #743 head (3500f1dc) and is not yet submitted upstream. Breaks backward compatibility for saved ds_cdr files from roms-tools 5.2.0 through 5.4.0; documented in release note. Dependent PR planned after RT-2 merges and revalidation."
+    },
+    {
       "id": "RT-4",
       "repository": "CWorthy-ocean/roms-tools",
       "title": "Zero-valued UCLA-ROMS stretching parameter support",
