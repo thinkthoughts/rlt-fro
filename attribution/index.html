@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Contribution Attribution Policy — RLT-FRO</title>
+<meta name="description" content="RLT-FRO contribution attribution policy: cite originating specifications and papers, identify research and implementation authors, disclose AI assistance, and preserve verification evidence.">
+<link rel="canonical" href="https://rlt-fro.now/attribution/">
+<link rel="stylesheet" href="/styles/site.css">
+<link rel="alternate" type="application/rss+xml" title="RLT-FRO research" href="/feed.xml">
+<style>
+.policy{max-width:890px;margin:0 auto;padding:54px 24px 85px}
+.policy h1{font-size:clamp(2.2rem,5vw,3.5rem);letter-spacing:-.04em;font-weight:500;line-height:1.14;margin:12px 0}
+.policy h2{font-size:1.35rem;font-weight:650;margin:34px 0 9px}
+.policy p,.policy li{line-height:1.72}.policy ul,.policy ol{padding-left:1.5rem}.policy li{margin:8px 0}
+.policy .intro{font-size:1.17rem;color:var(--muted);max-width:780px}
+.policy .principle{border-left:3px solid var(--accent);padding:16px 20px;background:var(--paper2);margin:28px 0;font-size:1.12rem}
+.policy .sample{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:20px 0}
+.policy .sample p{margin:8px 0}.policy .fine{color:var(--muted);font-size:.91rem}
+.policy a{overflow-wrap:anywhere}.policy code{overflow-wrap:anywhere}
+.policy .meta{font-size:.85rem;color:var(--muted)}
+.policy footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:.9rem}
+.header-inner{display:flex}.policy nav a{text-decoration:underline}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="container header-inner"><nav class="nav" aria-label="Site navigation"><a href="/">Home</a><a href="/#contributions">Contributions</a><a href="/#research">Research</a><a href="/about.html">About FRO</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme" aria-pressed="true">☼ Light</button></nav><a class="brand" href="/" aria-label="RLT-FRO home">RLT<span>-FRO</span></a></div></header>
+<main class="policy" id="main">
+<p class="eyebrow">RLT-FRO · Research practice</p>
+<h1>Contribution Attribution Policy</h1>
+<p class="meta">Version 1.0 · December 1, 2026 · Reading Level Test — independent research</p>
+<p class="intro">Scientific contributions begin with specifications. Attribute the originating research, cite the mathematics and sources actually used, disclose the roles of AI tools and people, and record what each verification result establishes.</p>
+<p class="principle"><strong>Specification → Implementation → Verification → Attribution.</strong><br>Research provenance and tool disclosure are complementary records, never substitutes for one another.</p>
+
+<h2>1. Attribute originating research and specifications</h2>
+<p>Identify the author or research group responsible for the originating problem formulation, definitions, equations, assumptions, intended correspondence and acceptance criteria. For RLT-FRO-led investigations, identify Dan Hawkley's Reading Level Test (RLT) research where it is the actual source. Preserve the contributions of upstream authors, maintainers, collaborators and cited scientific work.</p>
+<p>Do not imply that naming RLT-FRO establishes authorship of upstream code or established mathematics. Attribute each contribution at the level supported by its actual provenance.</p>
+
+<h2>2. Cite the mathematics and scientific literature used</h2>
+<p>Link the specific paper, formal statement, theorem, section, specification or research record that materially supports the change. Cite original and upstream authors appropriately. An RLT paper is cited when its content is used, not as a generic signature on unrelated changes.</p>
+<p>Separate mathematical identity, formal theorem, source-level engineering requirement and empirical scientific assumption. Where a paper is relevant only as background, label it as background.</p>
+
+<h2>3. Describe the implementation and its contributors</h2>
+<p>Identify the upstream repository, file or function, base and candidate commits, change objective and responsible contributors. Link tests and executable reproduction instructions. State when the result is a proposed change, a submitted PR, or a maintainer-accepted or merged contribution; submission alone establishes none of the later states.</p>
+
+<h2>4. Disclose AI assistance by role</h2>
+<p>Name the AI systems that materially assisted with a particular contribution and describe their actual work: research discussion, implementation, test design, execution, review, documentation or another specified activity. Avoid both generic claims that “AI made the result” and unsupported claims that an AI system independently originated the mathematics.</p>
+<p>Use the recipient repository's disclosure requirements alongside this policy. An AI disclosure is a tool-and-workflow disclosure; it is not a replacement for citations or research attribution.</p>
+
+<h2>5. Preserve verification boundaries</h2>
+<ul>
+<li><strong>Formal verification:</strong> state the theorem or obligation, prover and kernel, assumptions, checked artifact and scope. Claim a kernel-checked proof only when one exists.</li>
+<li><strong>Compilation and source correspondence:</strong> record toolchains, flags, source version and observed results, including failures.</li>
+<li><strong>Numerical verification:</strong> specify input sets, reference calculations, measured errors, tolerances, comparison criteria and whether independent replay occurred.</li>
+<li><strong>Physical or scientific correspondence:</strong> identify measured evidence and assumptions separately from mathematical proofs or simulated model behavior.</li>
+</ul>
+<p>A passing test supports the tested case; a code comparison supports the specified build; a proof supports its formal statement. Unavailable inputs, unreproduced benchmarks and pending scientific decisions remain explicit.</p>
+
+<h2>6. Minimum contribution record</h2>
+<ol>
+<li>Originating specification and researcher(s).</li>
+<li>Relevant paper(s), theorem(s), research record(s) and upstream sources.</li>
+<li>Change description, repository, base and candidate identifiers.</li>
+<li>Who implemented, tested, reviewed or documented the work, including concrete AI assistance.</li>
+<li>Verification method, outcomes, limitations and unresolved issues.</li>
+<li>Upstream contribution status, with observation date.</li>
+</ol>
+
+<h2>7. Example: UCLA-ROMS contributions</h2>
+<div class="sample">
+<p><strong>Research provenance:</strong> Dan Hawkley's RLT-FRO scientific software verification research, documented in <a href="/RLT-ROMS-001/">RLT-ROMS-001</a> and supporting records. Original UCLA-ROMS software and its scientific methods retain their upstream attribution.</p>
+<p><strong>Engineering claims:</strong> <a href="https://github.com/CESR-lab/ucla-roms/pull/112">CESR-lab PR #112</a> addresses Fortran preprocessing and compilation; <a href="https://github.com/CESR-lab/ucla-roms/pull/113">PR #113</a> addresses propagation of test and execution failures and preservation of diagnostic logs. These are engineering verification claims; a kernel proof of these code changes is not asserted.</p>
+<p><strong>AI assistance:</strong> Credit ChatGPT (OpenAI) and Claude (Anthropic) with the roles they actually performed for each PR; distinguish the original implementation and reported benchmarks from later independent audits.</p>
+<p><strong>Evidence boundary:</strong> Compile, exit-code and object-code comparisons are specific to recorded environments. The independent audit could not retrieve the Git LFS benchmark inputs; the author's earlier Rivers_ana benchmark remains separately attributed.</p>
+</div>
+
+<h2>8. Reuse across RLT-FRO research</h2>
+<p>This is the canonical contribution-attribution policy for RLT-FRO. Other RLT project sites may link here and publish application-specific supplements. An upstream project's contribution, citation and AI disclosure rules continue to apply.</p>
+<p class="fine">Related: <a href="https://github.com/thinkthoughts/rlt-fro/blob/main/CONTRIBUTIONS.md">upstream contribution status policy</a> · <a href="/contributions.json">status register</a> · <a href="https://github.com/thinkthoughts/rlt">RLT source</a> · <a href="/RLT-ROMS-001/">scientific software example</a>.</p>
+<footer><a href="/">RLT-FRO</a> · <a href="/about.html">About FRO</a> · <a href="/#contributions">Contributions</a></footer>
+</main>
+<script>(function(){const b=document.getElementById('theme-toggle'),root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}let start='dark';try{const saved=localStorage.getItem('rlt-theme');if(saved==='light'||saved==='dark')start=saved}catch(e){}set(start);b.addEventListener('click',function(){const next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script>
+</body></html>
