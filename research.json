@@ -10,9 +10,9 @@
       "title": "Mathematical-to-implementation correspondence",
       "accent": "green",
       "subtitle": "RLT-ROMS-004",
-      "description": "Operator replay PASS: 133 registered region, context and declaration expectations; four actual CI Makefile-generated regions accepted. Adversarial findings and repairs preserved. Independent reproduction and exact scientific benchmark acceptance remain open.",
+      "description": "Operator-reported 004h-2 PASS: four complete generated Fortran units reproduced, six Lean claims replayed, 3,535 boundary differences recomputed, and 15/15 semantic adversarial expectations satisfied. Exact scientific benchmark FAIL; independent review pending.",
       "url": "/RLT-ROMS-004/",
-      "status": "004e-1a PASS within registered scope; operator evidence checksums PASS; consolidated certificate generation and independent reproduction pending.",
+      "status": "004i consolidated operator-reported evidence; 004h-2 PASS (15/15); checksums PASS; independent reproduction and authenticated provenance open; exact scientific benchmark FAIL.",
       "repositories": [
         {
           "name": "Specification and checker",
@@ -21,6 +21,10 @@
         {
           "name": "Consolidated report and certificate procedure",
           "url": "https://github.com/thinkthoughts/rlt-fro/blob/main/RLT-ROMS-004/CONSOLIDATED-004f.md"
+        },
+        {
+          "name": "004i maintainer review and reproduction protocol",
+          "url": "https://github.com/thinkthoughts/rlt-fro/blob/main/RLT-ROMS-004/REVIEW-004i.md"
         }
       ]
     },
@@ -52,9 +56,9 @@
       "title": "Reproducible numerical verification — SM09",
       "accent": "green",
       "subtitle": "RLT-ROMS-002",
-      "description": "GNU Fortran 13.3.0: 116,756 evaluations; each baseline had 6,868 nonfinite outputs, each candidate zero. Candidate maximum absolute error 9.686e-16 against an 80-digit reference. Operator replay PASS (15/15 evidence checksums); exact scientific benchmark remains FAIL.",
+      "description": "GNU Fortran 13.3.0: 116,756 evaluations; each baseline had 6,868 nonfinite outputs, each candidate zero. Candidate maximum absolute error 9.686e-16 against an 80-digit reference. Operator replay PASS (16/16 evidence checksums); exact scientific benchmark remains FAIL.",
       "url": "/RLT-ROMS-002/",
-      "status": "Operator historical experiment and saved harness replay PASS; 15/15 evidence checksums verified; independent reproduction pending; exact scientific benchmark FAIL.",
+      "status": "Operator historical experiment and saved harness replay PASS; 16/16 evidence checksums verified; independent reproduction pending; exact scientific benchmark FAIL.",
       "repositories": [
         {
           "name": "Reproduction harness",
