@@ -11,4 +11,4 @@ Status tracks the contribution, not the author or research validity. A draft is 
 
 The machine-readable register is [contributions.json](contributions.json). Homepage status labels are a curated snapshot, not live polling. Historical evidence remains unchanged.
 
-Research authorship, citations, implementation credit, AI assistance and verification provenance follow the [Contribution Attribution Policy](https://rlt-fro.now/attribution/).
+Research authorship, citations, implementation credit, AI assistance and verification provenance follow the canonical [Contribution Attribution Policy](ATTRIBUTION.md). A [published reading page](https://rlt-fro.now/attribution/) is also available.
