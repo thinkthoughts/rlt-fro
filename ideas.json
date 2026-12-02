@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "ideas": [
+    {
+      "id": "RLT-FRO-IDEA-001",
+      "title": "Reading Level Test — Verification Infrastructure for Mathematics, Computation and Science",
+      "summary": "Develop open-source verification infrastructure connecting mathematical claims, kernel-checked proofs, scientific software implementations and reproducible experimental evidence.",
+      "status": "In progress",
+      "submitted": false,
+      "submission_date": null,
+      "recipient": "Convergent Research",
+      "submission_url": "https://www.convergentresearch.org/get-involved",
+      "keywords": [
+        "formal verification",
+        "automated reasoning",
+        "Lean",
+        "theorem proving",
+        "scientific computing",
+        "reproducibility",
+        "numerical stability",
+        "specification correspondence",
+        "research infrastructure"
+      ],
+      "scope": "A proposed shared infrastructure program; ocean modeling is the initial demonstrator. No funding, affiliation, external review or submission is implied.",
+      "observed": "2026-12-01",
+      "evidence": [
+        "/RLT-ROMS-004/",
+        "/RLT-ROMS-001/",
+        "https://github.com/thinkthoughts/rlt"
+      ]
+    }
+  ]
+}
