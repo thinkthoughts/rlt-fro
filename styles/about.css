@@ -1,0 +1,20 @@
+/* About page composition on the shared site/home palette and responsive shell. */
+.about .hero h1{max-width:100%}
+.about .section{padding-top:36px}
+.about .anatomy{margin:0 0 24px}
+.about .anatomy h3{font-size:1.12rem;margin:0 0 8px;color:var(--text)}
+.about .anatomy p{font-size:1rem;line-height:1.65}
+.about .note p{margin:0}
+.about .proposal{padding:clamp(20px,4vw,36px);margin:0 0 16px}
+.about .proposal h3{margin:24px 0 8px}
+.about .proposal .proposal-title{font-size:clamp(1.35rem,2.5vw,1.85rem);margin:14px 0;max-width:850px}
+.about .proposal ul{color:var(--muted);padding-left:1.3rem}
+.about .proposal li+li{margin-top:7px}
+.about .proposal .contribution-meta{margin-top:0}
+.about .directory{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.about .directory li{background:var(--paper2);border:1px solid var(--line);border-radius:10px;padding:16px}
+.about .directory h3{font-size:1rem;margin:0 0 5px}
+.about .directory p{margin:4px 0;color:var(--muted)}
+.about .directory-section p{color:var(--muted)}
+.about .nav a[aria-current="page"]{color:var(--accent)}
+@media(max-width:720px){.about .directory{grid-template-columns:1fr}.about .section{padding-top:28px}}
