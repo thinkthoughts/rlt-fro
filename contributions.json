@@ -126,6 +126,19 @@
       "verification": "Adapted tool regression and current-upstream replay pending",
       "observed": "2026-12-01",
       "observation": "GitHub: open, not merged; zero issue comments, inline review comments and submitted reviews."
+    },
+    {
+      "id": "RLT-CSTAR-002",
+      "repository": "CWorthy-ocean/C-Star",
+      "title": "Refuse non-divisible ROMS time-step windows and validate generated configurations",
+      "commit": "5591327a9da6522eaf153a47f54ed0ac1e8528bc",
+      "pr": null,
+      "status": "In progress",
+      "github_state": null,
+      "draft": null,
+      "verification": "Narrow runtime-only implementation independently audited PASS at c03532c7785ca21297fc2f7e06ba2516dd10424c (1,383 affected tests and pre-commit). Broader Forge and spinup integration candidate HOLD at fe321cce; repairs submitted for re-audit at 5591327a, verification pending.",
+      "observed": "2026-12-02",
+      "observation": "Fork branch rlt-cstar-002-integration; no upstream PR. Upstream issue #266 is the source request; no ROMS GPU or physical measurement validation claimed."
     }
   ]
 }
