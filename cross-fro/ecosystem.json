@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "RLT-FRO-ECO-001",
+  "observed": "2026-12-01",
+  "source": "https://www.convergentresearch.org/ecosystem",
+  "scope": "Eleven active FROs plus independent proposed RLT-FRO; excludes completed FROs and non-FRO ecosystem members",
+  "researchStatusPolicy": {
+    "Prospective": "No organization-specific verification work registered in this program",
+    "In progress": "Registered research or proposal preparation underway"
+  },
+  "contributionRegister": "/contributions.json",
+  "organizations": [
+    {
+      "id": "cworthy",
+      "name": "[C]Worthy",
+      "field": "Climate",
+      "description": "Open ocean carbon-removal modeling and MRV.",
+      "offer": "Numerical stability, model configuration, units and reproducible diagnostics.",
+      "next": "Identify maintainer-approved scientific acceptance criteria for UR-2; review C-Star and ROMS-Tools findings.",
+      "status": "In progress",
+      "profile": "https://www.convergentresearch.org/ecosystem/cworthy",
+      "page": "/cross-fro/cworthy/",
+      "membership": "active FRO listed by Convergent Research",
+      "contributionIds": [
+        "UR-3",
+        "UR-4",
+        "UR-2"
+      ],
+      "repositories": [
+        "https://github.com/thinkthoughts/C-Star",
+        "https://github.com/thinkthoughts/roms-tools",
+        "https://github.com/thinkthoughts/ucla-roms"
+      ]
+    },
+    {
+      "id": "arbor-neuroscience",
+      "name": "Arbor Neuroscience",
+      "field": "Neuroscience",
+      "description": "Brain-circuit intervention and measurement instruments.",
+      "offer": "Calibration, intervention records and model-to-observation correspondence.",
+      "next": "Locate public instrument specifications, data formats and analysis software; register a reproducible measurement obligation.",
+      "status": "Prospective",
+      "profile": "https://www.convergentresearch.org/ecosystem/arbor-neuroscience",
+      "page": "/cross-fro/arbor-neuroscience/",
+      "membership": "active FRO listed by Convergent Research",
+      "contributionIds": [],
+      "repositories": []
+    },
+    {
+      "id": "dragonfly",
+      "name": "Dragonfly",
+      "field": "Astrophysics",
+      "description": "Large optical telescope arrays for studying cosmic structure.",
+      "offer": "Optical calibration, image processing and uncertainty records.",
+      "next": "Identify published calibration or data-pipeline code and select a bounded source-to-measurement check.",
+      "status": "Prospective",
+      "profile": "https://www.convergentresearch.org/ecosystem/dragonfly",
+      "page": "/cross-fro/dragonfly/",
+      "membership": "active FRO listed by Convergent Research",
+      "contributionIds": [],
+      "repositories": []
+    },
+    {
+      "id": "e11-bio",
+      "name": "E11 Bio",
+      "field": "Connectomics",
+      "description": "Scalable mammalian brain circuit mapping.",
+      "offer": "Segmentation, barcode decoding and graph correspondence.",
+      "next": "Inventory public volumetric-processing tools and select an exact or bounded graph or array invariant.",
+      "status": "Prospective",
+      "profile": "https://www.convergentresearch.org/ecosystem/e11-bio",
+      "page": "/cross-fro/e11-bio/",
+      "membership": "active FRO listed by Convergent Research",
+      "contributionIds": [],
+      "repositories": []
+    },
+    {
+      "id": "echo-labs",
+      "name": "Echo Labs",
+      "field": "Climate",
+      "description": "Infrastructure for measuring and modeling ecosystems.",
+      "offer": "Measurement units, observation schemas and uncertainty propagation.",
+      "next": "Locate public measurement definitions and code; identify a reproducible units or data-validation obligation.",
+      "status": "Prospective",
+      "profile": "https://www.convergentresearch.org/ecosystem/echo-labs",
+      "page": "/cross-fro/echo-labs/",
+      "membership": "active FRO listed by Convergent Research",
+      "contributionIds": [],
+      "repositories": []
+    },
+    {
+      "id": "eve-bio",
+      "name": "EvE Bio",
+      "field": "Biology",
+      "description": "Mapping pharmaceutical drug–target interactions.",
+      "offer": "Assay data identity, normalization and statistical correspondence.",
+      "next": "Inspect public data documentation and licenses; identify a reproducible data-validation or transformation check.",
+      "status": "Prospective",
+      "profile": "https://www.convergentresearch.org/ecosystem/eve-bio",
+      "page": "/cross-fro/eve-bio/",
+      "membership": "active FRO listed by Convergent Research",
+      "contributionIds": [],
+      "repositories": []
+    },
+    {
+      "id": "lean",
+      "name": "Lean FRO",
+      "field": "Mathematics",
+      "description": "Formal mathematics and verification infrastructure.",
+      "offer": "Statement fidelity, proof certificates and independent replay.",
+      "next": "Identify an appropriate open contribution in Lean or its associated libraries; distinguish kernel validity from source and scientific correspondence.",
+      "status": "Prospective",
+      "profile": "https://www.convergentresearch.org/ecosystem/lean",
+      "page": "/cross-fro/lean/",
+      "membership": "active FRO listed by Convergent Research",
+      "contributionIds": [],
+      "repositories": []
+    },
+    {
+      "id": "melody",
+      "name": "Melody",
+      "field": "Biology",
+      "description": "Devices for continuously sensing and adjusting biochemistry.",
+      "offer": "Sensor calibration, feedback specifications and measurement correspondence.",
+      "next": "Locate public technical records and determine which sensing or control relationships can be independently checked.",
+      "status": "Prospective",
+      "profile": "https://www.convergentresearch.org/ecosystem/melody",
+      "page": "/cross-fro/melody/",
+      "membership": "active FRO listed by Convergent Research",
+      "contributionIds": [],
+      "repositories": []
+    },
+    {
+      "id": "meridial",
+      "name": "Meridial",
+      "field": "Neuroscience",
+      "description": "Dynamic maps of neural circuits.",
+      "offer": "Temporal alignment, graph representations and model-to-data correspondence.",
+      "next": "Identify public data representations or processing code and register one bounded temporal or graph relationship.",
+      "status": "Prospective",
+      "profile": "https://www.convergentresearch.org/ecosystem/meridial",
+      "page": "/cross-fro/meridial/",
+      "membership": "active FRO listed by Convergent Research",
+      "contributionIds": [],
+      "repositories": []
+    },
+    {
+      "id": "oath",
+      "name": "Oath",
+      "field": "Artificial intelligence",
+      "description": "Tools for advanced AI oversight.",
+      "offer": "Formal guarantees, assumptions and implementation fidelity.",
+      "next": "Inventory public verification tools; select a precise claim and compare its formal statement with implementation evidence.",
+      "status": "Prospective",
+      "profile": "https://www.convergentresearch.org/ecosystem/oath",
+      "page": "/cross-fro/oath/",
+      "membership": "active FRO listed by Convergent Research",
+      "contributionIds": [],
+      "repositories": []
+    },
+    {
+      "id": "pti",
+      "name": "Parallel Squared Technology Institute",
+      "field": "Biology",
+      "description": "Large-scale protein analysis technologies.",
+      "offer": "Protein quantification, data processing and measurement uncertainty.",
+      "next": "Locate public analysis pipelines and reference datasets; register a specific reproducibility or numerical check.",
+      "status": "Prospective",
+      "profile": "https://www.convergentresearch.org/ecosystem/pti",
+      "page": "/cross-fro/pti/",
+      "membership": "active FRO listed by Convergent Research",
+      "contributionIds": [],
+      "repositories": []
+    },
+    {
+      "id": "rlt-fro",
+      "name": "RLT-FRO",
+      "field": "Independent proposal",
+      "description": "Verification infrastructure across scientific software.",
+      "offer": "Shared claim specifications, proof replay and contribution records.",
+      "next": "Develop the cross-FRO workflow and refine the unsubmitted organizational proposal using concrete research experience.",
+      "status": "In progress",
+      "profile": "/about.html",
+      "page": "/cross-fro/rlt-fro/",
+      "membership": "proposed independent organization",
+      "contributionIds": [],
+      "repositories": [
+        "https://github.com/thinkthoughts/rlt",
+        "https://github.com/thinkthoughts/rlt-fro"
+      ]
+    }
+  ]
+}
