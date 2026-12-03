@@ -230,6 +230,19 @@
       "verification": "Operator-executed VPS runner and results integrity PASS; 21 tests each mode, eight expected baseline failures; 17 of 52 study cases corrected, 35 numerically unchanged; isolated 146 and combined 177 passes each mode, three expected skips per expanded suite; Ruff and tree comparison PASS.",
       "observed": "2026-12-03",
       "observation": "GitHub confirms open, non-draft, unmerged at submitted head; zero issue and inline review comments. Full upstream CI, external review and production validation outstanding. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6E.3-ASSESSMENT.md"
+    },
+    {
+      "id": "RT-6F.1",
+      "repository": "CWorthy-ocean/roms-tools",
+      "title": "Correct physical-depth bottom masking in ROMSOutput.regrid",
+      "commit": "15ca6d8c637f30cd23f026fd22604e84dc300d11",
+      "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/749",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "VPS reproduction and integrity PASS; 45 analytic scenarios; five expected baseline failures; 15 negative controls; isolated 52 and combined 182 tests passed per mode with three expected skips; 56 additional isolated/combined probe executions; Ruff and tree comparison PASS.",
+      "observed": "2026-12-03",
+      "observation": "GitHub confirms open, non-draft and unmerged at submitted head; zero issue and inline review comments. Full upstream CI, external review and production validation outstanding. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6F.1-ASSESSMENT.md"
     }
   ]
 }
