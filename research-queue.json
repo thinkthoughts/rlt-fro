@@ -84,9 +84,30 @@
       "next": "Resolve exact integration benchmark failure."
     },
     {
-      "id": "RLT-GPU-001",
+      "id": "RLT-GPU-001A",
+      "status": "evidence_received",
+      "revision": "7f3438b4",
+      "baseline": "dae6c1a185de4e63f889e7cc0638ba3892ce8230",
+      "package": "RLT-GPU-001.tar.gz",
+      "evidence": "evidence/RLT-GPU-001/RECEIPT.md",
+      "next": "Independent VPS reproduction; stored-bit/endian, integer, packing and missing-value probes; bugfix submission gates."
+    },
+    {
+      "id": "RLT-GPU-001B",
+      "status": "evidence_received",
+      "revision": "0d7cb62a",
+      "baseline": "dae6c1a185de4e63f889e7cc0638ba3892ce8230",
+      "package": "RLT-GPU-001.tar.gz",
+      "dependencies": [
+        "RLT-GPU-001A"
+      ],
+      "evidence": "evidence/RLT-GPU-001/RECEIPT.md",
+      "next": "Independent interface verification, empty-record/error/strict cases; dependent interface submission after A."
+    },
+    {
+      "id": "RLT-GPU-002",
       "status": "investigation",
-      "next": "Claude comparison-tool audit; portable synthetic NetCDF evidence, no GPU physics validation."
+      "next": "Claude sibling-tool stored-bit correspondence investigation; verify shared implementation and prior evidence where archived files are available."
     },
     {
       "id": "RLT-OM-001",
@@ -184,6 +205,18 @@
     {
       "id": "RT-6G-S3",
       "topic": "Unique but unsorted source longitude robustness"
+    },
+    {
+      "id": "RLT-GPU-001-P1",
+      "topic": "Default missing-variable acceptance policy"
+    },
+    {
+      "id": "RLT-GPU-001-P2",
+      "topic": "Attribute and packing metadata correspondence policy"
+    },
+    {
+      "id": "RLT-GPU-001-P3",
+      "topic": "Signed-zero scientific acceptance policy"
     }
   ]
 }
