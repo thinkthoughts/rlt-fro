@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "observed": "2026-12-03",
+  "purpose": "Persistent independent research backlog; contribution status is maintained separately in contributions.json.",
+  "policy": {
+    "cadence": "Use remaining Claude allowance before the Friday 00:00 reset for substantive research and portable evidence; after reset prioritize independent backlog verification, then resume Claude development when caught up. Do not skip verification gates. Reset timing is operator-reported.",
+    "lifecycle": [
+      "specified",
+      "investigation",
+      "evidence_received",
+      "independent_reproduction",
+      "adversarial_and_regression_verification",
+      "submission_ready",
+      "submitted",
+      "maintainer_review"
+    ],
+    "hold": "Specification proposals and unresolved dependencies remain HOLD; reported tests do not establish scientific acceptance."
+  },
+  "items": [
+    {
+      "id": "RT-6F.1",
+      "priority": 1,
+      "status": "evidence_received",
+      "revision": "06eb9b17",
+      "baseline": "ede4fe6282c501e0b7d13dcc86b4b10e09609f47",
+      "package": "RT-6F.tar.gz",
+      "evidence": "evidence/RT-6/RT-6F.1-RECEIPT.md",
+      "next": "VPS archive and runner, results integrity, additional time-record and conflicting depth-label probes, expanded upstream suites, composition, tree identity and Ruff."
+    },
+    {
+      "id": "RT-6G.1",
+      "priority": 2,
+      "status": "evidence_received",
+      "revision": "e327edd7",
+      "baseline": "ede4fe6282c501e0b7d13dcc86b4b10e09609f47",
+      "package": "RT-6G.tar.gz",
+      "evidence": "evidence/RT-6/RT-6G.1-RECEIPT.md",
+      "next": "Independent VPS replay, evidence integrity, duplicate-column correspondence and forcing consumer scope, expanded upstream suites, composition, submission gates."
+    },
+    {
+      "id": "RLT-HVF-004",
+      "priority": 3,
+      "status": "independent_reproduction",
+      "next": "Complete velocity-coordinate correspondence acceptance; production files unavailable."
+    },
+    {
+      "id": "RLT-CSTAR-002",
+      "priority": 4,
+      "status": "adversarial_and_regression_verification",
+      "revision": "e6542de465f486b799557baa7c7c6055ae5f9c61",
+      "next": "Review outstanding integration and submission scope; distinguish runtime PR #989."
+    },
+    {
+      "id": "RLT-HVF-003",
+      "status": "hold_dependency",
+      "revision": "73042d00481770e549f6b2ccddab9c88b6273403",
+      "dependencies": [
+        "https://github.com/CWorthy-ocean/hvalfjordur-recipes/pull/3"
+      ],
+      "next": "Revalidate after metadata dependency."
+    },
+    {
+      "id": "RT-3",
+      "status": "hold_dependency",
+      "revision": "a8b7411d9ac4de61b7e3e9c907ec10abc6fb71dd",
+      "dependencies": [
+        "https://github.com/CWorthy-ocean/roms-tools/pull/743"
+      ],
+      "next": "Revalidate dependent CDR units candidate."
+    },
+    {
+      "id": "RT-5",
+      "status": "hold_dependency",
+      "revision": "65597c611fe596f33b8bca8028f081a28b9a1abd",
+      "dependencies": [
+        "https://github.com/CWorthy-ocean/roms-tools/pull/742"
+      ],
+      "next": "Revalidate stable stretching candidate."
+    },
+    {
+      "id": "UR-2",
+      "status": "hold_failed_gate",
+      "revision": "afc9c1055309e93937db78a374d443f3d4d7be5a",
+      "next": "Resolve exact integration benchmark failure."
+    },
+    {
+      "id": "RLT-GPU-001",
+      "status": "investigation",
+      "next": "Claude comparison-tool audit; portable synthetic NetCDF evidence, no GPU physics validation."
+    },
+    {
+      "id": "RLT-OM-001",
+      "status": "specified",
+      "next": "Investigate ocean-metrics source-level defects."
+    },
+    {
+      "id": "RLT-DIY",
+      "status": "independent_reproduction",
+      "next": "DSC-002A/B/C and DIY-VER-020B acceptance; D1 chain/signature, S1 comparability, P6 CI."
+    },
+    {
+      "id": "RLT-QEC-001",
+      "status": "adversarial_and_regression_verification",
+      "next": "Independent GF(2) correspondence audit."
+    },
+    {
+      "id": "RLT-RH-001",
+      "status": "specified",
+      "next": "Further statement and proof correspondence."
+    },
+    {
+      "id": "IntelligenceRegulation",
+      "status": "adversarial_and_regression_verification",
+      "next": "Replay and regression verification of two existing draft PRs."
+    },
+    {
+      "id": "RLT-core",
+      "status": "specified",
+      "next": "Extend prover and registered definitions."
+    },
+    {
+      "id": "RLT-Vesper",
+      "status": "specified",
+      "next": "Visual research interface; lowest priority."
+    },
+    {
+      "id": "RT-6D",
+      "status": "submitted",
+      "pr": 744
+    },
+    {
+      "id": "RT-6E.1A.1",
+      "status": "submitted",
+      "pr": 745
+    },
+    {
+      "id": "RT-6E.2-r1",
+      "status": "submitted",
+      "pr": 746
+    },
+    {
+      "id": "RT-6E.3",
+      "status": "submitted",
+      "pr": 747
+    }
+  ],
+  "specificationHolds": [
+    {
+      "id": "RT-6C",
+      "topic": "Coastal velocity masking sensitivity"
+    },
+    {
+      "id": "RT-6E.1B",
+      "topic": "Unpaired staggered fields and transport semantics"
+    },
+    {
+      "id": "RT-6E.3B",
+      "topic": "Great-circle staggered-coordinate geometry"
+    },
+    {
+      "id": "RT-6F-P1",
+      "topic": "Physical-depth mixing over steep bathymetry"
+    },
+    {
+      "id": "RT-6F-P2",
+      "topic": "Above-surface values"
+    },
+    {
+      "id": "RT-6F-P3",
+      "topic": "Exact-bottom ties and float32 precision"
+    },
+    {
+      "id": "RT-6F-P4",
+      "topic": "Plotting bottom mask"
+    },
+    {
+      "id": "RT-6G-S1",
+      "topic": "Exact-pole source row consistency"
+    },
+    {
+      "id": "RT-6G-S2",
+      "topic": "Latitude-longitude versus geodesic interpolation"
+    },
+    {
+      "id": "RT-6G-S3",
+      "topic": "Unique but unsorted source longitude robustness"
+    }
+  ]
+}
