@@ -1,0 +1,249 @@
+{
+  "baseline": "54e3f5f34db6b6acd0b8f35bceb2ef518210deb4",
+  "numpy": "2.3.5",
+  "witness": {
+    "requested": 492,
+    "arange_count": 493,
+    "linspace_count": 492,
+    "arange_last": -21.608574709821447,
+    "linspace_last": -21.608874547168924,
+    "linspace_strictly_increasing": true,
+    "linspace_half_open": true
+  },
+  "sample": {
+    "trials": 200000,
+    "arange_count_mismatches": 9858,
+    "candidate_count_failures": 0,
+    "candidate_geometry_failures": 0
+  },
+  "domains": {
+    "Iceland0": {
+      "nominal_xi_eta": [
+        512,
+        512
+      ],
+      "synthetic_rho_xi_eta": [
+        514,
+        514
+      ],
+      "native_spacing_m": 2500,
+      "current_target_spacing_m": [
+        2495.136186770428,
+        2495.136186770428
+      ],
+      "axis_aligned_candidate_spacing_m": [
+        2495.136186770428,
+        2495.136186770428
+      ],
+      "current_lon": {
+        "requested": 514,
+        "arange_count": 514,
+        "linspace_count": 514,
+        "arange_last": 4.935471085409645,
+        "linspace_last": 4.935471085409755,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "current_lat": {
+        "requested": 514,
+        "arange_count": 514,
+        "linspace_count": 514,
+        "arange_last": 75.85657534966977,
+        "linspace_last": 75.85657534966873,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "candidate_lon": {
+        "requested": 514,
+        "arange_count": 514,
+        "linspace_count": 514,
+        "arange_last": 4.935471085409645,
+        "linspace_last": 4.935471085409755,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "candidate_lat": {
+        "requested": 514,
+        "arange_count": 514,
+        "linspace_count": 514,
+        "arange_last": 75.85657534966977,
+        "linspace_last": 75.85657534966873,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      }
+    },
+    "Iceland1": {
+      "nominal_xi_eta": [
+        512,
+        384
+      ],
+      "synthetic_rho_xi_eta": [
+        514,
+        386
+      ],
+      "native_spacing_m": 750,
+      "current_target_spacing_m": [
+        996.7616580310881,
+        561.7704280155642
+      ],
+      "axis_aligned_candidate_spacing_m": [
+        748.5408560311284,
+        748.0569948186528
+      ],
+      "current_lon": {
+        "requested": 386,
+        "arange_count": 386,
+        "linspace_count": 386,
+        "arange_last": -13.700519993497487,
+        "linspace_last": -13.70051999349796,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "current_lat": {
+        "requested": 514,
+        "arange_count": 514,
+        "linspace_count": 514,
+        "arange_last": 66.92129035650358,
+        "linspace_last": 66.92129035650437,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "candidate_lon": {
+        "requested": 514,
+        "arange_count": 514,
+        "linspace_count": 514,
+        "arange_last": -13.695358674376742,
+        "linspace_last": -13.695358674377074,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "candidate_lat": {
+        "requested": 386,
+        "arange_count": 386,
+        "linspace_count": 386,
+        "arange_last": 66.91961209914712,
+        "linspace_last": 66.91961209914578,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      }
+    },
+    "Iceland2": {
+      "nominal_xi_eta": [
+        512,
+        512
+      ],
+      "synthetic_rho_xi_eta": [
+        514,
+        514
+      ],
+      "native_spacing_m": 200,
+      "current_target_spacing_m": [
+        199.61089494163423,
+        199.61089494163423
+      ],
+      "axis_aligned_candidate_spacing_m": [
+        199.61089494163423,
+        199.61089494163423
+      ],
+      "current_lon": {
+        "requested": 514,
+        "arange_count": 514,
+        "linspace_count": 514,
+        "arange_last": -19.55076231316701,
+        "linspace_last": -19.55076231316722,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "current_lat": {
+        "requested": 514,
+        "arange_count": 514,
+        "linspace_count": 514,
+        "arange_last": 65.24752602797446,
+        "linspace_last": 65.2475260279735,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "candidate_lon": {
+        "requested": 514,
+        "arange_count": 514,
+        "linspace_count": 514,
+        "arange_last": -19.55076231316701,
+        "linspace_last": -19.55076231316722,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "candidate_lat": {
+        "requested": 514,
+        "arange_count": 514,
+        "linspace_count": 514,
+        "arange_last": 65.24752602797446,
+        "linspace_last": 65.2475260279735,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      }
+    },
+    "Iceland3": {
+      "nominal_xi_eta": [
+        640,
+        384
+      ],
+      "synthetic_rho_xi_eta": [
+        642,
+        386
+      ],
+      "native_spacing_m": 50,
+      "current_target_spacing_m": [
+        83.03108808290155,
+        29.98442367601246
+      ],
+      "axis_aligned_candidate_spacing_m": [
+        49.92211838006231,
+        49.870466321243526
+      ],
+      "current_lon": {
+        "requested": 386,
+        "arange_count": 386,
+        "linspace_count": 386,
+        "arange_last": -21.01530257515727,
+        "linspace_last": -21.01530257515688,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "current_lat": {
+        "requested": 642,
+        "arange_count": 642,
+        "linspace_count": 642,
+        "arange_last": 64.49815329348401,
+        "linspace_last": 64.4981532934804,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "candidate_lon": {
+        "requested": 642,
+        "arange_count": 642,
+        "linspace_count": 642,
+        "arange_last": -21.014614131815108,
+        "linspace_last": -21.014614131815215,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      },
+      "candidate_lat": {
+        "requested": 386,
+        "arange_count": 386,
+        "linspace_count": 386,
+        "arange_last": 64.4979741399457,
+        "linspace_last": 64.49797413994305,
+        "linspace_strictly_increasing": true,
+        "linspace_half_open": true
+      }
+    }
+  },
+  "precision_limit_witness": [
+    1.0,
+    1.0,
+    1.0,
+    1.0000000000000002
+  ],
+  "precision_limit_strictly_increasing": false,
+  "limitations": "Synthetic axis-aligned grids only; Iceland0 rotation not modeled. Actual rho dimensions and intended endpoint/resolution convention require confirmation. No xESMF or model output comparison."
+}
