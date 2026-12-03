@@ -19,17 +19,17 @@
   "items": [
     {
       "id": "RT-6F.1",
-      "priority": 1,
-      "status": "evidence_received",
-      "revision": "06eb9b17",
+      "status": "submitted",
+      "revision": "15ca6d8c637f30cd23f026fd22604e84dc300d11",
       "baseline": "ede4fe6282c501e0b7d13dcc86b4b10e09609f47",
       "package": "RT-6F.tar.gz",
-      "evidence": "evidence/RT-6/RT-6F.1-RECEIPT.md",
-      "next": "VPS archive and runner, results integrity, additional time-record and conflicting depth-label probes, expanded upstream suites, composition, tree identity and Ruff."
+      "evidence": "evidence/RT-6/RT-6F.1-ASSESSMENT.md",
+      "next": "Await upstream review and CI; production validation remains outstanding.",
+      "pr": 749
     },
     {
       "id": "RT-6G.1",
-      "priority": 2,
+      "priority": 1,
       "status": "evidence_received",
       "revision": "e327edd7",
       "baseline": "ede4fe6282c501e0b7d13dcc86b4b10e09609f47",
