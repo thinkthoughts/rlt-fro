@@ -178,6 +178,19 @@
       "verification": "Independent implementation audit PASS: 39 tests in two environments; 13/14 mutations rejected with one redundant survivor; 285,726 exact reference comparisons; 12 real xESMF synthetic-grid comparisons, five excess-point cases corrected.",
       "observed": "2026-12-02",
       "observation": "Frozen candidate stacked on metadata PR #3; submission deferred. Source-coordinate NaNs now rejected; axis pairing, staggering and bilinear method preserved. Production manifestation and scientific suitability unverified. Audit record: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RLT-HVF-002-003/FINAL-AUDIT.md"
+    },
+    {
+      "id": "RT-6D",
+      "repository": "CWorthy-ocean/roms-tools",
+      "title": "Fix vertical regridding of automatically included velocity components",
+      "commit": "5a5fc48220549789e065595c07194d8e365d98d0",
+      "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/744",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "Operator-reported standalone three baseline failures / zero candidate failures; six numerical comparisons; 15 targeted upstream tests passed; three expected baseline regression failures. No external independent audit or full suite.",
+      "observed": "2026-12-02",
+      "observation": "GitHub confirms open, non-draft, unmerged; zero issue and inline review comments at check. No acknowledgment recorded. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/ASSESSMENT.md"
     }
   ]
 }
