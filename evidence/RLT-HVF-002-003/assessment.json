@@ -1,0 +1,949 @@
+{
+ "baseline": "54e3f5f34db6b6acd0b8f35bceb2ef518210deb4",
+ "research_commit": "7531f2eb5b301aa1cfbed19f07013c107716ca23",
+ "python": "3.13.18",
+ "numpy": "2.3.5",
+ "xarray": "2026.9.0",
+ "roms_tools": "5.4.0",
+ "witness": {
+  "counts": {
+   "arange": 493,
+   "linspace_halfopen": 492,
+   "linspace_closed": 492
+  },
+  "arange_last": -21.608574709821447,
+  "b": -21.608574709821195,
+  "arange_extra_point_minus_b": -2.5224267119483557e-13,
+  "predicted_arange_count": 493
+ },
+ "randomized": {
+  "script_range_negative": {
+   "trials": 200000,
+   "range": [
+    -30,
+    -15
+   ],
+   "arange_mismatch": 9945,
+   "arange_count_values": [
+    0,
+    1
+   ],
+   "predictor_disagreements": 0,
+   "extra_point_lt_b": 4937,
+   "extra_point_eq_b": 0,
+   "extra_point_gt_b": 5008,
+   "halfopen_prefix_max_ulp": 1190,
+   "halfopen_count_fail": 0,
+   "halfopen_geometry_fail": 0,
+   "closed_count_fail": 0,
+   "closed_endpoints_exact_fail": 0,
+   "closed_monotone_fail": 0,
+   "arange_mismatch_rate": 0.049725
+  },
+  "roms_tools_range_0_360": {
+   "trials": 200000,
+   "range": [
+    320,
+    350
+   ],
+   "arange_mismatch": 9914,
+   "arange_count_values": [
+    0,
+    1
+   ],
+   "predictor_disagreements": 0,
+   "extra_point_lt_b": 4964,
+   "extra_point_eq_b": 0,
+   "extra_point_gt_b": 4950,
+   "halfopen_prefix_max_ulp": 598,
+   "halfopen_count_fail": 0,
+   "halfopen_geometry_fail": 0,
+   "closed_count_fail": 0,
+   "closed_endpoints_exact_fail": 0,
+   "closed_monotone_fail": 0,
+   "arange_mismatch_rate": 0.04957
+  },
+  "latitude_range": {
+   "trials": 200000,
+   "range": [
+    60,
+    70
+   ],
+   "arange_mismatch": 9828,
+   "arange_count_values": [
+    0,
+    1
+   ],
+   "predictor_disagreements": 0,
+   "extra_point_lt_b": 4892,
+   "extra_point_eq_b": 10,
+   "extra_point_gt_b": 4926,
+   "halfopen_prefix_max_ulp": 598,
+   "halfopen_count_fail": 0,
+   "halfopen_geometry_fail": 0,
+   "closed_count_fail": 0,
+   "closed_endpoints_exact_fail": 0,
+   "closed_monotone_fail": 0,
+   "arange_mismatch_rate": 0.04914
+  }
+ },
+ "mismatch_rate_by_n": {
+  "256": 0.0,
+  "384": 0.0,
+  "386": 0.06075,
+  "512": 0.0,
+  "514": 0.0,
+  "640": 0.0,
+  "642": 0.01675,
+  "492": 0.12775,
+  "493": 0.128
+ },
+ "grids": {
+  "Iceland0": {
+   "rho_dims": {
+    "eta_rho": 514,
+    "xi_rho": 514
+   },
+   "lon_range": [
+    320.6944664067932,
+    352.94948281512575
+   ],
+   "lat_range": [
+    55.45804175930058,
+    70.10901037345643
+   ],
+   "lon_in_0_360": true,
+   "native_dx_m": 2495.774005143467,
+   "native_dy_m": 2495.773576414524,
+   "mean_angle_deg": -19.993074272985027,
+   "lon_variation_along_eta_in_native_cells": 189.46085671714164,
+   "pairings": {
+    "current_lon_from_eta": {
+     "arange": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 3191.4844309582536,
+      "dlat_m": 3169.637992664696,
+      "lon_last_minus_max_m": -3191.484430556413,
+      "lat_last_minus_max_m": -3169.6379926939308,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.3769322775515148
+     },
+     "linspace_halfopen": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 3191.48443095747,
+      "dlat_m": 3169.6379926647514,
+      "lon_last_minus_max_m": -3191.4844309582536,
+      "lat_last_minus_max_m": -3169.6379926654863,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.3769322775515148,
+      "max_ulp_vs_arange_prefix": 139
+     },
+     "linspace_closed": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 3197.7056481718137,
+      "dlat_m": 3175.8166242294014,
+      "lon_last_minus_max_m": 0.0,
+      "lat_last_minus_max_m": 0.0,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.3794152825932262
+     }
+    },
+    "aligned_lon_from_xi": {
+     "arange": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 3191.4844309582536,
+      "dlat_m": 3169.637992664696,
+      "lon_last_minus_max_m": -3191.484430556413,
+      "lat_last_minus_max_m": -3169.6379926939308,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.3769322775515148
+     },
+     "linspace_halfopen": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 3191.48443095747,
+      "dlat_m": 3169.6379926647514,
+      "lon_last_minus_max_m": -3191.4844309582536,
+      "lat_last_minus_max_m": -3169.6379926654863,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.3769322775515148,
+      "max_ulp_vs_arange_prefix": 139
+     },
+     "linspace_closed": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 3197.7056481718137,
+      "dlat_m": 3175.8166242294014,
+      "lon_last_minus_max_m": 0.0,
+      "lat_last_minus_max_m": 0.0,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.3794152825932262
+     }
+    }
+   },
+   "roms_tools_regrid_reference": {
+    "hres_deg": 0.049073455258278324,
+    "n_lon": 661,
+    "n_lat": 321,
+    "dlon_m": 2542.895927791815,
+    "dlat_m": 5560.021221585126,
+    "fraction_outside_domain": 0.4449738666515852
+   }
+  },
+  "Iceland1": {
+   "rho_dims": {
+    "eta_rho": 386,
+    "xi_rho": 514
+   },
+   "lon_range": [
+    333.33616486163385,
+    341.46383513836616
+   ],
+   "lat_range": [
+    62.20161421797532,
+    64.84822007413473
+   ],
+   "lon_in_0_360": true,
+   "native_dx_m": 749.9355011861065,
+   "native_dy_m": 749.9354895520705,
+   "mean_angle_deg": 7.881708296510294e-16,
+   "lon_variation_along_eta_in_native_cells": 22.294696297196488,
+   "pairings": {
+    "current_lon_from_eta": {
+     "arange": {
+      "n_lon": 386,
+      "n_lat": 514,
+      "requested": [
+       386,
+       514
+      ],
+      "dlon_m": 1043.8392814118693,
+      "dlat_m": 572.5752811449042,
+      "lon_last_minus_max_m": -1043.839281944464,
+      "lat_last_minus_max_m": -572.5752810200643,
+      "target_points": 198404,
+      "fraction_outside_domain": 0.06239793552549344
+     },
+     "linspace_halfopen": {
+      "n_lon": 386,
+      "n_lat": 514,
+      "requested": [
+       386,
+       514
+      ],
+      "dlon_m": 1043.839281413245,
+      "dlat_m": 572.5752811446608,
+      "lon_last_minus_max_m": -1043.839281414687,
+      "lat_last_minus_max_m": -572.5752811449042,
+      "target_points": 198404,
+      "fraction_outside_domain": 0.06239793552549344,
+      "max_ulp_vs_arange_prefix": 188
+     },
+     "linspace_closed": {
+      "n_lon": 386,
+      "n_lat": 514,
+      "requested": [
+       386,
+       514
+      ],
+      "dlon_m": 1046.5505522740625,
+      "dlat_m": 573.6914122969902,
+      "lon_last_minus_max_m": 0.0,
+      "lat_last_minus_max_m": 0.0,
+      "target_points": 198404,
+      "fraction_outside_domain": 0.06669220378621399
+     }
+    },
+    "aligned_lon_from_xi": {
+     "arange": {
+      "n_lon": 514,
+      "n_lat": 386,
+      "requested": [
+       514,
+       386
+      ],
+      "dlon_m": 783.8948689220505,
+      "dlat_m": 762.444804426073,
+      "lon_last_minus_max_m": -783.8948685021743,
+      "lat_last_minus_max_m": -762.4448043178236,
+      "target_points": 198404,
+      "fraction_outside_domain": 0.06259954436402493
+     },
+     "linspace_halfopen": {
+      "n_lon": 514,
+      "n_lat": 386,
+      "requested": [
+       514,
+       386
+      ],
+      "dlon_m": 783.8948689212319,
+      "dlat_m": 762.4448044257938,
+      "lon_last_minus_max_m": -783.8948689220505,
+      "lat_last_minus_max_m": -762.4448044252808,
+      "target_points": 198404,
+      "fraction_outside_domain": 0.06259954436402493,
+      "max_ulp_vs_arange_prefix": 149
+     },
+     "linspace_closed": {
+      "n_lon": 514,
+      "n_lat": 386,
+      "requested": [
+       514,
+       386
+      ],
+      "dlon_m": 785.4229290945693,
+      "dlat_m": 764.4251805411842,
+      "lon_last_minus_max_m": 0.0,
+      "lat_last_minus_max_m": 0.0,
+      "target_points": 198404,
+      "fraction_outside_domain": 0.06685349085703918
+     }
+    }
+   },
+   "roms_tools_regrid_reference": {
+    "hres_deg": 0.015127565634447502,
+    "n_lon": 595,
+    "n_lat": 199,
+    "dlon_m": 751.1227711925746,
+    "dlat_m": 1684.8549156318563,
+    "fraction_outside_domain": 0.258460369072252
+   }
+  },
+  "Iceland2": {
+   "rho_dims": {
+    "eta_rho": 514,
+    "xi_rho": 514
+   },
+   "lon_range": [
+    336.6145803732164,
+    338.78541962678355
+   ],
+   "lat_range": [
+    63.92486546606987,
+    64.85132417500667
+   ],
+   "lon_in_0_360": true,
+   "native_dx_m": 199.99783082851167,
+   "native_dy_m": 199.99783060757696,
+   "mean_angle_deg": 3.0458055695328978e-15,
+   "lon_variation_along_eta_in_native_cells": 8.473292516718548,
+   "pairings": {
+    "current_lon_from_eta": {
+     "arange": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 203.0155148963066,
+      "dlat_m": 200.43307714437384,
+      "lon_last_minus_max_m": -203.0155155630131,
+      "lat_last_minus_max_m": -200.43307715543716,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.021116898060530853
+     },
+     "linspace_halfopen": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 203.01551489760624,
+      "dlat_m": 200.4330771443954,
+      "lon_last_minus_max_m": -203.0155148963066,
+      "lat_last_minus_max_m": -200.4330771443754,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.021116898060530853,
+      "max_ulp_vs_arange_prefix": 244
+     },
+     "linspace_closed": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 203.4112566420435,
+      "dlat_m": 200.8237848971135,
+      "lon_last_minus_max_m": 0.0,
+      "lat_last_minus_max_m": 0.0,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.024905751790337494
+     }
+    },
+    "aligned_lon_from_xi": {
+     "arange": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 203.0155148963066,
+      "dlat_m": 200.43307714437384,
+      "lon_last_minus_max_m": -203.0155155630131,
+      "lat_last_minus_max_m": -200.43307715543716,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.021116898060530853
+     },
+     "linspace_halfopen": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 203.01551489760624,
+      "dlat_m": 200.4330771443954,
+      "lon_last_minus_max_m": -203.0155148963066,
+      "lat_last_minus_max_m": -200.4330771443754,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.021116898060530853,
+      "max_ulp_vs_arange_prefix": 244
+     },
+     "linspace_closed": {
+      "n_lon": 514,
+      "n_lat": 514,
+      "requested": [
+       514,
+       514
+      ],
+      "dlon_m": 203.4112566420435,
+      "dlat_m": 200.8237848971135,
+      "lon_last_minus_max_m": 0.0,
+      "lat_last_minus_max_m": 0.0,
+      "target_points": 264196,
+      "fraction_outside_domain": 0.024905751790337494
+     }
+    }
+   },
+   "roms_tools_regrid_reference": {
+    "hres_deg": 0.004160644436920775,
+    "n_lon": 721,
+    "n_lat": 481,
+    "dlon_m": 200.28731300943554,
+    "dlat_m": 463.3351017987605,
+    "fraction_outside_domain": 0.6726076337726823
+   }
+  },
+  "Iceland3": {
+   "rho_dims": {
+    "eta_rho": 386,
+    "xi_rho": 642
+   },
+   "lon_range": [
+    337.9863431661235,
+    338.6536568338765
+   ],
+   "lat_range": [
+    64.23806880221048,
+    64.41155539118732
+   ],
+   "lon_in_0_360": true,
+   "native_dx_m": 49.99998088678404,
+   "native_dy_m": 49.99998088333795,
+   "mean_angle_deg": 1.936522276181194e-14,
+   "lon_variation_along_eta_in_native_cells": 2.007971119370427,
+   "pairings": {
+    "current_lon_from_eta": {
+     "arange": {
+      "n_lon": 386,
+      "n_lat": 642,
+      "requested": [
+       386,
+       642
+      ],
+      "dlon_m": 83.29263600777271,
+      "dlat_m": 30.049505183323976,
+      "lon_last_minus_max_m": -83.29263549289756,
+      "lat_last_minus_max_m": -30.04950492258222,
+      "target_points": 247812,
+      "fraction_outside_domain": 0.0060933288137782204
+     },
+     "linspace_halfopen": {
+      "n_lon": 386,
+      "n_lat": 642,
+      "requested": [
+       386,
+       642
+      ],
+      "dlon_m": 83.29263600643537,
+      "dlat_m": 30.0495051829172,
+      "lon_last_minus_max_m": -83.29263600777271,
+      "lat_last_minus_max_m": -30.049505183323976,
+      "target_points": 247812,
+      "fraction_outside_domain": 0.0060933288137782204,
+      "max_ulp_vs_arange_prefix": 188
+     },
+     "linspace_closed": {
+      "n_lon": 386,
+      "n_lat": 642,
+      "requested": [
+       386,
+       642
+      ],
+      "dlon_m": 83.50898051554647,
+      "dlat_m": 30.096384286167318,
+      "lon_last_minus_max_m": 0.0,
+      "lat_last_minus_max_m": 0.0,
+      "target_points": 247812,
+      "fraction_outside_domain": 0.010209352250899917
+     }
+    },
+    "aligned_lon_from_xi": {
+     "arange": {
+      "n_lon": 642,
+      "n_lat": 386,
+      "requested": [
+       642,
+       386
+      ],
+      "dlon_m": 50.07937305133403,
+      "dlat_m": 49.97871069218132,
+      "lon_last_minus_max_m": -50.07937258027804,
+      "lat_last_minus_max_m": -49.97871094344156,
+      "target_points": 247812,
+      "fraction_outside_domain": 0.005726114958113371
+     },
+     "linspace_halfopen": {
+      "n_lon": 642,
+      "n_lat": 386,
+      "requested": [
+       642,
+       386
+      ],
+      "dlon_m": 50.07937305059916,
+      "dlat_m": 49.97871069283395,
+      "lon_last_minus_max_m": -50.07937305133403,
+      "lat_last_minus_max_m": -49.97871069218132,
+      "target_points": 247812,
+      "fraction_outside_domain": 0.005726114958113371,
+      "max_ulp_vs_arange_prefix": 172
+     },
+     "linspace_closed": {
+      "n_lon": 642,
+      "n_lat": 386,
+      "requested": [
+       642,
+       386
+      ],
+      "dlon_m": 50.15749999763711,
+      "dlat_m": 50.10852552580066,
+      "lon_last_minus_max_m": 0.0,
+      "lat_last_minus_max_m": 0.0,
+      "target_points": 247812,
+      "fraction_outside_domain": 0.009838103078139926
+     }
+    }
+   },
+   "roms_tools_regrid_reference": {
+    "hres_deg": 0.001037781553894956,
+    "n_lon": 1929,
+    "n_lat": 965,
+    "dlon_m": 49.978918871290254,
+    "dlat_m": 115.35313737728477,
+    "fraction_outside_domain": 0.9424695874530281
+   }
+  }
+ },
+ "rotation_sweep": {
+  "0.0": {
+   "mean_angle_deg": 1.936522276181194e-14,
+   "current": {
+    "n_lon": 386,
+    "n_lat": 642,
+    "dlon_m": 83.29263600643537,
+    "dlat_m": 30.0495051829172,
+    "fraction_outside_domain": 0.0060933288137782204
+   },
+   "aligned": {
+    "n_lon": 642,
+    "n_lat": 386,
+    "dlon_m": 50.07937305059916,
+    "dlat_m": 49.97871069283395,
+    "fraction_outside_domain": 0.005726114958113371
+   },
+   "native": [
+    49.99998088678404,
+    49.99998088333795
+   ]
+  },
+  "-20.0": {
+   "mean_angle_deg": -19.999879954790675,
+   "current": {
+    "n_lon": 386,
+    "n_lat": 642,
+    "dlon_m": 95.08005958389357,
+    "dlat_m": 45.250158110080555,
+    "fraction_outside_domain": 0.4213435991800236
+   },
+   "aligned": {
+    "n_lon": 642,
+    "n_lat": 386,
+    "dlon_m": 57.166515575359746,
+    "dlat_m": 75.26062566495295,
+    "fraction_outside_domain": 0.42132342259454747
+   },
+   "native": [
+    49.99998088678385,
+    49.99998088333803
+   ]
+  },
+  "45.0": {
+   "mean_angle_deg": 44.999813242840176,
+   "current": {
+    "n_lon": 386,
+    "n_lat": 642,
+    "dlon_m": 93.97479456013521,
+    "dlat_m": 56.50237875836752,
+    "fraction_outside_domain": 0.531116330121221
+   },
+   "aligned": {
+    "n_lon": 642,
+    "n_lat": 386,
+    "dlon_m": 56.50197928381955,
+    "dlat_m": 93.97545897117195,
+    "fraction_outside_domain": 0.531172824560554
+   },
+   "native": [
+    49.99998088678396,
+    49.99998088333801
+   ]
+  },
+  "90.0": {
+   "mean_angle_deg": -1.8039273151236813e-13,
+   "current": {
+    "n_lon": 386,
+    "n_lat": 642,
+    "dlon_m": 50.132856678312336,
+    "dlat_m": 49.94552344075006,
+    "fraction_outside_domain": 0.006775297402869862
+   },
+   "aligned": {
+    "n_lon": 642,
+    "n_lat": 386,
+    "dlon_m": 30.14218485643108,
+    "dlat_m": 83.07001567088255,
+    "fraction_outside_domain": 0.00789711555534034
+   },
+   "native": [
+    49.999980886784144,
+    49.99998088333877
+   ]
+  }
+ },
+ "edge_cases": {
+  "degenerate_a_eq_b": {
+   "arange": {
+    "ok": false,
+    "error": "ZeroDivisionError: float division by zero"
+   },
+   "linspace_halfopen": {
+    "ok": true,
+    "len": 10,
+    "head": [
+     338.0,
+     338.0,
+     338.0,
+     338.0
+    ],
+    "strictly_increasing": false,
+    "all_finite": true
+   },
+   "linspace_closed": {
+    "ok": true,
+    "len": 10,
+    "head": [
+     338.0,
+     338.0,
+     338.0,
+     338.0
+    ],
+    "strictly_increasing": false,
+    "all_finite": true
+   }
+  },
+  "reversed_b_lt_a": {
+   "arange": {
+    "ok": true,
+    "len": 10,
+    "head": [
+     339.0,
+     338.9,
+     338.79999999999995,
+     338.69999999999993
+    ],
+    "strictly_increasing": false,
+    "all_finite": true
+   },
+   "linspace_halfopen": {
+    "ok": true,
+    "len": 10,
+    "head": [
+     339.0,
+     338.9,
+     338.8,
+     338.7
+    ],
+    "strictly_increasing": false,
+    "all_finite": true
+   },
+   "linspace_closed": {
+    "ok": true,
+    "len": 10,
+    "head": [
+     339.0,
+     338.8888888888889,
+     338.77777777777777,
+     338.6666666666667
+    ],
+    "strictly_increasing": false,
+    "all_finite": true
+   }
+  },
+  "nan_bound": {
+   "arange": {
+    "ok": false,
+    "error": "ValueError: arange: cannot compute length"
+   },
+   "linspace_halfopen": {
+    "ok": true,
+    "len": 10,
+    "head": [
+     NaN,
+     NaN,
+     NaN,
+     NaN
+    ],
+    "strictly_increasing": false,
+    "all_finite": false
+   },
+   "linspace_closed": {
+    "ok": true,
+    "len": 10,
+    "head": [
+     NaN,
+     NaN,
+     NaN,
+     NaN
+    ],
+    "strictly_increasing": false,
+    "all_finite": false
+   }
+  },
+  "inf_bound": {
+   "arange": {
+    "ok": false,
+    "error": "ValueError: arange: cannot compute length"
+   },
+   "linspace_halfopen": {
+    "ok": true,
+    "len": 10,
+    "head": [
+     NaN,
+     Infinity,
+     Infinity,
+     Infinity
+    ],
+    "strictly_increasing": false,
+    "all_finite": false,
+    "warnings": [
+     "RuntimeWarning"
+    ]
+   },
+   "linspace_closed": {
+    "ok": true,
+    "len": 10,
+    "head": [
+     NaN,
+     Infinity,
+     Infinity,
+     Infinity
+    ],
+    "strictly_increasing": false,
+    "all_finite": false,
+    "warnings": [
+     "RuntimeWarning"
+    ]
+   }
+  },
+  "n_zero": {
+   "arange": {
+    "ok": false,
+    "error": "ZeroDivisionError: float division by zero"
+   },
+   "linspace_halfopen": {
+    "ok": true,
+    "len": 0,
+    "head": [],
+    "strictly_increasing": true,
+    "all_finite": true
+   },
+   "linspace_closed": {
+    "ok": true,
+    "len": 0,
+    "head": [],
+    "strictly_increasing": true,
+    "all_finite": true
+   }
+  },
+  "n_one": {
+   "arange": {
+    "ok": true,
+    "len": 1,
+    "head": [
+     338.0
+    ],
+    "strictly_increasing": true,
+    "all_finite": true
+   },
+   "linspace_halfopen": {
+    "ok": true,
+    "len": 1,
+    "head": [
+     338.0
+    ],
+    "strictly_increasing": true,
+    "all_finite": true
+   },
+   "linspace_closed": {
+    "ok": true,
+    "len": 1,
+    "head": [
+     338.0
+    ],
+    "strictly_increasing": true,
+    "all_finite": true
+   }
+  },
+  "spacing_below_ulp": {
+   "arange": {
+    "ok": true,
+    "len": 4,
+    "head": [
+     338.0,
+     338.0,
+     338.0,
+     338.0
+    ],
+    "strictly_increasing": false,
+    "all_finite": true
+   },
+   "linspace_halfopen": {
+    "ok": true,
+    "len": 4,
+    "head": [
+     338.0,
+     338.0,
+     338.0,
+     338.00000000000006
+    ],
+    "strictly_increasing": false,
+    "all_finite": true
+   },
+   "linspace_closed": {
+    "ok": true,
+    "len": 4,
+    "head": [
+     338.0,
+     338.0,
+     338.00000000000006,
+     338.00000000000006
+    ],
+    "strictly_increasing": false,
+    "all_finite": true
+   }
+  },
+  "spacing_near_ulp": {
+   "arange": {
+    "ok": true,
+    "len": 4,
+    "head": [
+     338.0,
+     338.00000000000006,
+     338.0000000000001,
+     338.00000000000017
+    ],
+    "strictly_increasing": true,
+    "all_finite": true
+   },
+   "linspace_halfopen": {
+    "ok": true,
+    "len": 4,
+    "head": [
+     338.0,
+     338.00000000000006,
+     338.0000000000001,
+     338.0000000000001
+    ],
+    "strictly_increasing": false,
+    "all_finite": true
+   },
+   "linspace_closed": {
+    "ok": true,
+    "len": 4,
+    "head": [
+     338.0,
+     338.00000000000006,
+     338.0000000000001,
+     338.00000000000017
+    ],
+    "strictly_increasing": true,
+    "all_finite": true
+   }
+  },
+  "script_precision_witness": {
+   "values": [
+    1.0,
+    1.0,
+    1.0,
+    1.0000000000000002
+   ],
+   "last_equals_b": true,
+   "half_open_holds": false
+  },
+  "xarray_min_skips_nan": {
+   "min": 338.0,
+   "max": 339.0
+  },
+  "sel_nearest_on_duplicate_axis": {
+   "ok": false,
+   "error": "InvalidIndexError: Reindexing only valid with uniquely valued Index objects"
+  }
+ },
+ "limitations": [
+  "Grids regenerated with installed roms-tools, not the production NetCDF files; blueprints record roms-tools 4.1.2.dev4 and the MATLAB-built Iceland3_grid_MAT.nc is not in the repository.",
+  "Coverage is geometric point-in-polygon on the rho-point perimeter; xESMF/ESMF was not executed.",
+  "Distances use a spherical metre-per-degree at the domain-centre latitude."
+ ]
+}
