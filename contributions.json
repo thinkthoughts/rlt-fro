@@ -145,26 +145,39 @@
       "repository": "CWorthy-ocean/hvalfjordur-recipes",
       "title": "Correct target longitude and latitude metadata",
       "commit": "0318f158b3bbd0c29a57e7b9b09caeed6af98936",
-      "pr": null,
+      "pr": "https://github.com/CWorthy-ocean/hvalfjordur-recipes/pull/3",
       "status": "Not acknowledged",
-      "github_state": null,
+      "github_state": "open",
       "draft": null,
       "verification": "Independent audit PASS: 3 baseline failures / 3 candidate passes; 20 mock equivalence and 8 real xESMF 0.9.2 comparisons; corrected CF coordinate identification. Actual Anvil model output untested.",
       "observed": "2026-12-02",
-      "observation": "Contributor-reported upstream PR submitted on 2026-12-02; PR number, draft/open state and maintainer review status not independently confirmed. New pytest layout and SciPy dependency documented. Audit evidence: https://github.com/thinkthoughts/rlt-fro/tree/main/evidence/RLT-HVF-001"
+      "observation": "GitHub PR confirmed open and unmerged on December 2, 2026; zero public issue comments and reviews in checked records. No substantive maintainer acknowledgment established. New pytest layout and SciPy dependency documented."
     },
     {
       "id": "RLT-CSTAR-002-runtime",
       "repository": "CWorthy-ocean/C-Star",
       "title": "Reject non-divisible ROMS simulation time windows",
       "commit": "c03532c7785ca21297fc2f7e06ba2516dd10424c",
-      "pr": null,
+      "pr": "https://github.com/CWorthy-ocean/C-Star/pull/989",
       "status": "Not acknowledged",
-      "github_state": null,
+      "github_state": "open",
       "draft": false,
       "verification": "Independent audit PASS: 1,383 affected tests and reported pre-commit gates.",
       "observed": "2026-12-02",
-      "observation": "Contributor-reported submitted; screenshot shows expected upstream checks pending. PR number not independently retrieved. Integration branch remains a separate unsubmitted candidate."
+      "observation": "GitHub PR confirmed open and unmerged on December 2, 2026; zero public issue comments and reviews in checked records. No substantive maintainer acknowledgment established. Integration branch remains separate and unsubmitted."
+    },
+    {
+      "id": "RLT-HVF-003",
+      "repository": "CWorthy-ocean/hvalfjordur-recipes",
+      "title": "Validated fixed-cardinality half-open target axes",
+      "commit": "73042d00481770e549f6b2ccddab9c88b6273403",
+      "pr": null,
+      "status": "In progress",
+      "github_state": null,
+      "draft": null,
+      "verification": "Independent implementation audit PASS: 39 tests in two environments; 13/14 mutations rejected with one redundant survivor; 285,726 exact reference comparisons; 12 real xESMF synthetic-grid comparisons, five excess-point cases corrected.",
+      "observed": "2026-12-02",
+      "observation": "Frozen candidate stacked on metadata PR #3; submission deferred. Source-coordinate NaNs now rejected; axis pairing, staggering and bilinear method preserved. Production manifestation and scientific suitability unverified. Audit record: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RLT-HVF-002-003/FINAL-AUDIT.md"
     }
   ]
 }
