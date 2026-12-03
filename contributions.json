@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observed": "2026-12-02",
+  "observed": "2026-12-03",
   "policy": {
     "In progress": "Preparing, testing, or draft PR not ready for review.",
     "Not acknowledged": "Non-draft contribution submitted; no substantive maintainer acknowledgment recorded in checked public upstream records.",
@@ -191,6 +191,19 @@
       "verification": "Operator-reported standalone three baseline failures / zero candidate failures; six numerical comparisons; 15 targeted upstream tests passed; three expected baseline regression failures. No external independent audit or full suite.",
       "observed": "2026-12-02",
       "observation": "GitHub confirms open, non-draft, unmerged; zero issue and inline review comments at check. No acknowledgment recorded. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/ASSESSMENT.md"
+    },
+    {
+      "id": "RT-6E.1A.1",
+      "repository": "CWorthy-ocean/roms-tools",
+      "title": "Preserve non-horizontal variables in ROMSOutput.regrid",
+      "commit": "fb76e3fba8c996acaf5352aa56f88553416f4329",
+      "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/745",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "Operator-executed VPS verification: 57 passed and 3 expected skips each in eager and Dask; three adversarial cases pass, original candidate rejected on two mixed selections; strict baseline snapshot comparison PASS at 7b83867d; local composition with #744 PASS in both modes; three focused tests pass after formatting.",
+      "observed": "2026-12-03",
+      "observation": "GitHub confirms open, non-draft, unmerged; zero issue and inline review comments. Full upstream CI, external review and physical validation pending. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6E.1A.1-ASSESSMENT.md"
     }
   ]
 }
