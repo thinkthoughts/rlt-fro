@@ -146,12 +146,12 @@
       "title": "Correct target longitude and latitude metadata",
       "commit": "0318f158b3bbd0c29a57e7b9b09caeed6af98936",
       "pr": null,
-      "status": "In progress",
+      "status": "Not acknowledged",
       "github_state": null,
       "draft": null,
       "verification": "Independent audit PASS: 3 baseline failures / 3 candidate passes; 20 mock equivalence and 8 real xESMF 0.9.2 comparisons; corrected CF coordinate identification. Actual Anvil model output untested.",
       "observed": "2026-12-02",
-      "observation": "No upstream PR submitted. New pytest layout and SciPy dependency documented. Audit evidence: https://github.com/thinkthoughts/rlt-fro/tree/main/evidence/RLT-HVF-001"
+      "observation": "Contributor-reported upstream PR submitted on 2026-12-02; PR number, draft/open state and maintainer review status not independently confirmed. New pytest layout and SciPy dependency documented. Audit evidence: https://github.com/thinkthoughts/rlt-fro/tree/main/evidence/RLT-HVF-001"
     },
     {
       "id": "RLT-CSTAR-002-runtime",
