@@ -204,6 +204,19 @@
       "verification": "Operator-executed VPS verification: 57 passed and 3 expected skips each in eager and Dask; three adversarial cases pass, original candidate rejected on two mixed selections; strict baseline snapshot comparison PASS at 7b83867d; local composition with #744 PASS in both modes; three focused tests pass after formatting.",
       "observed": "2026-12-03",
       "observation": "GitHub confirms open, non-draft, unmerged; zero issue and inline review comments. Full upstream CI, external review and physical validation pending. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6E.1A.1-ASSESSMENT.md"
+    },
+    {
+      "id": "RT-6E.2-r1",
+      "repository": "CWorthy-ocean/roms-tools",
+      "title": "Fix target longitude bounds for seam-crossing ROMS grids",
+      "commit": "edbbdabc42373f77f39b1e3436a0cc8e42dcc63e",
+      "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/746",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "Operator-executed VPS runner PASS; 394 original exact-bound mismatches, zero corrected; 52 real ESMF domain/convention cases, nine corrected, 43 numerically unchanged; 75 passed and three expected skips per eager/Dask expanded suite; negative controls, Ruff and source-tree comparison PASS.",
+      "observed": "2026-12-03",
+      "observation": "GitHub confirms open, non-draft, unmerged at exact submitted head; zero issue and inline review comments. Full upstream CI, external review, production validation and separate generated results manifest confirmation outstanding. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6E.2-ASSESSMENT.md"
     }
   ]
 }
