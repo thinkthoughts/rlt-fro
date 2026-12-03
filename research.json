@@ -41,6 +41,33 @@
       ]
     },
     {
+      "id": "diy",
+      "title": "Develop It Yourself — RLT-DIY",
+      "accent": "green",
+      "subtitle": "Clean money systems, clean datacenters and independent verification",
+      "description": "D1 synthetic reward accounting, S1 synthetic energy and emissions comparisons, and reproducible verification infrastructure. Independent AI re-audit reports 98/98 original mutations detected and 13,365 component executions.",
+      "url": "/diy/",
+      "status": "DIY-VER-019 HOLD; N1 evaluator isolation, N2 Git boundary, N3 subject dissent and N4 new coverage open. VER-020b assigned; acceptance PENDING, release authority false. No physical validation.",
+      "repositories": [
+        {
+          "name": "DIY repository",
+          "url": "https://github.com/thinkthoughts/rlt-diy"
+        },
+        {
+          "name": "Frozen audit candidate",
+          "url": "https://github.com/thinkthoughts/rlt-diy/tree/41caeb93c627b9fda8eb1660f1fe528e193961ec"
+        },
+        {
+          "name": "Audit handoff",
+          "url": "https://github.com/thinkthoughts/rlt-diy/tree/d0f7b6b2541c449020c8cfe6908e7e8371d19b1c/research/diy-ver-019"
+        },
+        {
+          "name": "Application research",
+          "url": "https://immunesystem.now/"
+        }
+      ]
+    },
+    {
       "id": "roms",
       "title": "UCLA-ROMS — numerical stability and scientific software verification",
       "accent": "green",
