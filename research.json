@@ -12,7 +12,7 @@
       "subtitle": "Formalization and verification in ocean carbon science",
       "description": "Independent research and open-source contributions across C-Star, ROMS-Tools, UCLA-ROMS and the newly published ROMS-MARBL-GPU beta, separating mathematical proofs, reproducible software tests and physical evidence.",
       "url": "https://carbondioxide.now/cworthy/",
-      "status": "December 2, 2026: [C]Worthy application submitted and automatically acknowledged; no subsequent outcome recorded. ROMS-Tools PRs #742/#743 and UCLA-ROMS PRs #112/#113 open, unmerged. RT-3/RT-5 independently audited but not submitted. C-Star #266 narrow implementation PASS; Forge/spinup integration HOLD repairs await re-audit. RLT-GPU-001 proposed: source-level comparison-tool audit, not GPU result validation.",
+      "status": "December 3, 2026: ten upstream PRs recorded as submitted (ROMS-Tools #742–#747, UCLA-ROMS #112/#113, C-Star #989, Hvalfjörður recipes #3); no maintainer acceptance established in this research record. RT-6E.3 isolated and combined regression verification PASS. RT-6F.1 and RT-6G.1 evidence received, independent verification pending. RLT-GPU-001 source comparison-tool investigation underway; RLT-OM-001 queued. Employment application automatically acknowledged; no subsequent outcome recorded in prior applicant report.",
       "repositories": [
         {
           "name": "UCLA-ROMS",
@@ -37,6 +37,10 @@
         {
           "name": "RLT-FRO [C]Worthy status",
           "url": "https://rlt-fro.now/cross-fro/cworthy/"
+        },
+        {
+          "name": "Active research queue",
+          "url": "https://rlt-fro.now/research-queue.json"
         }
       ]
     },
