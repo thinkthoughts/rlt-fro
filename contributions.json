@@ -243,6 +243,19 @@
       "verification": "VPS reproduction and integrity PASS; 45 analytic scenarios; five expected baseline failures; 15 negative controls; isolated 52 and combined 182 tests passed per mode with three expected skips; 56 additional isolated/combined probe executions; Ruff and tree comparison PASS.",
       "observed": "2026-12-03",
       "observation": "GitHub confirms open, non-draft and unmerged at submitted head; zero issue and inline review comments. Full upstream CI, external review and production validation outstanding. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6F.1-ASSESSMENT.md"
+    },
+    {
+      "id": "RT-6G.1",
+      "repository": "CWorthy-ocean/roms-tools",
+      "title": "Prevent duplicate longitude coordinates in polar source subdomains",
+      "commit": "12d0542583de36c280404c88fbddcdc25c5746d8",
+      "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/751",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "Isolated numerical gate PASS; 24 tests each mode, 20 expected baseline failures, 14 negative controls; five pairwise merges; expanded controlled treatment 206 passes each mode; 32 exact multidimensional probes; 14 supplementary hashes, Ruff and tree comparison PASS. Original runner failed twice on Git portability; initial Dask 12 failures not reproduced, cause unresolved.",
+      "observed": "2026-12-03",
+      "observation": "GitHub confirms open, non-draft, unmerged at exact head; zero issue and inline review comments. Upstream CI, production and end-to-end forcing validation outstanding. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6G.1-ASSESSMENT.md"
     }
   ]
 }
