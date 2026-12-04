@@ -95,35 +95,37 @@
     },
     {
       "id": "RLT-GPU-001B",
-      "status": "independent_reproduction",
-      "revision": "0d7cb62a1845936b8a06c9dee04d91984ed83225",
+      "status": "hold_dependency",
+      "revision": "7a07ec2241099eb114c6819a7217bbcd77fbd573",
       "baseline": "dae6c1a185de4e63f889e7cc0638ba3892ce8230",
       "package": "RLT-GPU-001.tar.gz",
       "dependencies": [
         "RLT-GPU-001A"
       ],
       "evidence": "evidence/RLT-GPU-001/RECEIPT.md",
-      "next": "Original runner PASS; integrate revised A, test empty records, strict/JSON error and input safety, replay interface gates; dependent submission.",
+      "next": "Verified fork draft; await upstream #91 merge and revalidate.",
       "priority": 1
     },
     {
       "id": "RLT-GPU-002A",
-      "status": "evidence_received",
-      "revision": "20d46b8b15165ac8ca5de2359c9f1ade8abfa622",
+      "status": "submitted",
+      "revision": "77a34828aa9f920ee63c8efc24c9b8a1aa4cef30",
       "package": "RLT-GPU-002.tar.gz",
-      "evidence": "evidence/RLT-GPU-002/RECEIPT.md",
-      "next": "Independent VPS replay; verify Git >=2.38 requirement, stored-bit and magnitude gates."
+      "evidence": "evidence/RLT-GPU-002/ASSESSMENT.md",
+      "next": "Await upstream review; no production validation.",
+      "pr": 92
     },
     {
       "id": "RLT-GPU-002B",
-      "status": "evidence_received",
+      "status": "adversarial_and_regression_verification",
       "revision": "9139891e1122b2e21d7f48b8e34fd13302514138",
       "dependencies": [
         "RLT-GPU-002A"
       ],
       "package": "RLT-GPU-002.tar.gz",
       "evidence": "evidence/RLT-GPU-002/RECEIPT.md",
-      "next": "Independent exit-status and cross-tool integration verification."
+      "next": "Original runner and temporary revised A integration PASS; integrate on submitted A, test exit status and errors, prepare dependent draft.",
+      "priority": 1
     },
     {
       "id": "RLT-OM-001C1",
