@@ -269,6 +269,32 @@
       "verification": "Original and revised 30-fixture gates PASS; 22 unchanged outputs; 11 original negative controls; 5 integer and 3 character probes; 8 permanent tests pass, baseline and initial A each fail 5; 7 original and 13 supplementary hashes; tree identity PASS.",
       "observed": "2026-12-03",
       "observation": "GitHub confirms open, non-draft, unmerged at exact head; no issue or inline review comments. Original negative controls not rerun on revision; GPU compilation, physical parity, large-array performance and archive recheck outstanding. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RLT-GPU-001/ASSESSMENT.md"
+    },
+    {
+      "id": "RLT-GPU-002A",
+      "repository": "CWorthy-ocean/roms-marbl-gpu",
+      "title": "Correct stored-value comparisons across GPU verification tools",
+      "commit": "77a34828aa9f920ee63c8efc24c9b8a1aa4cef30",
+      "pr": "https://github.com/CWorthy-ocean/roms-marbl-gpu/pull/92",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "Operator VPS reproduction PASS; 105 revised cases, 38 baseline deviations corrected, 67 unaffected outputs; 12 shared-function and 9 CLI probes; 16 regression tests, 6 expected errors and 6 CLI subtest failures on original A; 14 revised negative controls; manifest and source-tree correspondence PASS.",
+      "observed": "2026-12-03",
+      "observation": "GitHub confirms exact head, open, non-draft, unmerged and mergeable. No acceptance established. Production GPU execution, archived outputs and performance unverified. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RLT-GPU-002/ASSESSMENT.md"
+    },
+    {
+      "id": "RLT-GPU-001B",
+      "repository": "CWorthy-ocean/roms-marbl-gpu",
+      "title": "Add reliable comparison exit statuses and safe JSON reporting",
+      "commit": "7a07ec2241099eb114c6819a7217bbcd77fbd573",
+      "pr": null,
+      "status": "In progress",
+      "github_state": null,
+      "draft": true,
+      "verification": "Operator VPS: 92 interface probes, 30-fixture gate, 17 permanent tests, 11 negative controls, 41 evidence hashes, AST and tree correspondence PASS; exclusive JSON file creation prevents tested input alias overwrites.",
+      "observed": "2026-12-03",
+      "observation": "Operator reports fork-only stacked draft created; upstream dependency #91 remains. Not counted as upstream submission."
     }
   ]
 }
