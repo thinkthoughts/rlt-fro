@@ -29,13 +29,13 @@
     },
     {
       "id": "RT-6G.1",
-      "priority": 1,
-      "status": "evidence_received",
-      "revision": "e327edd7",
+      "status": "submitted",
+      "revision": "12d0542583de36c280404c88fbddcdc25c5746d8",
       "baseline": "ede4fe6282c501e0b7d13dcc86b4b10e09609f47",
       "package": "RT-6G.tar.gz",
-      "evidence": "evidence/RT-6/RT-6G.1-RECEIPT.md",
-      "next": "Independent VPS replay, evidence integrity, duplicate-column correspondence and forcing consumer scope, expanded upstream suites, composition, submission gates."
+      "evidence": "evidence/RT-6/RT-6G.1-ASSESSMENT.md",
+      "next": "Await upstream review; initial non-reproduced Dask failures and production validation remain open.",
+      "pr": 751
     },
     {
       "id": "RLT-HVF-004",
@@ -86,16 +86,17 @@
     {
       "id": "RLT-GPU-001A",
       "status": "evidence_received",
-      "revision": "7f3438b4",
+      "revision": "7f3438b4c406142cb643e609c9924adf411b4437",
       "baseline": "dae6c1a185de4e63f889e7cc0638ba3892ce8230",
       "package": "RLT-GPU-001.tar.gz",
       "evidence": "evidence/RLT-GPU-001/RECEIPT.md",
-      "next": "Independent VPS reproduction; stored-bit/endian, integer, packing and missing-value probes; bugfix submission gates."
+      "next": "Independent VPS reproduction; stored-bit/endian, integer, packing and missing-value probes; bugfix submission gates.",
+      "priority": 1
     },
     {
       "id": "RLT-GPU-001B",
       "status": "evidence_received",
-      "revision": "0d7cb62a",
+      "revision": "0d7cb62a1845936b8a06c9dee04d91984ed83225",
       "baseline": "dae6c1a185de4e63f889e7cc0638ba3892ce8230",
       "package": "RLT-GPU-001.tar.gz",
       "dependencies": [
@@ -105,14 +106,28 @@
       "next": "Independent interface verification, empty-record/error/strict cases; dependent interface submission after A."
     },
     {
-      "id": "RLT-GPU-002",
-      "status": "investigation",
-      "next": "Claude sibling-tool stored-bit correspondence investigation; verify shared implementation and prior evidence where archived files are available."
+      "id": "RLT-GPU-002A",
+      "status": "evidence_received",
+      "revision": "20d46b8b15165ac8ca5de2359c9f1ade8abfa622",
+      "package": "RLT-GPU-002.tar.gz",
+      "evidence": "evidence/RLT-GPU-002/RECEIPT.md",
+      "next": "Independent VPS replay; verify Git >=2.38 requirement, stored-bit and magnitude gates."
+    },
+    {
+      "id": "RLT-GPU-002B",
+      "status": "evidence_received",
+      "revision": "9139891e1122b2e21d7f48b8e34fd13302514138",
+      "dependencies": [
+        "RLT-GPU-002A"
+      ],
+      "package": "RLT-GPU-002.tar.gz",
+      "evidence": "evidence/RLT-GPU-002/RECEIPT.md",
+      "next": "Independent exit-status and cross-tool integration verification."
     },
     {
       "id": "RLT-OM-001",
-      "status": "specified",
-      "next": "Investigate ocean-metrics source-level defects."
+      "status": "investigation",
+      "next": "Claude source-level ocean-metrics investigation underway."
     },
     {
       "id": "RLT-DIY",
@@ -217,6 +232,14 @@
     {
       "id": "RLT-GPU-001-P3",
       "topic": "Signed-zero scientific acceptance policy"
+    },
+    {
+      "id": "RLT-GPU-002-P1",
+      "topic": "Shared cmp_nc.py stored_bits refactor; depends on 001A and 002A"
+    },
+    {
+      "id": "RLT-GPU-002-P2",
+      "topic": "Published output archive recheck; requires Derecho access"
     }
   ]
 }
