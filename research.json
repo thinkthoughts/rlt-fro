@@ -53,9 +53,9 @@
       "title": "Develop It Yourself — RLT-DIY",
       "accent": "green",
       "subtitle": "Clean money systems, clean datacenters and independent verification",
-      "description": "D1 synthetic reward accounting, S1 synthetic energy and emissions comparisons, and reproducible verification infrastructure. Independent AI re-audit reports 98/98 original mutations detected and 13,365 component executions.",
+      "description": "D1 synthetic reward accounting, S1 synthetic energy and emissions comparisons, and reproducible verification infrastructure. Independent AI re-audit reports 98/98 original mutations detected and 13,365 component executions. S1-003 adds structural record identity, UTC window and carbon-assumption comparison checks.",
       "url": "/diy/",
-      "status": "DIY-VER-019 HOLD. VER-020b N2 candidate: operator-reported VPS 48/48 unit tests, 18/18 N2 and 19/19 F1 negative controls, 18/18 calibration, 262/262 historical regression and exact test inventory. Independent re-audit pending; N1, N3, N4 open. Acceptance PENDING; release authority false; no physical validation.",
+      "status": "DIY-VER-019 HOLD. VER-020b N2 candidate: operator-reported VPS 48/48 unit tests, 18/18 N2 and 19/19 F1 negative controls, 18/18 calibration, 262/262 historical regression and exact test inventory. Independent re-audit pending; N1, N3, N4 open. Acceptance PENDING; release authority false; no physical validation. S1-003 published unmerged: VPS reports 37/37 new and 12/12 predecessor tests, 6/6 defect probe expectations, 20/21 mutation variants detected; M16 equivalence classification awaits review. Synthetic only.",
       "repositories": [
         {
           "name": "DIY repository",
@@ -76,6 +76,14 @@
         {
           "name": "N2 remediation candidate",
           "url": "https://github.com/thinkthoughts/rlt-diy/tree/59b2d9c07fe6df8f0bae14d42594f0966e12b6fb/research/diy-ver-020b"
+        },
+        {
+          "name": "S1-003 candidate",
+          "url": "https://github.com/thinkthoughts/rlt-diy/tree/daf72e82b73f4d293c7fa184a362db3d5859680c/research/diy-s1-003"
+        },
+        {
+          "name": "S1-003 VPS receipt",
+          "url": "https://github.com/thinkthoughts/rlt-diy/blob/e7624bded27bf3100ff05c2e0293559a74f713e5/research/diy-s1-003-reproduction/vps-receipt.json"
         }
       ]
     },
