@@ -256,6 +256,19 @@
       "verification": "Isolated numerical gate PASS; 24 tests each mode, 20 expected baseline failures, 14 negative controls; five pairwise merges; expanded controlled treatment 206 passes each mode; 32 exact multidimensional probes; 14 supplementary hashes, Ruff and tree comparison PASS. Original runner failed twice on Git portability; initial Dask 12 failures not reproduced, cause unresolved.",
       "observed": "2026-12-03",
       "observation": "GitHub confirms open, non-draft, unmerged at exact head; zero issue and inline review comments. Upstream CI, production and end-to-end forcing validation outstanding. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6G.1-ASSESSMENT.md"
+    },
+    {
+      "id": "RLT-GPU-001A",
+      "repository": "CWorthy-ocean/roms-marbl-gpu",
+      "title": "Correct stored-value comparisons in cmp_nc.py",
+      "commit": "d1fc02f0759d4a8126f40a2150a2e27ab74d256c",
+      "pr": "https://github.com/CWorthy-ocean/roms-marbl-gpu/pull/91",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "Original and revised 30-fixture gates PASS; 22 unchanged outputs; 11 original negative controls; 5 integer and 3 character probes; 8 permanent tests pass, baseline and initial A each fail 5; 7 original and 13 supplementary hashes; tree identity PASS.",
+      "observed": "2026-12-03",
+      "observation": "GitHub confirms open, non-draft, unmerged at exact head; no issue or inline review comments. Original negative controls not rerun on revision; GPU compilation, physical parity, large-array performance and archive recheck outstanding. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RLT-GPU-001/ASSESSMENT.md"
     }
   ]
 }
