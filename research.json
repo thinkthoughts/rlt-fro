@@ -55,7 +55,7 @@
       "subtitle": "Clean money systems, clean datacenters and independent verification",
       "description": "D1 synthetic reward accounting, S1 synthetic energy and emissions comparisons, and reproducible verification infrastructure. Independent AI re-audit reports 98/98 original mutations detected and 13,365 component executions. S1-003 adds structural record identity, UTC window and carbon-assumption comparison checks.",
       "url": "/diy/",
-      "status": "DIY-VER-019 HOLD. VER-020b N2 candidate: operator-reported VPS 48/48 unit tests, 18/18 N2 and 19/19 F1 negative controls, 18/18 calibration, 262/262 historical regression and exact test inventory. Independent re-audit pending; N1, N3, N4 open. Acceptance PENDING; release authority false; no physical validation. S1-003 published unmerged: VPS reports 37/37 new and 12/12 predecessor tests, 6/6 defect probe expectations, 20/21 mutation variants detected; M16 equivalence classification awaits review. Synthetic only.",
+      "status": "DIY-VER-019 HOLD. VER-020b N2 candidate: operator-reported VPS 48/48 unit tests, 18/18 N2 and 19/19 F1 negative controls, 18/18 calibration, 262/262 historical regression and exact test inventory. Independent re-audit pending; N3, N4 open. Acceptance PENDING; release authority false; no physical validation. S1-003 published unmerged: VPS reports 37/37 new and 12/12 predecessor tests, 6/6 defect probe expectations, 20/21 mutation variants detected; M16 equivalence classification awaits review. Synthetic only. VER-020c N1 candidate: VPS reports 84/84 unit tests, 20/20 N1 controls and calibration, 122/122 replay cases including two usage translations, 37/37 N2/F1 controls and 262/262 regression and exact inventory. Independent audit pending.",
       "repositories": [
         {
           "name": "DIY repository",
@@ -84,6 +84,14 @@
         {
           "name": "S1-003 VPS receipt",
           "url": "https://github.com/thinkthoughts/rlt-diy/blob/e7624bded27bf3100ff05c2e0293559a74f713e5/research/diy-s1-003-reproduction/vps-receipt.json"
+        },
+        {
+          "name": "N1 remediation candidate",
+          "url": "https://github.com/thinkthoughts/rlt-diy/tree/7d152f77555c182225867ef5f1faa154c3585601/research/diy-ver-020c"
+        },
+        {
+          "name": "VER-020c VPS receipt",
+          "url": "https://github.com/thinkthoughts/rlt-diy/blob/c591eb1121d0850c200d6252f5b95d0c11632fe3/research/diy-ver-020c-reproduction/vps-receipt.json"
         }
       ]
     },
