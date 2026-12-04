@@ -85,17 +85,17 @@
     },
     {
       "id": "RLT-GPU-001A",
-      "status": "evidence_received",
-      "revision": "7f3438b4c406142cb643e609c9924adf411b4437",
+      "status": "submitted",
+      "revision": "d1fc02f0759d4a8126f40a2150a2e27ab74d256c",
       "baseline": "dae6c1a185de4e63f889e7cc0638ba3892ce8230",
       "package": "RLT-GPU-001.tar.gz",
-      "evidence": "evidence/RLT-GPU-001/RECEIPT.md",
-      "next": "Independent VPS reproduction; stored-bit/endian, integer, packing and missing-value probes; bugfix submission gates.",
-      "priority": 1
+      "evidence": "evidence/RLT-GPU-001/ASSESSMENT.md",
+      "next": "Await upstream review; production output and performance unverified.",
+      "pr": 91
     },
     {
       "id": "RLT-GPU-001B",
-      "status": "evidence_received",
+      "status": "independent_reproduction",
       "revision": "0d7cb62a1845936b8a06c9dee04d91984ed83225",
       "baseline": "dae6c1a185de4e63f889e7cc0638ba3892ce8230",
       "package": "RLT-GPU-001.tar.gz",
@@ -103,7 +103,8 @@
         "RLT-GPU-001A"
       ],
       "evidence": "evidence/RLT-GPU-001/RECEIPT.md",
-      "next": "Independent interface verification, empty-record/error/strict cases; dependent interface submission after A."
+      "next": "Original runner PASS; integrate revised A, test empty records, strict/JSON error and input safety, replay interface gates; dependent submission.",
+      "priority": 1
     },
     {
       "id": "RLT-GPU-002A",
@@ -125,9 +126,49 @@
       "next": "Independent exit-status and cross-tool integration verification."
     },
     {
-      "id": "RLT-OM-001",
-      "status": "investigation",
-      "next": "Claude source-level ocean-metrics investigation underway."
+      "id": "RLT-OM-001C1",
+      "revision": "cd7ce9f6ab856a68867d93460aba897affb65a8a",
+      "baseline": "fe6df829e20fc6b3307f50c6de8af976906ff197",
+      "status": "evidence_received",
+      "package": "RLT-OM-001.tar.gz",
+      "evidence": "evidence/RLT-OM-001/RECEIPT.md",
+      "next": "Centered RMS precision and mask/weight checks"
+    },
+    {
+      "id": "RLT-OM-001C2",
+      "revision": "17f45387eb65233f6dba03c5e70a85940fc3ff20",
+      "baseline": "fe6df829e20fc6b3307f50c6de8af976906ff197",
+      "status": "evidence_received",
+      "package": "RLT-OM-001.tar.gz",
+      "evidence": "evidence/RLT-OM-001/RECEIPT.md",
+      "next": "Finite-cell volume and cache version"
+    },
+    {
+      "id": "RLT-OM-001C3",
+      "revision": "cb5775a065cd0cdb54db46b599c90ce066cf342a",
+      "baseline": "fe6df829e20fc6b3307f50c6de8af976906ff197",
+      "status": "hold_specification",
+      "package": "RLT-OM-001.tar.gz",
+      "evidence": "evidence/RLT-OM-001/RECEIPT.md",
+      "next": "HOLD missing coordinate units and offset-unit refusal"
+    },
+    {
+      "id": "RLT-OM-001C4",
+      "revision": "7305bdee4fa7c808d0f29ce12eb37e3b6abf3b98",
+      "baseline": "fe6df829e20fc6b3307f50c6de8af976906ff197",
+      "status": "evidence_received",
+      "package": "RLT-OM-001.tar.gz",
+      "evidence": "evidence/RLT-OM-001/RECEIPT.md",
+      "next": "Longitude seam and wide/disconnected domain controls"
+    },
+    {
+      "id": "RLT-OM-001C5",
+      "revision": "f0ab8297a6ba21f4702c816b9360919b8b6c6001",
+      "baseline": "fe6df829e20fc6b3307f50c6de8af976906ff197",
+      "status": "evidence_received",
+      "package": "RLT-OM-001.tar.gz",
+      "evidence": "evidence/RLT-OM-001/RECEIPT.md",
+      "next": "Depth band missing-cell correspondence"
     },
     {
       "id": "RLT-DIY",
@@ -240,6 +281,38 @@
     {
       "id": "RLT-GPU-002-P2",
       "topic": "Published output archive recheck; requires Derecho access"
+    },
+    {
+      "id": "RLT-OM-001-Q1",
+      "topic": "Inventory NaNs and coverage"
+    },
+    {
+      "id": "RLT-OM-001-Q2",
+      "topic": "Duration-weighted time means"
+    },
+    {
+      "id": "RLT-OM-001-Q3",
+      "topic": "Intensive-field sum units"
+    },
+    {
+      "id": "RLT-OM-001-Q4",
+      "topic": "Area-weight fallback warnings"
+    },
+    {
+      "id": "RLT-OM-001-Q5",
+      "topic": "Seam-crossing select boxes"
+    },
+    {
+      "id": "RLT-OM-001-Q6",
+      "topic": "Health thickness without interfaces"
+    },
+    {
+      "id": "RLT-OM-001-Q7",
+      "topic": "Coastal KE velocity convention"
+    },
+    {
+      "id": "RLT-OM-001-C3",
+      "topic": "Integration missing coordinate units and offset-unit refusal"
     }
   ]
 }
