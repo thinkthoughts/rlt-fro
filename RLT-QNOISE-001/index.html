@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light">
+<title>RLT-QNOISE-001 — Multi-circuit Quantum Noise Learning | RLT-FRO</title>
+<meta name="description" content="Independent reading-point assessment of Sakai and Yamashiro, arXiv:2612.06305v1: differentiable MPDO noise modeling, Fisher identifiability and QVM results. Verification pending.">
+<link rel="canonical" href="https://rlt-fro.now/RLT-QNOISE-001/">
+<link rel="alternate" type="application/rss+xml" title="RLT-FRO research" href="/feed.xml">
+<link href="/styles/site.css" rel="stylesheet"><link href="/styles/home.css" rel="stylesheet">
+<style>
+.noise .shell{width:min(1090px,calc(100% - 44px));max-width:1090px;margin:0 auto;padding:0}
+.noise .hero{padding:55px 0 46px;background:radial-gradient(ellipse at 85% 0%,rgba(64,178,188,.16),transparent 52%);border-bottom:1px solid var(--line)}
+.noise .hero h1{font-size:clamp(2.5rem,5vw,4.5rem);max-width:890px;font-weight:450;letter-spacing:-.05em}
+.noise .hero h1 .accent{color:gold;background:#142a38;border-radius:5px;padding:0 .12em}
+.noise .hero-subtitle{max-width:830px}
+.noise .meta{color:var(--muted);font-size:.85rem;margin-top:20px}
+.noise .section{padding:49px 0 37px;border-bottom:1px solid var(--line)}
+.noise .section h2{font-size:clamp(1.55rem,2.8vw,2.1rem);font-weight:590;margin:0 0 12px;letter-spacing:-.03em}
+.noise .project,.noise .rlt-feature{box-shadow:var(--shadow)}
+.noise .project p{flex:auto}
+.noise .readout{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:25px}
+.noise .readout .tile{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:21px 18px}
+.noise .tile b{color:var(--accent);display:block;font-size:clamp(1.45rem,2.5vw,2.1rem);line-height:1.18;font-weight:650}
+.noise .tile small{display:block;color:var(--muted);line-height:1.45;margin-top:10px}
+.noise .evidence-table{width:100%;border-collapse:collapse;font-size:.95rem}
+.noise .table-wrap{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:5px 17px}
+.noise .evidence-table th,.noise .evidence-table td{padding:13px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.noise .evidence-table tbody tr:last-child td{border-bottom:0}
+.noise .evidence-table th{font-size:.77rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.noise .formula{background:var(--paper2);border:1px solid var(--line);border-radius:16px;padding:22px;margin:22px 0;overflow-x:auto}
+.noise .formula .eyebrow{color:var(--warm)}
+.noise .formula .math{font-size:clamp(1rem,2vw,1.2rem);margin:18px auto}
+.noise .formula p{color:var(--muted);font-size:.9rem;margin-bottom:0}
+.noise .note{border-left:3px solid var(--accent);background:var(--paper2);padding:17px 20px;border-radius:0 10px 10px 0;margin:22px 0;color:var(--text)}
+.noise .note strong{color:var(--text)}
+.noise .workflow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.noise .workflow article{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:23px}
+.noise .workflow h3{margin:8px 0}
+.noise .workflow p{color:var(--muted);font-size:.92rem;margin:0}
+.noise .sequence{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin-top:22px;counter-reset:step}
+.noise .sequence li{counter-increment:step;border-top:2px solid var(--accent);padding:15px 7px 0 0}
+.noise .sequence li:before{content:"0" counter(step);display:block;color:var(--warm);font-weight:750;margin-bottom:8px}
+.noise .sequence b{display:block;font-size:.93rem}
+.noise .sequence span{font-size:.85rem;color:var(--muted);display:block;margin-top:5px}
+.noise .status{color:var(--warm);font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.noise footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted)}
+.noise .source-list{display:flex;gap:13px 20px;flex-wrap:wrap}
+.noise .source-list a{font-weight:600}
+.noise .fine{font-size:.84rem;color:var(--muted)}
+@media(max-width:850px){.noise .readout{grid-template-columns:repeat(2,1fr)}.noise .sequence{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.noise .shell{width:min(100% - 30px,1090px)}.noise .workflow{grid-template-columns:1fr}.noise .hero{padding:39px 0}.noise .section{padding:38px 0}}
+@media(max-width:420px){.noise .readout{grid-template-columns:1fr}}
+</style>
+<style>
+.noise .pathway{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:20px 0}
+.noise .pathway span{flex:1 1 155px;padding:16px;background:var(--paper);border:1px solid var(--line);border-radius:12px;text-align:center;font-weight:650}
+.noise .pathway i{color:var(--accent);font-style:normal;font-size:1.2rem}
+.noise .stat-row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:10px 0}
+.noise .stat-row strong{color:var(--good)}
+.noise .formula .math{overflow-x:auto}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head><body class="home noise">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell header-inner">
+<nav aria-label="Main navigation" class="nav navlinks">
+<a href="/#current">Current work</a><a href="/#research">Research</a><a href="/rlt/">Technical RLT</a><a href="/cross-fro/">Cross-FRO</a><a href="/diy/">DIY</a><a href="/about.html">About FRO</a>
+<button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="true" type="button">☼ Light</button>
+</nav><a href="/" class="brand" aria-label="RLT-FRO home">RLT<span>-FRO</span></a></div></header>
+<main id="main">
+<section class="hero"><div class="shell">
+<span class="kicker">Quantum noise · Tensor networks · Fisher information · RLT-QNOISE-001</span>
+<h1>Learning quantum noise <span class="accent">across circuits</span></h1>
+<p class="hero-subtitle">A device-wide differentiable noise model. What does multi-circuit training identify, and what remains uncertain?</p>
+<p class="hero-body">Independent reading-point assessment of <strong>Ryo Sakai and Yu Yamashiro</strong>, <cite>Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information</cite>, arXiv:2612.06305v1 (December 3, 2026).</p>
+<div class="actions"><a class="primary" href="#results">Reported results ↓</a><a class="secondary" href="#equations">MathJax equations</a><a class="secondary" href="https://arxiv.org/html/2612.06305v1">Original paper ↗</a></div>
+<p class="meta">December 5, 2026 · Independent initial assessment · Mathematical verification and independent reproduction pending</p>
+<div class="readout" aria-label="Reported paper results">
+<div class="tile"><b>7–16×</b><small>Lower mean total-variation distance in the reported <strong>10-qubit QVM</strong> comparisons against single-circuit models</small></div>
+<div class="tile"><b>160</b><small>Training circuits in the full 10-qubit Fisher-identifiability analysis</small></div>
+<div class="tile"><b>3,763</b><small>Specified observable channel-coordinate directions in the 10-qubit analysis</small></div>
+<div class="tile"><b>16 qubits</b><small>Additional QVM experiment; true-distribution TV is <strong>not reported</strong> at this width</small></div>
+</div>
+</div></section>
+
+<section class="section" id="results"><div class="shell">
+<div class="section-head"><h2>Reading point: what was tested?</h2><span class="eyebrow">Google Quantum Virtual Machine</span></div>
+<p class="section-desc">These are paper-reported results from <strong>Cirq's noisy QVM for willow_pink</strong>, a simulator with known noise parameters—not measurements on live quantum hardware.</p>
+<div class="table-wrap"><table class="evidence-table"><thead><tr><th>Question</th><th>Paper result</th><th>Verification boundary</th></tr></thead><tbody>
+<tr><td>Does multi-circuit training improve prediction?</td><td>At 10 qubits, mean TV distance to known QVM distributions was 7–16× lower than single-circuit models across the reported comparisons.</td><td>Specific QVM, chosen circuit families and faithful-simulation screen; not a universal speedup or hardware result.</td></tr>
+<tr><td>Can coherent CZ errors be identified?</td><td>Fisher analysis: adding idle-gap and wide shallow entangling circuits reduces the 10-qubit null space to 165 directions: 10 gauge, 154 SPAM redundancy, 1 unresolved gate–idle tradeoff.</td><td>Numerical rank threshold and local first-order identifiability, not unique global recovery of every parameter.</td></tr>
+<tr><td>Can narrow patch circuits substitute?</td><td>Patch-only training leaves coherent CZ angles largely underdetermined and performs worse on wide entangling circuits.</td><td>Evidence specific to circuit design and the QVM setting.</td></tr>
+<tr><td>What happens at 16 qubits?</td><td>Multi-circuit model wins all 300 reported comparisons with 10 single-circuit models; CZ-angle errors are 4–9× smaller.</td><td>No true-distribution TV at 16 qubits; readout error and idle relaxation are underestimated.</td></tr>
+<tr><td>Does the simulator reproduce arbitrary circuits?</td><td>10-qubit circuits were screened to MPDO-to-exact TV ≤ 0.02; 16-qubit screening compared two truncated bond dimensions.</td><td>Deeper circuits can fail the screen; the 16-qubit criterion is not comparison with an exact density matrix.</td></tr>
+</tbody></table></div>
+<div class="note"><strong>Main scope boundary:</strong> The 7–16× figure is a <em>reduction in total-variation distance</em>, not a runtime gain or an experimental demonstration on physical quantum hardware. The paper explicitly leaves real-hardware performance open.</div>
+<div class="pathway" aria-label="Model learning workflow"><span>Multi-circuit counts</span><i aria-hidden="true">→</i><span>Differentiable MPDO</span><i aria-hidden="true">→</i><span>Shared noise channels</span><i aria-hidden="true">→</i><span>Held-out predictions</span></div>
+</div></section>
+
+<section class="section" id="equations"><div class="shell">
+<div class="section-head"><h2>Mathematical reading points</h2><span class="eyebrow">MathJax · Source equations</span></div>
+<p class="section-desc">Equations transcribed or summarized from the paper's method. These are mathematical specifications and statistical quantities, <strong>not completed Lean or RLT kernel certificates</strong>.</p>
+<div class="grid">
+<div class="card"><span class="tag">Completely positive · Trace preserving</span><h3>Kraus channel constraint</h3>
+<div class="formula"><div class="math">\[\mathcal E(\rho)=\sum_{k=0}^{r-1}K_k\rho K_k^\dagger,\qquad\sum_k K_k^\dagger K_k=I\]</div></div>
+<p>A prescribed-rank Kraus representation gives CPTP channels by construction. Verification target: prove positivity and trace preservation for the specified parameterization.</p></div>
+<div class="card"><span class="tag">Prediction error</span><h3>Total-variation distance</h3>
+<div class="formula"><div class="math">\[\operatorname{TV}(p,q)=\frac12\sum_x|p(x)-q(x)|\]</div></div>
+<p>Compares predicted outcome probabilities with a reference distribution. A <em>7–16× smaller TV</em> means lower reported distributional error for the specified 10-qubit comparisons.</p></div>
+<div class="card"><span class="tag">Identifiability</span><h3>Fisher information</h3>
+<div class="formula"><div class="math">\[F_{ab}=\sum_cN_c\sum_x\frac{\partial_a p_x^{(c)}\,\partial_b p_x^{(c)}}{p_x^{(c)}}\]</div></div>
+<p>The paper evaluates this matrix at true QVM channels for 10 qubits, identifying local directions that training circuits cannot distinguish.</p></div>
+<div class="card"><span class="tag">Learning objective</span><h3>Multi-circuit likelihood</h3>
+<div class="formula"><div class="math">\[\mathcal L_c(\theta)=-\frac{1}{N_c}\sum_x n_x\log\tilde p_x(\theta)-S_c\]</div></div>
+<p>Training uses measured or simulated circuit counts and a two-stage probability floor. The paper details how floor choice affects the loss minimizer and optimization gradient.</p></div>
+</div>
+<div class="note"><strong>Identifiability ≠ correctness:</strong> Fisher null directions indicate parameters not locally resolved by the chosen observations. Gauge-related representations can differ without changing predictions, and a well-fitted QVM model may still miss physical hardware effects.</div>
+</div></section>
+
+<section class="section" id="method"><div class="shell">
+<div class="section-head"><h2>RLT verification boundaries</h2><span class="eyebrow">Source → model → computation → evidence</span></div>
+<div class="workflow">
+<article><span class="eyebrow">01 · Mathematical</span><h3>Proof obligations</h3><p>Formalize finite-dimensional Kraus trace preservation, TV non-negativity, and the Fisher null-space statement under declared positivity and differentiability assumptions. Lean and RLT kernels have distinct formal languages.</p></article>
+<article><span class="eyebrow">02 · Computational</span><h3>Reproduction obligations</h3><p>Identify exact QVM calibration, Cirq/qsim and JAX versions, circuit instances, seeds, counts, MPDO truncations and hardware. Reproduce the benchmark tables and contrast with single-circuit and patch controls.</p></article>
+<article><span class="eyebrow">03 · Physical</span><h3>Empirical correspondence</h3><p>Distinguish known-noise QVM outputs from hardware measurements; test whether Markovian locality, absent leakage, shared gate channels and simplified idle durations apply on real devices.</p></article>
+</div>
+<h3 style="margin-top:33px">Proposed research gates</h3>
+<ol class="sequence">
+<li><b>Pin paper and code</b><span>Source v1; identify any available data and repository.</span></li>
+<li><b>Verify exact claims</b><span>Keep TV, NLL and CZ channel errors separate.</span></li>
+<li><b>Prove small lemmas</b><span>CPTP, TV, assumptions and types.</span></li>
+<li><b>Replay QVM cases</b><span>10/16-qubit scope and faithful-regime screen.</span></li>
+<li><b>Audit hardware limits</b><span>Markovianity, leakage, crosstalk, readout.</span></li>
+</ol>
+</div></section>
+
+<section class="section" id="status"><div class="shell">
+<div class="rlt-feature"><div>
+<span class="eyebrow">Evidence status · December 5, 2026</span><h3>Initial assessment — independent verification pending</h3>
+<p>The source's HTML text and numerical results were examined for this registration. No original code was executed, no QVM results independently reproduced, and no RLT or Lean proof certificate generated. A simulator validation is not yet physical hardware validation.</p>
+<p>The authors report important limitations, including 16-qubit underestimation of readout and idle noise, model redundancies, truncation limits, and potentially non-Markovian real hardware.</p>
+</div><div class="feature-points"><h4>Registered gates</h4><dl>
+<div class="item"><dt>Source identified</dt><dd>YES</dd></div>
+<div class="item"><dt>Claim scopes recorded</dt><dd>YES</dd></div>
+<div class="item"><dt>Kernel proofs</dt><dd style="color:var(--warm)">PENDING</dd></div>
+<div class="item"><dt>Independent QVM replay</dt><dd style="color:var(--warm)">PENDING</dd></div>
+<div class="item"><dt>Hardware measurements</dt><dd style="color:var(--warm)">NOT TESTED</dd></div>
+</dl></div></div>
+<h3 style="margin-top:35px">Sources</h3>
+<div class="source-list">
+<a href="https://arxiv.org/html/2612.06305v1">Original paper · full HTML ↗</a>
+<a href="https://arxiv.org/abs/2612.06305v1">arXiv abstract ↗</a>
+<a href="https://github.com/thinkthoughts/rlt">RLT proof kernel ↗</a>
+<a href="/RLT-QUBIT-001/">Superconducting qubits assessment →</a>
+<a href="/#research">Research index →</a></div>
+<p class="fine">Authors: Ryo Sakai and Yu Yamashiro (JIJ Inc.). Independent RLT-FRO research; no author collaboration or upstream acceptance implied.</p>
+</div></section></main>
+<footer><div class="shell"><span>RLT-FRO · Reading Level Test · PiπΠ</span><div class="footer-links"><a href="/">Home</a><a href="/rlt/">Technical RLT</a><a href="/#research">Research</a><a href="/attribution/">Attribution</a></div></div></footer>
+<script>(function(){const b=document.getElementById('theme-toggle');const root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}let start='dark';try{const saved=localStorage.getItem('rlt-theme');if(saved==='light'||saved==='dark')start=saved}catch(e){}set(start);b.addEventListener('click',function(){const next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script>
+</body></html>
