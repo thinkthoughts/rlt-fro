@@ -7,19 +7,35 @@
 <meta name="description" content="Verification specification for original and simplified Lean Riemann Hypothesis proofs.">
 <link rel="canonical" href="https://rlt-fro.now/RLT-RH-001/">
 <style>
-:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.65; } body { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem; } h1 { font-size: 1.8rem; line-height: 1.25; font-weight: 550; } h2 { font-size: 1.2rem; } nav, footer, .meta { font-size: .9rem; } a { text-underline-offset: .2em; } footer { margin-top: 3rem; border-top: 1px solid #8886; padding-top: 1rem; } </style>
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.65; } body { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem; } h1 { font-size: 1.8rem; line-height: 1.25; font-weight: 550; } h2 { font-size: 1.2rem; } nav, footer, .meta { font-size: .9rem; } a { text-underline-offset: .2em; } footer { margin-top: 3rem; border-top: 1px solid #8886; padding-top: 1rem; }  .rh-boundary{border-left:3px solid #b9a04a;background:light-dark(#f6f4ea,#242c30);padding:.75rem 1.1rem;border-radius:0 .5rem .5rem 0}.rh-boundary p{margin-top:.25rem}.rh-boundary li{margin:.5rem 0}.rh-source{font-size:.9rem} </style>
 </head>
 <body>
 <nav><a href="/" style="color: gold;">RLT-FRO</a> / Research / RLT-RH-001</nav>
 <main>
 <h1 style="color: gold;">RLT-RH-001 — Verification specification: original and simplified Lean RH proofs</h1>
-<p class="meta">November 26, 2026 · Research specification</p>
+<p class="meta">November 26, 2026 · Research specification · December 5, 2026 update</p>
 <p>Reducing a formal proof and translating it into human-readable mathematics are distinct verification problems.</p>
 <p>This preliminary investigation specifies 22 verification obligations across theorem statements, axioms, assumptions and mathematical dependencies. It also proposes a six-link traceability framework connecting human-readable claims to kernel-checked derivations and literature sources.</p>
 <p><strong><a href="RLT-RH-001.pdf">Read the verification specification (PDF, 14 pages)</a></strong></p>
 <h2>Preliminary findings</h2>
 <p>The report records identical statement-definition text across the compared revisions, while identifying cross-environment preservation of elaborated mathematical statements as an open obligation. It also reports a declaration-name discrepancy in the simplified proof documentation.</p>
 <p>The report distinguishes existing RLT mechanisms from proposed extensions and external kernel checks. Neither proof was compiled or independently replayed during this investigation.</p>
+<section id="clay-2026-12-04">
+<h2>December 4, 2026 — Clay Mathematics Institute update</h2>
+<p>On November 20, 2026, Levent Alpöge announced a Lean-formalized proof of the Riemann Hypothesis. In its <a href="https://www.claymath.org/news/millennium-prize-problems-update/">December 4 statement</a>, the Clay Mathematics Institute characterized the announcement as a moment of enormous historic significance, while emphasizing the continuing work of rigorous human understanding and its unhurried evaluation process. The statement did <strong>not</strong> announce that Clay had accepted the proof or awarded a Millennium Prize.</p>
+<div class="rh-boundary">
+<p><strong>RLT verification boundaries</strong></p>
+<ol>
+<li><strong>Kernel acceptance:</strong> a proof term checks against its exact formal theorem statement under the kernel, axioms and imported definitions used.</li>
+<li><strong>Statement fidelity:</strong> the formally checked theorem must be compared with the intended Riemann Hypothesis, including elaboration, definitions, assumptions and source identity.</li>
+<li><strong>Independent replay:</strong> reproducible commits, toolchains, kernel checks and evidence should be recorded. RLT-RH-001 itself has not independently replayed the full proof.</li>
+<li><strong>Mathematical understanding:</strong> explanatory reconstruction and wider community scrutiny address questions distinct from type-checking alone.</li>
+<li><strong>Clay evaluation:</strong> under <a href="https://www.claymath.org/millennium-problems/rules/">CMI's published rules</a>, a qualifying publication, at least two years since publication, and general acceptance in the global mathematical community must precede consideration of a proposed solution.</li>
+</ol>
+</div>
+<p><strong>Status as of December 5, 2026:</strong> a formally verified Lean proof has been announced and independently discussed. Clay has not announced prize recognition. Lack of Clay recognition is not, by itself, a kernel rejection or a mathematical counterexample. These are separate checks with separate evidence.</p>
+<p class="rh-source"><a href="https://www.claymath.org/news/millennium-prize-problems-update/">CMI: Millennium Prize Problems Update (December 4)</a> · <a href="https://www.claymath.org/millennium-problems/rules/">CMI: Millennium Prize Rules</a></p>
+</section>
 <h2>Research sources</h2>
 <ul><li><a href="https://github.com/leanprover-community/riemann-hypothesis">Lean Riemann Hypothesis repository</a></li><li><a href="https://github.com/thinkthoughts/rlt">Reading Level Test (RLT)</a></li><li><a href="https://translatepi.ai/RH">Related research at translatePi.ai/RH</a></li></ul>
 </main>
