@@ -12,7 +12,7 @@
       "subtitle": "Formalization and verification in ocean carbon science",
       "description": "Independent research and open-source contributions across C-Star, ROMS-Tools, UCLA-ROMS and the newly published ROMS-MARBL-GPU beta, separating mathematical proofs, reproducible software tests and physical evidence.",
       "url": "https://carbondioxide.now/cworthy/",
-      "status": "December 3, 2026: fourteen upstream PRs recorded as submitted (ROMS-Tools #742–#747, #749 and #751, UCLA-ROMS #112/#113, C-Star #989, Hvalfjörður recipes #3, ROMS-MARBL-GPU #91/#92); no maintainer acceptance established in this research record. RT-6E.3 isolated and combined regression verification PASS. RT-6F.1 independent reproduction and expanded isolated/combined verification PASS; submitted as #749. RT-6G.1 scoped independent verification PASS; submitted #751, initial Dask failure not reproduced. RLT-GPU-001A r2 independently verified and submitted #91; B independently verified and fork draft created; upstream dependency HOLD. RLT-GPU-002A r1 independently verified and submitted #92; B original reproduction and temporary revised A integration PASS, final interface verification pending. RLT-OM-001C1/C2/C4/C5 evidence received; C3 specification HOLD; independent verification pending. Employment application automatically acknowledged; no subsequent outcome recorded in prior applicant report.",
+      "status": "December 4, 2026: fourteen upstream PRs submitted. Four ROMS-Tools PRs under substantive maintainer review: #742 revised for Vstretching 4/5 after #753 (844ff9b5; independent VPS numerical criteria and focused tests PASS); #744 revised on upstream main (f38b1aa7; 164 passed, 44 skipped, all 11 pre-commit hooks PASS); #749 and #751 contributor replies recorded, maintainer edits enabled as reported, proposed commits and independent replay pending. All four open and unmerged. Other submission and dependency details remain in the contribution register. RLT-OM-001/002, HVF-005 and CSTAR-003 evidence received; independent replay and specification/dependency gates pending. No physical validation or upstream acceptance inferred.",
       "repositories": [
         {
           "name": "UCLA-ROMS",
@@ -385,6 +385,25 @@
         {
           "name": "[C]Worthy announcement",
           "url": "https://www.cworthy.org/blog/towards-more-performant-regional-ocean-modeling-on-gpus"
+        }
+      ]
+    },
+    {
+      "id": "scb-005",
+      "title": "Scientific Correctness Benchmark",
+      "accent": "green",
+      "subtitle": "DIY pilot SCB-005 · scientific software verification",
+      "description": "Independent assessment of the Fisher–KPP benchmark harness: conventional software checks, numerical and physical consistency checks, synthetic mutations, independent reference and reproducibility.",
+      "url": "https://immunesystem.now/pilots/SCB-005/",
+      "status": "Pilot registered; fork inspected. No independent benchmark run or reportable model performance established. Public, non-blind checks; synthetic variants are not observed model failures.",
+      "repositories": [
+        {
+          "name": "Research fork",
+          "url": "https://github.com/thinkthoughts/scientific-correctness-benchmark"
+        },
+        {
+          "name": "Upstream",
+          "url": "https://github.com/Jayapreethi/scientific-correctness-benchmark"
         }
       ]
     }
