@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light"><title>RLT-QUBIT-001 — Superconducting Qubits up to 2 K | RLT-FRO</title>
+<meta name="description" content="Independent reading-point assessment of superconducting transmon microwave measurements from 50 mK to 2 K. Mathematical, numerical and experimental verification scopes remain distinct.">
+<link rel="canonical" href="https://rlt-fro.now/RLT-QUBIT-001/">
+<style>:root{font-family:system-ui,-apple-system,sans-serif;color-scheme:dark light;line-height:1.65}body{max-width:800px;margin:auto;padding:2rem 1.2rem;background:#101718;color:#e6ebe7}a{color:#e0bf72;text-underline-offset:3px}h1{color:#e0bf72;font-size:1.9rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem;color:#ead59b}nav,.meta,footer{font-size:.9rem;color:#b5c2ba}nav a{color:#e0bf72}.lead{font-size:1.08rem}table{border-collapse:collapse;width:100%}th,td{text-align:left;border-bottom:1px solid #3d514a;padding:.65rem;vertical-align:top}th{color:#ead59b}.table-wrap{overflow:auto}code{overflow-wrap:anywhere}.note{border-left:3px solid #d8bb74;padding:.5rem 1rem;background:#1c2925}footer{border-top:1px solid #3d514a;padding-top:1rem;margin-top:3rem}</style></head>
+<body><nav><a href="/">RLT-FRO</a> / <a href="/#research">Research</a> / RLT-QUBIT-001</nav><main>
+<p class="meta">December 5, 2026 · Independent reading-point assessment · Initial registration · Verification pending</p>
+<h1>RLT-QUBIT-001 — Characterisation of Superconducting Qubits up to 2 K</h1>
+<p class="lead">What was actually measured at 2 K, what was modeled, and which mathematical or computational claims could be independently checked?</p>
+<p>Source: Songyuan Zhao, Valentino Seferai, Wridhdhisom Karar and Martin Weides, <a href="https://arxiv.org/abs/2611.40907v1"><cite>Characterisation of Superconducting Qubits up to 2 K</cite></a>, arXiv:2611.40907v1 (submitted November 30, 2026). This is an independent RLT research assessment, not a claim of author collaboration.</p>
+<h2>Reading point: reported experimental observations</h2>
+<div class="table-wrap"><table><thead><tr><th>Quantity</th><th>Reported result</th><th>Scope</th></tr></thead><tbody>
+<tr><td>Device</td><td>Nb/Al/AlO<sub>x</sub>/Al/Nb multilayer transmon</td><td>Fabricated superconducting device</td></tr>
+<tr><td>Measurement temperatures</td><td>50 mK to 2 K</td><td>Microwave response across the stated temperature range</td></tr>
+<tr><td>Transition frequency</td><td>8.755 GHz</td><td>Characterized device</td></tr>
+<tr><td>Energy relaxation at 50 mK</td><td>1.5–2.5 μs</td><td>Reported T<sub>1</sub></td></tr>
+<tr><td>Ramsey dephasing at 50 mK</td><td>2.0–3.0 μs</td><td>Reported Ramsey coherence</td></tr>
+<tr><td>Time-domain coherence</td><td>Tracked up to 400 mK</td><td>Not reported as tracked to 2 K</td></tr>
+<tr><td>Dispersive microwave signature</td><td>Identifiable up to 2 K</td><td>Substantial deterioration near 2 K</td></tr>
+<tr><td>Al reference circuit</td><td>Substantial degradation by 500 mK</td><td>Measured in same cryostat</td></tr>
+</tbody></table></div>
+<p class="note"><strong>Scope boundary:</strong> Detecting a coupled, dispersive microwave response at 2 K does not establish sustained time-domain coherence or a functional quantum computer at 2 K. The reported upper temperature for tracked time-domain coherence is 400 mK.</p>
+<h2>Reading point: models versus measurements</h2>
+<p>The authors report Usadel-equation calculations using literature-based material parameters, predicting a proximity-enhanced superconducting gap in a 10 nm Al layer of approximately 85% of bulk Nb. A driven open-system circuit-QED model is reported as consistent with Bose–Einstein-like temperature dependences of dressed-resonance shifts and inverse quality-factor changes.</p>
+<p>These are model predictions and fits to measured trends, not kernel-verified theorems or independent confirmations of every material parameter.</p>
+<h2>Proposed RLT verification program</h2>
+<ol><li><strong>Statement fidelity:</strong> register exact distinctions among T<sub>1</sub>, Ramsey measurements, dispersive signatures, and temperature ranges; compare the abstract, figures and supplementary methods.</li>
+<li><strong>Mathematics:</strong> specify tractable circuit-QED and temperature-response equations, assumptions, parameter domains and deductions suitable for Lean theorem checking or RLT’s independent 20-rule kernel.</li>
+<li><strong>Software reproduction:</strong> identify released source/data, pin dependencies and numerical inputs, independently reproduce tables or curves if available.</li>
+<li><strong>Empirical correspondence:</strong> trace calibration, uncertainty, temperatures, measurement protocol and device-to-device variation before asserting physical validation.</li>
+<li><strong>Adversarial controls:</strong> test whether fitting or extrapolation mistakenly promotes a 2 K dispersive signature into an unsupported 2 K coherence claim.</li></ol>
+<h2>Verification status</h2>
+<p><strong>INITIAL ASSESSMENT / PENDING.</strong> This page summarizes the source abstract and registers proposed checks. No Lean proof, RLT kernel certificate, independent numerical reproduction, or new laboratory measurement is claimed. Source code, raw data and full-paper figure audit have not been independently assessed here.</p>
+<h2>Sources and reproduction starting points</h2>
+<p><a href="https://arxiv.org/abs/2611.40907v1">arXiv abstract and versions</a> · <a href="https://arxiv.org/pdf/2611.40907v1">Original PDF</a> · <a href="https://github.com/thinkthoughts/rlt">RLT 20-rule proof kernel</a> · <a href="/#research">RLT-FRO research index</a></p>
+</main><footer>Reading Level Test · <a href="/">rlt-fro.now</a> · PiπΠ · Expand imagination, extend care, resist illiteracy</footer></body></html>
