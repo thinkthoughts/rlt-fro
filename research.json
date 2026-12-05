@@ -49,6 +49,44 @@
       ]
     },
     {
+      "id": "rlt-scb-001",
+      "title": "Scientific Correctness Benchmark assessment",
+      "accent": "green",
+      "subtitle": "RLT-SCB-001",
+      "description": "Independent Fisher–KPP benchmark assessment; four verification gaps identified.",
+      "url": "/RLT-SCB-001/",
+      "status": "Assessment published to fork; mathematical proof targets open.",
+      "repositories": [
+        {
+          "name": "Research fork",
+          "url": "https://github.com/thinkthoughts/scientific-correctness-benchmark/tree/rlt-scb-001"
+        },
+        {
+          "name": "Upstream",
+          "url": "https://github.com/Jayapreethi/scientific-correctness-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "rlt-scb-002",
+      "title": "Offline benchmark scoring correction",
+      "accent": "green",
+      "subtitle": "RLT-SCB-002",
+      "description": "Three-file candidate restores schema-valid stub outputs and scoring.",
+      "url": "/RLT-SCB-002/",
+      "status": "Operator-reported VPS 60/60; same-environment byte identity PASS; cross-environment identity FAIL; upstream submission pending.",
+      "repositories": [
+        {
+          "name": "Research fork",
+          "url": "https://github.com/thinkthoughts/scientific-correctness-benchmark/tree/rlt-scb-002"
+        },
+        {
+          "name": "Upstream",
+          "url": "https://github.com/Jayapreethi/scientific-correctness-benchmark"
+        }
+      ]
+    },
+    {
       "id": "diy",
       "title": "Develop It Yourself — RLT-DIY",
       "accent": "green",
@@ -395,7 +433,7 @@
       "subtitle": "DIY pilot SCB-005 · scientific software verification",
       "description": "Independent assessment of the Fisher–KPP benchmark harness: conventional software checks, numerical and physical consistency checks, synthetic mutations, independent reference and reproducibility.",
       "url": "https://immunesystem.now/pilots/SCB-005/",
-      "status": "Pilot registered; fork inspected. No independent benchmark run or reportable model performance established. Public, non-blind checks; synthetic variants are not observed model failures.",
+      "status": "DIY pilot registered. Related RLT-SCB-001 assessment and SCB-002 operator-reported independent VPS replay: 60/60 tests, same-environment byte identity PASS, cross-environment byte identity FAIL; classifications unchanged. No reportable model performance or physical validation.",
       "repositories": [
         {
           "name": "Research fork",
@@ -404,6 +442,14 @@
         {
           "name": "Upstream",
           "url": "https://github.com/Jayapreethi/scientific-correctness-benchmark"
+        },
+        {
+          "name": "RLT-SCB-001 assessment",
+          "url": "/RLT-SCB-001/"
+        },
+        {
+          "name": "RLT-SCB-002 correction",
+          "url": "/RLT-SCB-002/"
         }
       ]
     }
