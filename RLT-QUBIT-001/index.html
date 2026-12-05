@@ -1,37 +1,149 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light"><title>RLT-QUBIT-001 — Superconducting Qubits up to 2 K | RLT-FRO</title>
-<meta name="description" content="Independent reading-point assessment of superconducting transmon microwave measurements from 50 mK to 2 K. Mathematical, numerical and experimental verification scopes remain distinct.">
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>RLT-QUBIT-001 — Superconducting Qubits up to 2 K | RLT-FRO</title>
+<meta name="description" content="RLT-QUBIT-001: reported superconducting transmon coherence to 400 mK and dispersive response up to 2 K; mathematical, numerical and physical correspondence assessment.">
 <link rel="canonical" href="https://rlt-fro.now/RLT-QUBIT-001/">
-<style>:root{font-family:system-ui,-apple-system,sans-serif;color-scheme:dark light;line-height:1.65}body{max-width:800px;margin:auto;padding:2rem 1.2rem;background:#101718;color:#e6ebe7}a{color:#e0bf72;text-underline-offset:3px}h1{color:#e0bf72;font-size:1.9rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem;color:#ead59b}nav,.meta,footer{font-size:.9rem;color:#b5c2ba}nav a{color:#e0bf72}.lead{font-size:1.08rem}table{border-collapse:collapse;width:100%}th,td{text-align:left;border-bottom:1px solid #3d514a;padding:.65rem;vertical-align:top}th{color:#ead59b}.table-wrap{overflow:auto}code{overflow-wrap:anywhere}.note{border-left:3px solid #d8bb74;padding:.5rem 1rem;background:#1c2925}footer{border-top:1px solid #3d514a;padding-top:1rem;margin-top:3rem}</style></head>
-<body><nav><a href="/">RLT-FRO</a> / <a href="/#research">Research</a> / RLT-QUBIT-001</nav><main>
-<p class="meta">December 5, 2026 · Independent reading-point assessment · Initial registration · Verification pending</p>
-<h1>RLT-QUBIT-001 — Characterisation of Superconducting Qubits up to 2 K</h1>
-<p class="lead">What was actually measured at 2 K, what was modeled, and which mathematical or computational claims could be independently checked?</p>
-<p>Source: Songyuan Zhao, Valentino Seferai, Wridhdhisom Karar and Martin Weides, <a href="https://arxiv.org/abs/2611.40907v1"><cite>Characterisation of Superconducting Qubits up to 2 K</cite></a>, arXiv:2611.40907v1 (submitted November 30, 2026). This is an independent RLT research assessment, not a claim of author collaboration.</p>
-<h2>Reading point: reported experimental observations</h2>
-<div class="table-wrap"><table><thead><tr><th>Quantity</th><th>Reported result</th><th>Scope</th></tr></thead><tbody>
-<tr><td>Device</td><td>Nb/Al/AlO<sub>x</sub>/Al/Nb multilayer transmon</td><td>Fabricated superconducting device</td></tr>
-<tr><td>Measurement temperatures</td><td>50 mK to 2 K</td><td>Microwave response across the stated temperature range</td></tr>
-<tr><td>Transition frequency</td><td>8.755 GHz</td><td>Characterized device</td></tr>
-<tr><td>Energy relaxation at 50 mK</td><td>1.5–2.5 μs</td><td>Reported T<sub>1</sub></td></tr>
-<tr><td>Ramsey dephasing at 50 mK</td><td>2.0–3.0 μs</td><td>Reported Ramsey coherence</td></tr>
-<tr><td>Time-domain coherence</td><td>Tracked up to 400 mK</td><td>Not reported as tracked to 2 K</td></tr>
-<tr><td>Dispersive microwave signature</td><td>Identifiable up to 2 K</td><td>Substantial deterioration near 2 K</td></tr>
-<tr><td>Al reference circuit</td><td>Substantial degradation by 500 mK</td><td>Measured in same cryostat</td></tr>
+<link href="/styles/site.css" rel="stylesheet">
+<link href="/styles/home.css" rel="stylesheet">
+<style>
+.qubit .shell{width:min(1090px,calc(100% - 44px));max-width:1090px;margin:0 auto;padding:0}
+.qubit .hero{padding:55px 0 46px;background:radial-gradient(ellipse at 85% 0%,rgba(64,178,188,.16),transparent 52%);border-bottom:1px solid var(--line)}
+.qubit .hero h1{font-size:clamp(2.5rem,5vw,4.5rem);max-width:890px;font-weight:450;letter-spacing:-.05em}
+.qubit .hero h1 .accent{color:gold;background:#142a38;border-radius:5px;padding:0 .12em}
+.qubit .hero-subtitle{max-width:830px}
+.qubit .meta{color:var(--muted);font-size:.85rem;margin-top:20px}
+.qubit .section{padding:49px 0 37px;border-bottom:1px solid var(--line)}
+.qubit .section h2{font-size:clamp(1.55rem,2.8vw,2.1rem);font-weight:590;margin:0 0 12px;letter-spacing:-.03em}
+.qubit .project,.qubit .rlt-feature{box-shadow:var(--shadow)}
+.qubit .project p{flex:auto}
+.qubit .readout{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:25px}
+.qubit .readout .tile{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:21px 18px}
+.qubit .tile b{color:var(--accent);display:block;font-size:clamp(1.45rem,2.5vw,2.1rem);line-height:1.18;font-weight:650}
+.qubit .tile small{display:block;color:var(--muted);line-height:1.45;margin-top:10px}
+.qubit .evidence-table{width:100%;border-collapse:collapse;font-size:.95rem}
+.qubit .table-wrap{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:5px 17px}
+.qubit .evidence-table th,.qubit .evidence-table td{padding:13px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.qubit .evidence-table tbody tr:last-child td{border-bottom:0}
+.qubit .evidence-table th{font-size:.77rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.qubit .formula{background:var(--paper2);border:1px solid var(--line);border-radius:16px;padding:22px;margin:22px 0;overflow-x:auto}
+.qubit .formula .eyebrow{color:var(--warm)}
+.qubit .formula .math{font-size:clamp(1rem,2vw,1.2rem);margin:18px auto}
+.qubit .formula p{color:var(--muted);font-size:.9rem;margin-bottom:0}
+.qubit .note{border-left:3px solid var(--accent);background:var(--paper2);padding:17px 20px;border-radius:0 10px 10px 0;margin:22px 0;color:var(--text)}
+.qubit .note strong{color:var(--text)}
+.qubit .workflow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.qubit .workflow article{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:23px}
+.qubit .workflow h3{margin:8px 0}
+.qubit .workflow p{color:var(--muted);font-size:.92rem;margin:0}
+.qubit .sequence{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin-top:22px;counter-reset:step}
+.qubit .sequence li{counter-increment:step;border-top:2px solid var(--accent);padding:15px 7px 0 0}
+.qubit .sequence li:before{content:"0" counter(step);display:block;color:var(--warm);font-weight:750;margin-bottom:8px}
+.qubit .sequence b{display:block;font-size:.93rem}
+.qubit .sequence span{font-size:.85rem;color:var(--muted);display:block;margin-top:5px}
+.qubit .status{color:var(--warm);font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.qubit footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted)}
+.qubit .source-list{display:flex;gap:13px 20px;flex-wrap:wrap}
+.qubit .source-list a{font-weight:600}
+.qubit .fine{font-size:.84rem;color:var(--muted)}
+@media(max-width:850px){.qubit .readout{grid-template-columns:repeat(2,1fr)}.qubit .sequence{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.qubit .shell{width:min(100% - 30px,1090px)}.qubit .workflow{grid-template-columns:1fr}.qubit .hero{padding:39px 0}.qubit .section{padding:38px 0}}
+@media(max-width:420px){.qubit .readout{grid-template-columns:1fr}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body class="home qubit">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell header-inner">
+<nav aria-label="Main navigation" class="nav navlinks">
+<a href="/#current">Current work</a><a href="/#research">Research</a><a href="/rlt/">Technical RLT</a><a href="/cross-fro/">Cross-FRO</a><a href="/diy/">DIY</a><a href="/about.html">About FRO</a>
+<button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="true" type="button">☼ Light</button>
+</nav><a href="/" class="brand" aria-label="RLT-FRO home">RLT<span>-FRO</span></a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="shell">
+<span class="kicker">Quantum hardware · Scientific verification · RLT-QUBIT-001</span>
+<h1>Superconducting Qubits <span class="accent">up to 2 K</span></h1>
+<p class="hero-subtitle">What was measured, what was modeled, and what remains to be independently verified?</p>
+<p class="hero-body">Independent reading-point assessment of Zhao, Seferai, Karar and Weides. A microwave signature persists to 2 K; time-domain coherence was tracked through 400 mK. These findings answer different experimental questions.</p>
+<div class="actions"><a class="primary" href="#readout">Measurements ↓</a><a class="secondary" href="#equations">Mathematical reading points</a><a class="secondary" href="https://arxiv.org/abs/2611.40907v1">Primary paper ↗</a></div>
+<p class="meta">December 5, 2026 · Initial research registration · No independent proof or reproduction claimed</p>
+<div class="readout" aria-label="Key reported results">
+<div class="tile"><b>50 mK</b><small>Temperature of reported relaxation and Ramsey measurements</small></div>
+<div class="tile"><b>400 mK</b><small>Highest tracked time-domain coherence temperature</small></div>
+<div class="tile"><b>2 K</b><small>Identifiable, degraded dispersive microwave response</small></div>
+<div class="tile"><b>8.755 GHz</b><small>Reported transition frequency</small></div>
+</div></div></section>
+<section class="section" id="readout"><div class="shell">
+<div class="section-head"><h2>Reading point: measured behavior</h2><span class="eyebrow">Experimental record</span></div>
+<p class="section-desc">Reported experimental figures from the arXiv source. A spectroscopic signature and sustained time-domain coherence are not interchangeable.</p>
+<div class="table-wrap"><table class="evidence-table"><thead><tr><th>Observable</th><th>Reported finding</th><th>Interpretation boundary</th></tr></thead><tbody>
+<tr><td>Device</td><td>Nb/Al/AlO<sub>x</sub>/Al/Nb multilayer transmon</td><td>Specific fabricated structure</td></tr>
+<tr><td>Microwave measurements</td><td>50 mK–2 K</td><td>Temperature range for characterized response</td></tr>
+<tr><td>Energy relaxation</td><td>\(T_1=1.5\text{–}2.5\,\mu\mathrm{s}\) at 50 mK</td><td>Reported relaxation, not high-temperature extrapolation</td></tr>
+<tr><td>Ramsey dephasing</td><td>\(T_2^{*}=2.0\text{–}3.0\,\mu\mathrm{s}\) at 50 mK</td><td>Reported Ramsey timescale</td></tr>
+<tr><td>Time-domain coherence</td><td>Tracked through 400 mK</td><td>Not demonstrated to 2 K by this observation</td></tr>
+<tr><td>Dispersive microwave signature</td><td>Identifiable up to 2 K, with strong deterioration</td><td>Detectability does not by itself establish 2 K computing</td></tr>
+<tr><td>Al reference circuit</td><td>Substantial degradation around 500 mK</td><td>Comparison in the same cryostat</td></tr>
 </tbody></table></div>
-<p class="note"><strong>Scope boundary:</strong> Detecting a coupled, dispersive microwave response at 2 K does not establish sustained time-domain coherence or a functional quantum computer at 2 K. The reported upper temperature for tracked time-domain coherence is 400 mK.</p>
-<h2>Reading point: models versus measurements</h2>
-<p>The authors report Usadel-equation calculations using literature-based material parameters, predicting a proximity-enhanced superconducting gap in a 10 nm Al layer of approximately 85% of bulk Nb. A driven open-system circuit-QED model is reported as consistent with Bose–Einstein-like temperature dependences of dressed-resonance shifts and inverse quality-factor changes.</p>
-<p>These are model predictions and fits to measured trends, not kernel-verified theorems or independent confirmations of every material parameter.</p>
-<h2>Proposed RLT verification program</h2>
-<ol><li><strong>Statement fidelity:</strong> register exact distinctions among T<sub>1</sub>, Ramsey measurements, dispersive signatures, and temperature ranges; compare the abstract, figures and supplementary methods.</li>
-<li><strong>Mathematics:</strong> specify tractable circuit-QED and temperature-response equations, assumptions, parameter domains and deductions suitable for Lean theorem checking or RLT’s independent 20-rule kernel.</li>
-<li><strong>Software reproduction:</strong> identify released source/data, pin dependencies and numerical inputs, independently reproduce tables or curves if available.</li>
-<li><strong>Empirical correspondence:</strong> trace calibration, uncertainty, temperatures, measurement protocol and device-to-device variation before asserting physical validation.</li>
-<li><strong>Adversarial controls:</strong> test whether fitting or extrapolation mistakenly promotes a 2 K dispersive signature into an unsupported 2 K coherence claim.</li></ol>
-<h2>Verification status</h2>
-<p><strong>INITIAL ASSESSMENT / PENDING.</strong> This page summarizes the source abstract and registers proposed checks. No Lean proof, RLT kernel certificate, independent numerical reproduction, or new laboratory measurement is claimed. Source code, raw data and full-paper figure audit have not been independently assessed here.</p>
-<h2>Sources and reproduction starting points</h2>
-<p><a href="https://arxiv.org/abs/2611.40907v1">arXiv abstract and versions</a> · <a href="https://arxiv.org/pdf/2611.40907v1">Original PDF</a> · <a href="https://github.com/thinkthoughts/rlt">RLT 20-rule proof kernel</a> · <a href="/#research">RLT-FRO research index</a></p>
-</main><footer>Reading Level Test · <a href="/">rlt-fro.now</a> · PiπΠ · Expand imagination, extend care, resist illiteracy</footer></body></html>
+<div class="note"><strong>Principal scope boundary.</strong> The phrase <em>“up to 2 K”</em> describes the broad microwave characterization range. It does not claim time-domain coherence or fault-tolerant computation at 2 K.</div>
+</div></section>
+<section class="section" id="equations"><div class="shell">
+<div class="section-head"><h2>Mathematical reading points</h2><span class="eyebrow">MathJax · modeling context</span></div>
+<p class="section-desc">These standard illustrative relationships clarify measured quantities and potential verification targets. They are <strong>not</strong> claims that the authors used these exact equations for fitting, nor proofs completed for RLT-QUBIT-001.</p>
+<div class="grid">
+<div class="card"><span class="tag">Frequency ↔ energy</span><h3>Transition scale</h3>
+<div class="formula"><div class="math">\[\Delta E=h f_{01}=\hbar\omega_{01},\qquad \omega_{01}=2\pi f_{01}\]</div></div>
+<p>Connects the reported transition frequency \(f_{01}=8.755\,\mathrm{GHz}\) to an energy splitting. A mathematical identity given the definitions, not a measurement of device coherence.</p></div>
+<div class="card"><span class="tag">Thermal population</span><h3>Ideal oscillator reference</h3>
+<div class="formula"><div class="math">\[\bar n(T)=\frac{1}{\exp\!\left(\frac{\hbar\omega}{k_{\mathrm B}T}\right)-1}\]</div></div>
+<p>The Bose–Einstein occupation formula for an ideal bosonic mode. Using it to model a particular driven, open circuit-QED device requires further assumptions and data.</p></div>
+<div class="card"><span class="tag">Coherence measurement</span><h3>Relaxation and Ramsey envelopes</h3>
+<div class="formula"><div class="math">\[P_e(t)\propto e^{-t/T_1},\qquad A_{\mathrm{Ramsey}}(t)\propto e^{-t/T_2^{*}}\]</div></div>
+<p>Schematic single-exponential envelopes; actual experimental fitting may involve offsets, oscillations, non-exponential noise or different models. Neither equation extends the measured temperature range.</p></div>
+<div class="card"><span class="tag">Verification boundary</span><h3>Model versus evidence</h3>
+<div class="formula"><div class="math">\[\text{model}+\text{assumptions}\;\not\Rightarrow\;\text{physical validation}\]</div></div>
+<p>Lean’s kernel checks formal proofs under explicit axioms; RLT’s kernel checks registered derivations under its 20 rules. Experiment-to-model correspondence remains an additional obligation.</p></div>
+</div>
+<div class="note"><strong>Original theoretical context:</strong> the paper reports Usadel-equation calculations with literature-based parameters and an open-system circuit-QED model. An approximately 85%-of-bulk-Nb proximity-enhanced gap is reported for a 10 nm Al layer. These are reported modeled quantities, not independent RLT checks.</div>
+</div></section>
+<section class="section" id="research"><div class="shell">
+<div class="section-head"><h2>From source claim to reproducible evidence</h2><span class="eyebrow">RLT verification program</span></div>
+<div class="workflow">
+<article><span class="eyebrow">01 · Specification</span><h3>What was claimed?</h3><p>Preserve distinct temperature regimes and distinguish \(T_1\), Ramsey dephasing and dispersive response. Register definitions, methods, assumptions and exact source passages.</p></article>
+<article><span class="eyebrow">02 · Formal checking</span><h3>What follows mathematically?</h3><p>Propose conditional circuit-QED and temperature-response theorems; declare axioms and check their exact statements with Lean or RLT. No proof certificate exists yet for this assessment.</p></article>
+<article><span class="eyebrow">03 · Empirical correspondence</span><h3>What was observed?</h3><p>Compare raw measurements, calibration, temperature logs, uncertainty and available numerical implementations before extending any physical conclusion.</p></article>
+</div>
+<h3 style="margin-top:33px">Planned research gates</h3>
+<ol class="sequence">
+<li><b>Pin source</b><span>Register paper revision, figures, parameters and definitions.</span></li>
+<li><b>Audit statements</b><span>Separate time-domain from dispersive claims.</span></li>
+<li><b>Formalize models</b><span>State exact equations and domains.</span></li>
+<li><b>Reproduce numerics</b><span>Replay code/data if publicly available.</span></li>
+<li><b>Review evidence</b><span>Assess uncertainties and physical scope.</span></li>
+</ol>
+</div></section>
+<section class="section" id="status"><div class="shell">
+<div class="rlt-feature"><div>
+<span class="eyebrow">Evidence status · December 5, 2026</span><h3>Independent acceptance pending</h3>
+<p>This is a source-based initial reading-point assessment, not independent verification of the paper. No Lean kernel proof, RLT certificate, numerical reproduction, full-paper figure audit, or new physical experiment has been completed here.</p>
+<p>Source code, raw instrument data, calibration assumptions and model-to-measurement correspondence still require examination.</p>
+</div><div class="feature-points"><h4>Registration gates</h4><dl>
+<div class="item"><dt>Source paper identified</dt><dd>YES</dd></div>
+<div class="item"><dt>Scope distinctions recorded</dt><dd>YES</dd></div>
+<div class="item"><dt>Kernel proof or certificate</dt><dd style="color:var(--warm)">PENDING</dd></div>
+<div class="item"><dt>Independent numerical replay</dt><dd style="color:var(--warm)">PENDING</dd></div>
+<div class="item"><dt>Physical validation</dt><dd style="color:var(--warm)">PENDING</dd></div>
+</dl></div></div>
+<h3 style="margin-top:35px">Sources and related research</h3>
+<div class="source-list"><a href="https://arxiv.org/abs/2611.40907v1">Paper · arXiv v1 ↗</a><a href="https://arxiv.org/pdf/2611.40907v1">Source PDF ↗</a><a href="https://github.com/thinkthoughts/rlt">RLT proof kernel ↗</a><a href="/#research">Research index →</a></div>
+<p class="fine">Authors: Songyuan Zhao, Valentino Seferai, Wridhdhisom Karar, Martin Weides. Independent RLT-FRO research; no collaboration with the paper authors is implied.</p>
+</div></section>
+</main>
+<footer><div class="shell"><span>RLT-FRO · Reading Level Test · PiπΠ</span><div class="footer-links"><a href="/">Home</a><a href="/rlt/">Technical RLT</a><a href="/#research">Research</a><a href="/attribution/">Attribution</a></div></div></footer>
+<script>(function(){const b=document.getElementById('theme-toggle');const root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}let start='dark';try{const saved=localStorage.getItem('rlt-theme');if(saved==='light'||saved==='dark')start=saved}catch(e){}set(start);b.addEventListener('click',function(){const next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script>
+</body></html>
