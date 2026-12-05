@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>[C]Worthy — RLT-FRO</title><meta name="description" content="Independent RLT research, contributions and application status concerning [C]Worthy ocean models, C-Star, ROMS-Tools and ROMS-MARBL-GPU."><link rel="stylesheet" href="/styles/site.css"><link rel="stylesheet" href="/styles/home.css"><link rel="stylesheet" href="/styles/cross-fro.css"><link rel="alternate" type="application/rss+xml" title="RLT-FRO research" href="/feed.xml"></head><body class="home cross-fro"><a class="skip" href="#main">Skip to content</a>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>[C]Worthy — RLT-FRO</title><meta name="description" content="Independent RLT research, contributions and maintainer review concerning [C]Worthy ocean models, C-Star, ROMS-Tools and ROMS-MARBL-GPU."><link rel="stylesheet" href="/styles/site.css"><link rel="stylesheet" href="/styles/home.css"><link rel="stylesheet" href="/styles/cross-fro.css"><link rel="alternate" type="application/rss+xml" title="RLT-FRO research" href="/feed.xml"></head><body class="home cross-fro"><a class="skip" href="#main">Skip to content</a>
 <header class="header">
 <div class="shell header-inner">
 
@@ -14,21 +14,21 @@
 <a aria-label="rlt-fro.now home" class="brand" href="/">RLT<span>-FRO</span></a></div>
 </header><main class="shell" id="main">
 <section class="hero" aria-labelledby="cworthy-title">
-<span class="kicker">Cross-FRO · Ocean carbon science · Updated December 3, 2026</span>
+<span class="kicker">Cross-FRO · Ocean carbon science · Updated December 4, 2026</span>
 <h1 id="cworthy-title">[C]Worthy <span class="accent">research</span></h1>
 <p class="hero-subtitle">Scientific software, numerical correspondence, and reproducible evidence.</p>
-<p class="hero-body">Dan Hawkley is conducting independent research and contributing source-level improvements using Reading Level Test (RLT). [C]Worthy is a separate Focused Research Organization; this research and the job application do not establish affiliation, sponsorship or endorsement.</p>
+<p class="hero-body">Dan Hawkley is conducting independent research and contributing source-level improvements using Reading Level Test (RLT). [C]Worthy is a separate Focused Research Organization; these independent contributions do not establish affiliation, sponsorship or endorsement.</p>
 <div class="actions"><a class="primary" href="https://carbondioxide.now/cworthy/">Expanded research record →</a><a class="secondary" href="https://www.cworthy.org/blog/towards-more-performant-regional-ocean-modeling-on-gpus">GPU announcement →</a><a class="secondary" href="/cross-fro/">Cross-FRO overview</a></div>
 </section>
 <section class="section" id="application">
-<div class="section-head"><h2>Application &amp; collaboration</h2><span class="eyebrow">Applicant-reported · December 2, 2026</span></div>
-<div class="card">
-<h3>[C]Worthy employment application</h3>
-<p>Application submitted and automatically acknowledged by [C]Worthy. The confirmation stated that applications are reviewed on a rolling basis. No further response or interview is established in this research record as of December 2, 2026.</p>
-<p>The application and independent open-source contributions are distinct activities. A submitted GitHub pull request is not an employment, partnership, or scientific endorsement.</p>
-</div></section>
+<div class="section-head"><h2>Maintainer review &amp; collaboration</h2><span class="eyebrow">December 4, 2026 · Four substantive reviews</span></div>
+<div class="card"><h3>Scientific software verification in practice</h3><p>Four of the fourteen submitted upstream pull requests have received substantive ROMS-Tools maintainer feedback. The contributor has responded to all four. Upstream acceptance and physical validation remain separate.</p>
+<p><a href="https://github.com/CWorthy-ocean/roms-tools/pull/742">#742</a> — revised zero stretching limits for Vstretching 4 and 5 after #753; independent VPS replay PASS at <code>844ff9b5</code>: 103 focused tests passed, 1 skipped, 12 numerical criteria, six negative controls and 11 pre-commit hooks passed. Full-suite developer comparison reports no regressions; 32 shared data-access failures/errors, independent full-suite replay pending.</p>
+<p><a href="https://github.com/CWorthy-ocean/roms-tools/pull/744">#744</a> — velocity partner regridding; upstream main merged, formatting and release note revised at <code>f38b1aa7</code>; 164 tests passed, 44 skipped, zero failures; all 11 pre-commit hooks passed.</p>
+<p><a href="https://github.com/CWorthy-ocean/roms-tools/pull/749">#749</a> and <a href="https://github.com/CWorthy-ocean/roms-tools/pull/751">#751</a> — defects acknowledged and smaller maintainer revisions proposed; contributor replies report edits enabled. Proposed commits and independent replay remain pending.</p>
+<p>All four are open and unmerged. Follow the <a href="https://github.com/CWorthy-ocean/.github/blob/main/AI_POLICY.md">upstream AI policy</a>: human discussion, disclosed AI assistance, independently understood and tested changes, and issue-first engagement for new work.</p></div></section>
 <section class="section" id="contributions">
-<div class="section-head"><h2>Open-source contribution status</h2><span class="eyebrow">Fourteen submitted PRs · GPU #92 checked December 3, 2026</span></div>
+<div class="section-head"><h2>Open-source contribution status</h2><span class="eyebrow">Fourteen submitted PRs · four maintainer reviews checked December 4, 2026</span></div>
 <div class="projects">
 <article class="project"><span class="eyebrow">ROMS-Tools · RT-6E.1A.1 · Submitted</span><h3>Non-horizontal variable correspondence</h3><p>PR #745 preserves scalar, auxiliary and non-horizontal vertical variables during regridding. Operator-executed VPS checks: 57 passed and 3 expected skips in each eager and Dask suite; three adversarial cases passed after correction, and the original candidate failed two mixed selections. Strict baseline comparison and separate composition with #744 passed. Submitted head <code>fb76e3fb</code> is open, non-draft and unmerged; upstream CI, external review and physical validation remain pending.</p><a class="text-link" href="https://github.com/CWorthy-ocean/roms-tools/pull/745">Upstream PR #745 →</a> · <a class="text-link" href="https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6E.1A.1-ASSESSMENT.md">Verification record →</a></article>
 <article class="project"><span class="eyebrow">ROMS-Tools · RT-6E.2 r1 · Submitted</span><h3>Target longitude bounds for seam-crossing grids</h3><p>Independent VPS reproduction PASS: original precision defect reproduced (394 exact-bound mismatches), corrected candidate zero mismatches; nine of 52 real ESMF domain/convention cases corrected, 43 numerically unchanged. Expanded eager and Dask suites each passed 75 tests with three expected skips. Submitted tree matches verified revision; Ruff passed. PR #746 is open, non-draft and unmerged; full upstream CI and production validation pending.</p><a class="text-link" href="https://github.com/CWorthy-ocean/roms-tools/pull/746">Upstream PR #746 →</a> · <a class="text-link" href="https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6E.2-ASSESSMENT.md">Verification record →</a></article>
@@ -58,7 +58,7 @@
 <section class="section" id="sources"><div class="section-head"><h2>Source repositories and evidence</h2></div>
 <div class="card"><p><a href="https://github.com/CWorthy-ocean/C-Star">[C]Worthy C-Star</a> · <a href="https://github.com/CWorthy-ocean/roms-tools">[C]Worthy ROMS-Tools</a> · <a href="https://github.com/CESR-lab/ucla-roms">CESR-lab UCLA-ROMS</a> · <a href="https://github.com/CWorthy-ocean/roms-marbl-gpu">[C]Worthy ROMS-MARBL-GPU</a></p>
 <p><a href="https://github.com/thinkthoughts/C-Star">RLT C-Star fork</a> · <a href="https://github.com/thinkthoughts/roms-tools">RLT ROMS-Tools fork</a> · <a href="https://github.com/thinkthoughts/ucla-roms">RLT UCLA-ROMS fork</a> · <a href="/contributions.json">Contribution status register</a> · <a href="/research-queue.json">Active research queue</a> · <a href="/attribution/">Attribution policy</a></p>
-<p class="fine">Status, scientific validation, and employment application are independently recorded. No model physics, GPU performance result, or physical carbon-removal outcome is asserted as independently validated here.</p></div></section>
+<p class="fine">Contribution status and scientific validation are independently recorded. No model physics, GPU performance result, or physical carbon-removal outcome is asserted as independently validated here.</p></div></section>
 </main><footer>
 <div class="shell">
 <span>RLT-FRO · Reading Level Test · independent research</span>
