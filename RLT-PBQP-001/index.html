@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light">
+<title>RLT-PBQP-001 — P versus BQP | RLT-FRO</title>
+<meta name="description" content="Independent verification reading point: the unconfirmed P=BQP rumor, Shor's algorithm, polynomial versus practical complexity, and December 2026 NSA and NIST post-quantum guidance.">
+<link rel="canonical" href="https://rlt-fro.now/RLT-PBQP-001/"><link href="/styles/site.css" rel="stylesheet"><link href="/styles/home.css" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="RLT-FRO research" href="/feed.xml">
+<style>
+.p-bqp .shell{width:min(1090px,calc(100% - 44px));margin:0 auto}
+.p-bqp .hero{padding:63px 0 53px;background:radial-gradient(ellipse at 79% 2%,rgba(64,178,188,.13),transparent 49%)}
+.p-bqp .hero h1{font-size:clamp(2.7rem,5.5vw,5rem);font-weight:450;letter-spacing:-.052em;line-height:1.13}
+.p-bqp .hero h1 .accent{color:gold;background:#142a38;border-radius:.12em;padding:0 .13em}
+.p-bqp .section{padding:54px 0 45px;border-bottom:1px solid var(--line)}
+.p-bqp .section h2{font-size:clamp(1.55rem,2.8vw,2.2rem);font-weight:590;letter-spacing:-.035em;margin:0 0 16px}
+.p-bqp .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.p-bqp .stat{border:1px solid var(--line);background:var(--paper);padding:23px;border-radius:14px}
+.p-bqp .stat b{color:var(--accent);font-size:1.25rem}
+.p-bqp .stat p{margin:9px 0 0;color:var(--muted);font-size:.92rem}
+.p-bqp .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}
+.p-bqp .card{padding:26px}
+.p-bqp .card p{color:var(--muted)}
+.p-bqp .formula{padding:25px 16px;margin:15px 0;background:var(--paper2);border:1px solid var(--line);border-radius:12px;overflow:auto;text-align:center}
+.p-bqp .note{background:var(--paper2);border-left:3px solid var(--accent);padding:17px 22px;margin:22px 0;border-radius:0 10px 10px 0}
+.p-bqp .evidence{border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:6px 20px}
+.p-bqp table{width:100%;border-collapse:collapse}
+.p-bqp th,.p-bqp td{text-align:left;vertical-align:top;padding:15px 10px;border-bottom:1px solid var(--line)}
+.p-bqp tr:last-child td{border-bottom:0}
+.p-bqp th{font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.p-bqp .source-links{display:flex;flex-wrap:wrap;gap:12px 23px}
+.p-bqp .source-links a{font-weight:650}
+.p-bqp .meta,.p-bqp .fine{font-size:.85rem;color:var(--muted)}
+.p-bqp footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted)}
+@media(max-width:700px){.p-bqp .shell{width:min(100% - 30px,1090px)}.p-bqp .stats,.p-bqp .cards{grid-template-columns:1fr}.p-bqp .section{padding:40px 0}.p-bqp .hero{padding:43px 0}.p-bqp th,.p-bqp td{padding:12px 6px;font-size:.9rem}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head><body class="home p-bqp">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell header-inner">
+<nav aria-label="Main navigation" class="nav navlinks">
+<a href="/#current">Current work</a><a href="/#research">Research</a><a href="/rlt/">Technical RLT</a><a href="/cross-fro/">Cross-FRO</a><a href="/diy/">DIY</a><a href="/about.html">About FRO</a><a href="/#audits">Earlier work</a>
+<button aria-label="Toggle dark mode" aria-pressed="true" class="theme-toggle" id="theme-toggle" type="button">☼ Light</button>
+</nav><a href="/" class="brand" aria-label="RLT-FRO home">RLT<span>-FRO</span></a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="shell">
+<span class="kicker">Computational complexity · Cryptography · RLT-PBQP-001</span>
+<h1>P <span class="accent">versus BQP</span></h1>
+<p class="hero-subtitle">An extraordinary complexity-class rumor, a real cybersecurity warning, and three separate evidence questions.</p>
+<p class="hero-body">Does classical polynomial-time computation encompass bounded-error quantum polynomial-time computation? What would that say about Shor’s algorithm, and what does the NSA’s December 2026 post-quantum cryptography warning actually establish?</p>
+<div class="actions"><a class="primary" href="#reading">Read the claims ↓</a><a class="secondary" href="#math">Mathematical scope</a><a class="secondary" href="#sources">Primary guidance ↗</a></div>
+<p class="meta">December 5, 2026 · Initial independent RLT assessment · No P = BQP proof identified or independently verified</p>
+<div class="stats">
+<article class="stat"><b>P ⊆ BQP</b><p>Known inclusion: classical polynomial-time computations can be simulated quantumly.</p></article>
+<article class="stat"><b>BQP ⊆ P?</b><p>The unestablished direction behind the P = BQP rumor.</p></article>
+<article class="stat"><b>December 2</b><p>NSA published its advice to accelerate the PQC transition; not a complexity-theory proof.</p></article>
+</div></div></section>
+<section id="reading" class="section"><div class="shell">
+<span class="eyebrow">Reading point · rumor versus public record</span><h2>What has actually been established?</h2>
+<div class="evidence"><table><thead><tr><th>Statement</th><th>Recorded status</th><th>Boundary</th></tr></thead><tbody>
+<tr><td>The NSA urged rapid PQC transition.</td><td>Official NSA press release, December 2, 2026.</td><td>The advice concerns risk to cryptographic systems. It neither states nor proves P = BQP.</td></tr>
+<tr><td>NIST reinforced the urgency.</td><td>Official NIST statement, December 3, 2026.</td><td>NIST remains confident in its PQC standards while reassessing timelines for quantum-vulnerable methods.</td></tr>
+<tr><td>A lab established P = BQP.</td><td>Unsubstantiated circulating rumor as of this assessment.</td><td>No pinned theorem, proof artifact, reproducible derivation or accepted paper has been identified here.</td></tr>
+<tr><td>Shor's problems would become classical polynomial-time.</td><td>Conditional mathematical implication of P = BQP.</td><td>Neither a practical algorithm nor a security exploit follows automatically from polynomial-time membership.</td></tr>
+</tbody></table></div>
+<div class="note"><strong>Do not infer an unannounced complexity theorem from an agency migration warning.</strong> NSA and NIST describe cryptographic risk and readiness. Their warnings are evidence of security concerns, not evidence that \(\mathrm{P}=\mathrm{BQP}\).</div>
+</div></section>
+<section id="math" class="section"><div class="shell">
+<span class="eyebrow">Mathematics · MathJax</span><h2>The two directions are not interchangeable</h2>
+<div class="cards">
+<article class="card"><span class="tag">Known containment</span><h3>Classical to quantum</h3><div class="formula">\[\mathrm{P}\subseteq\mathrm{BQP}\]</div><p>Quantum circuits can simulate deterministic polynomial-time classical computation within the standard model. This inclusion does not require a new discovery.</p></article>
+<article class="card"><span class="tag">Unproved containment</span><h3>Quantum to classical</h3><div class="formula">\[\mathrm{BQP}\stackrel{?}{\subseteq}\mathrm{P}\]</div><p>This is the genuinely open direction. Equality would mean every BQP decision problem admits some deterministic classical polynomial-time algorithm.</p></article>
+<article class="card"><span class="tag">Shor's implication</span><h3>Factoring and discrete logarithms</h3><div class="formula">\[\mathrm{P}=\mathrm{BQP}\quad\Longrightarrow\quad\mathrm{FACTORING},\mathrm{DLOG}\in\mathrm{FP}\]</div><p>Under the usual reductions from bounded-error quantum algorithms to decision and search versions, these tasks would be solvable by classical polynomial-time procedures. This is not a claim of a published constructive or efficient attack.</p></article>
+<article class="card"><span class="tag">Asymptotic versus practical</span><h3>A large polynomial is still polynomial</h3><div class="formula">\[T(n)=n^{1000}\in O(n^{1000})\]</div><p>A polynomial-time existence claim is not a realistic performance benchmark. Exponents, hidden constants, memory costs and algorithm construction are independent engineering questions.</p></article>
+</div>
+<div class="note"><strong>Qualification:</strong> BQP is a bounded-error decision complexity class. Statements about factoring and discrete-logarithm <em>search</em> problems require explicit reductions and constructions, not a casual substitution of notation.</div>
+</div></section>
+<section id="audit" class="section"><div class="shell">
+<span class="eyebrow">Proposed RLT verification gates</span><h2>What would a real claim need?</h2>
+<div class="cards">
+<article class="card"><h3>Formal theorem and dependencies</h3><p>Provide an exact definition of P and BQP, the claimed inclusion, encodings, reductions, axioms, and a machine-checkable theorem statement if a formal artifact exists.</p></article>
+<article class="card"><h3>Independent proof replay</h3><p>Pin code, toolchain, source identities and proof dependencies; replay under the declared checker. Kernel acceptance alone would not settle source-to-theorem fidelity.</p></article>
+<article class="card"><h3>Algorithm extraction and cost</h3><p>Distinguish an existential complexity proof from an explicit algorithm for factoring or discrete logarithms. Quantify exponent, constants, memory and practical input sizes.</p></article>
+<article class="card"><h3>Cryptographic and physical correspondence</h3><p>Compare attack assumptions with deployed protocols, key sizes and engineering resources. Government migration advice is independent evidence about policy, not a substitute for any mathematical proof.</p></article>
+</div>
+</div></section>
+<section id="status" class="section"><div class="shell">
+<div class="rlt-feature"><div><span class="eyebrow">Research status · December 5, 2026</span>
+<h3>Public policy verified; mathematical rumor unverified</h3>
+<p>NSA's December 2 transition advisory and NIST's December 3 statement are primary records. This page has not verified a P = BQP theorem, checked any formal certificate, or reproduced a dequantized factoring algorithm.</p>
+<p>Independent research should register source material, proofs, software, and security claims separately as additional evidence becomes available.</p></div>
+<div class="feature-points"><h4>Assessment gates</h4><dl>
+<div class="item"><dt>NSA guidance</dt><dd>FOUND</dd></div>
+<div class="item"><dt>NIST statement</dt><dd>FOUND</dd></div>
+<div class="item"><dt>P = BQP proof artifact</dt><dd style="color:var(--warm)">NONE</dd></div>
+<div class="item"><dt>Independent formal replay</dt><dd style="color:var(--warm)">PENDING</dd></div>
+<div class="item"><dt>Practical factoring attack</dt><dd style="color:var(--warm)">UNSHOWN</dd></div>
+</dl></div></div>
+<h3 id="sources" style="margin-top:35px">Primary sources and related research</h3>
+<div class="source-links">
+<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA press release · December 2 ↗</a>
+<a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security">NIST statement · December 3 ↗</a>
+<a href="/rlt/">Technical RLT →</a>
+<a href="/RLT-RH-001/">Proof fidelity example: RH →</a>
+<a href="/#research">Research index →</a></div>
+<p class="fine">The claim about an undisclosed P = BQP result is treated as an unverified rumor; no attributed proof has been examined by RLT-FRO.</p>
+</div></section></main>
+<footer><div class="shell"><span>RLT-FRO · Reading Level Test · PiπΠ</span><div class="footer-links"><a href="/">Home</a><a href="/rlt/">Technical RLT</a><a href="/#research">Research</a><a href="/attribution/">Attribution</a></div></div></footer>
+<script>(function(){const b=document.getElementById('theme-toggle');const root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}let start='dark';try{const saved=localStorage.getItem('rlt-theme');if(saved==='light'||saved==='dark')start=saved}catch(e){}set(start);b.addEventListener('click',function(){const next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script>
+</body></html>
