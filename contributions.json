@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observed": "2026-12-03",
+  "observed": "2026-12-04",
   "policy": {
     "In progress": "Preparing, testing, or draft PR not ready for review.",
     "Not acknowledged": "Non-draft contribution submitted; no substantive maintainer acknowledgment recorded in checked public upstream records.",
@@ -66,14 +66,14 @@
       "id": "RT-4",
       "repository": "CWorthy-ocean/roms-tools",
       "title": "Zero-valued UCLA-ROMS stretching parameter support",
-      "commit": "62ebefc9f98990b6a44df13670235ba404ce81de",
+      "commit": "844ff9b55a5782ecc1a3af84f31c835def267e4e",
       "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/742",
-      "status": "Not acknowledged",
+      "status": "Under review",
       "github_state": "open",
       "draft": false,
-      "verification": "Independent audit PASS for PR readiness: all 11 pre-commit hooks, 15 focused vertical-coordinate tests, six Grid regressions and compiled UCLA-ROMS CSF comparisons; real ETOPO5/full suite and model run pending",
-      "observed": "2026-12-01",
-      "observation": "GitHub: upstream PR submitted, open and unmerged. Workflow checks report action_required; upstream execution/acceptance not yet established."
+      "verification": "RT-4R independent VPS PASS: 12 numerical criteria, six negative controls, 288 zero configurations, 876 unchanged comparisons, 28 independent tests; focused 103 passed/1 skipped; 11 pre-commit hooks. Full-suite developer report: 1824 passed, same 32 data-access failures/errors as baseline; not independently replayed.",
+      "observed": "2026-12-04",
+      "observation": "Maintainer requested adaptation after #753; contributor revised and pushed, updated description and replied. Open, mergeable, unmerged; upstream CI/acceptance pending. https://github.com/CWorthy-ocean/roms-tools/pull/742#issuecomment-7429315213"
     },
     {
       "id": "RT-5",
@@ -183,14 +183,14 @@
       "id": "RT-6D",
       "repository": "CWorthy-ocean/roms-tools",
       "title": "Fix vertical regridding of automatically included velocity components",
-      "commit": "5a5fc48220549789e065595c07194d8e365d98d0",
+      "commit": "f38b1aa7692ef637ac987f8dc6b264499f2c7d30",
       "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/744",
-      "status": "Not acknowledged",
+      "status": "Under review",
       "github_state": "open",
       "draft": false,
-      "verification": "Operator-reported standalone three baseline failures / zero candidate failures; six numerical comparisons; 15 targeted upstream tests passed; three expected baseline regression failures. No external independent audit or full suite.",
-      "observed": "2026-12-02",
-      "observation": "GitHub confirms open, non-draft, unmerged; zero issue and inline review comments at check. No acknowledgment recorded. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/ASSESSMENT.md"
+      "verification": "VPS revision verification: 164 passed, 44 skipped, zero failures under xarray 2026.12.0; 11 pre-commit hooks passed.",
+      "observed": "2026-12-04",
+      "observation": "Maintainer recognized defect; upstream main merged, formatting and release note revised, contributor pushed and replied. Open, mergeable, unmerged; upstream CI/acceptance pending. https://github.com/CWorthy-ocean/roms-tools/pull/744#issuecomment-7429135279"
     },
     {
       "id": "RT-6E.1A.1",
@@ -237,12 +237,12 @@
       "title": "Correct physical-depth bottom masking in ROMSOutput.regrid",
       "commit": "15ca6d8c637f30cd23f026fd22604e84dc300d11",
       "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/749",
-      "status": "Not acknowledged",
+      "status": "Under review",
       "github_state": "open",
       "draft": false,
       "verification": "VPS reproduction and integrity PASS; 45 analytic scenarios; five expected baseline failures; 15 negative controls; isolated 52 and combined 182 tests passed per mode with three expected skips; 56 additional isolated/combined probe executions; Ruff and tree comparison PASS.",
-      "observed": "2026-12-03",
-      "observation": "GitHub confirms open, non-draft and unmerged at submitted head; zero issue and inline review comments. Full upstream CI, external review and production validation outstanding. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6F.1-ASSESSMENT.md"
+      "observed": "2026-12-04",
+      "observation": "Maintainer recognized defect and proposed direct depth-value mask and concise regression. Contributor replied and reported enabling maintainer edits; proposed commit and independent replay pending. Open, mergeable, unmerged. https://github.com/CWorthy-ocean/roms-tools/pull/749#issuecomment-7429008803"
     },
     {
       "id": "RT-6G.1",
@@ -250,12 +250,12 @@
       "title": "Prevent duplicate longitude coordinates in polar source subdomains",
       "commit": "12d0542583de36c280404c88fbddcdc25c5746d8",
       "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/751",
-      "status": "Not acknowledged",
+      "status": "Under review",
       "github_state": "open",
       "draft": false,
       "verification": "Isolated numerical gate PASS; 24 tests each mode, 20 expected baseline failures, 14 negative controls; five pairwise merges; expanded controlled treatment 206 passes each mode; 32 exact multidimensional probes; 14 supplementary hashes, Ruff and tree comparison PASS. Original runner failed twice on Git portability; initial Dask 12 failures not reproduced, cause unresolved.",
-      "observed": "2026-12-03",
-      "observation": "GitHub confirms open, non-draft, unmerged at exact head; zero issue and inline review comments. Upstream CI, production and end-to-end forcing validation outstanding. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6G.1-ASSESSMENT.md"
+      "observed": "2026-12-04",
+      "observation": "Maintainer recognized defect and proposed concise fixture regression and comment clarification. Contributor replied and reported enabling maintainer edits; proposed commit and independent replay pending. Open, mergeable, unmerged. https://github.com/CWorthy-ocean/roms-tools/pull/751#issuecomment-7429177330"
     },
     {
       "id": "RLT-GPU-001A",
