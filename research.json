@@ -49,6 +49,29 @@
       ]
     },
     {
+      "id": "rlt-lean-001",
+      "title": "How Lean checks mathematical proofs",
+      "accent": "gold",
+      "subtitle": "RLT-LEAN-001 · Kernel, elaboration, statement fidelity, AI-assisted proof",
+      "description": "Lean proof checking explained through theorem types, elaboration, proof terms and kernel validity; historical context includes Lean FRO, Mathlib and the 2022 Liquid Tensor Experiment. RLT adds statement fidelity, reproducibility and empirical correspondence.",
+      "url": "/RLT-LEAN-001/",
+      "status": "December 5, 2026: source-based explainer and reading-point specification published; no new Lean theorem or independent replay claimed.",
+      "repositories": [
+        {
+          "name": "Lean proof validation reference",
+          "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/"
+        },
+        {
+          "name": "Lean FRO history",
+          "url": "https://lean-lang.org/fro/about/"
+        },
+        {
+          "name": "Liquid Tensor Experiment completion",
+          "url": "https://leanprover-community.github.io/blog/posts/lte-final/"
+        }
+      ]
+    },
+    {
       "id": "rlt-pbqp-001",
       "title": "P versus BQP — claim and cryptography audit",
       "accent": "gold",
