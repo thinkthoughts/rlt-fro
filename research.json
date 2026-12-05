@@ -49,6 +49,25 @@
       ]
     },
     {
+      "id": "rlt-fed-001",
+      "title": "Federated Verifiable Utility",
+      "accent": "gold",
+      "subtitle": "RLT-FED-001 · Attribution, independent qualification and reusable artifacts",
+      "description": "Five proposed principles: borrow computation, federate intelligence, preserve attribution, independently qualify evidence, and accumulate reusable utility. Specification and test obligations proposed; implementation pending.",
+      "url": "/RLT-FED-001/",
+      "status": "Initial research concept December 5, 2026. No operating federation, formal certificate or cross-party benchmark claimed.",
+      "repositories": [
+        {
+          "name": "RLT-FRO attribution policy",
+          "url": "https://rlt-fro.now/attribution/"
+        },
+        {
+          "name": "RLT kernel and certificates",
+          "url": "https://github.com/thinkthoughts/rlt"
+        }
+      ]
+    },
+    {
       "id": "rlt-qnoise-001",
       "title": "Device-wide quantum noise model learning",
       "accent": "gold",
