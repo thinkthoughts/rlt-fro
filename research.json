@@ -343,13 +343,17 @@
       "title": "Riemann Hypothesis — independent verification",
       "accent": "green",
       "subtitle": "RLT-RH-001",
-      "description": "Statement fidelity, source identity and independent verification of proof artifacts.",
+      "description": "RLT-RH-001 statement fidelity, source identity, kernel acceptance and independent replay obligations; December 4 Clay statement separates formal verification from prize evaluation.",
       "url": "/RLT-RH-001/",
-      "status": "Community edition and comparator policy inspected; independent comparison and replay pending.",
+      "status": "December 5, 2026: CMI acknowledges historic significance of Alpöge's formally verified RH announcement, without declaring prize acceptance. The original RLT-RH-001 preliminary study's full independent kernel replay and cross-environment statement-fidelity gates remain pending.",
       "repositories": [
         {
           "name": "RH research fork",
           "url": "https://github.com/thinkthoughts/riemann-hypothesis-rlt"
+        },
+        {
+          "name": "Clay statement (December 4, 2026)",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
         }
       ]
     },
