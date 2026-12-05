@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light">
+<title>RLT-LEAN-001 — How Lean Checks Mathematical Proofs | RLT-FRO</title>
+<meta name="description" content="Lean proof checking, proof terms, kernel validity, Mathlib, Liquid Tensor Experiment, AI-generated formal proofs, and RLT verification boundaries.">
+<link rel="canonical" href="https://rlt-fro.now/RLT-LEAN-001/">
+<link href="/styles/site.css" rel="stylesheet"><link href="/styles/home.css" rel="stylesheet">
+<style>
+.lean .shell{width:min(1090px,calc(100% - 44px));margin:auto}.lean .hero{padding:62px 0 53px;background:radial-gradient(ellipse at 79% 2%,rgba(64,178,188,.15),transparent 50%)}
+.lean .hero h1{font-size:clamp(2.6rem,5.5vw,4.9rem);font-weight:450;line-height:1.1;letter-spacing:-.052em}
+.lean .hero h1 .accent{color:gold;background:#142a38;padding:0 .13em;border-radius:5px}
+.lean .section{padding:56px 0 48px;border-bottom:1px solid var(--line)}
+.lean .section h2{font-size:clamp(1.6rem,2.8vw,2.2rem);font-weight:590;letter-spacing:-.03em;margin:0 0 17px}
+.lean .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
+.lean .card{padding:25px}.lean .card h3{margin:8px 0}.lean .card p{color:var(--muted)}
+.lean .timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.lean .timeline article{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:19px}
+.lean .timeline b{color:var(--accent);font-size:1.6rem}.lean .timeline p{color:var(--muted);font-size:.89rem}
+.lean .pipeline{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:22px 0}
+.lean .pipeline span{padding:13px 16px;background:var(--paper);border:1px solid var(--line);border-radius:10px;font-weight:650}
+.lean .pipeline b{color:var(--accent)}.lean .math{padding:20px;background:var(--paper2);border:1px solid var(--line);border-radius:14px;overflow-x:auto;margin:18px 0}
+.lean .code-sample{background:var(--paper2);border:1px solid var(--line);border-radius:14px;padding:22px;overflow:auto;font-size:.94rem}
+.lean .note{background:var(--paper2);border-left:3px solid var(--accent);padding:16px 20px;border-radius:0 11px 11px 0;margin:20px 0}
+.lean .meta,.lean .small{color:var(--muted);font-size:.86rem}.lean .sources{display:flex;gap:13px 22px;flex-wrap:wrap}
+.lean .sources a{font-weight:650}.lean footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted)}
+@media(max-width:850px){.lean .timeline{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.lean .shell{width:min(100% - 30px,1090px)}.lean .cards,.lean .timeline{grid-template-columns:1fr}.lean .hero{padding:40px 0}.lean .section{padding:40px 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head><body class="home lean">
+<a href="#main" class="skip">Skip to content</a>
+<header class="header"><div class="shell header-inner">
+<nav aria-label="Main navigation" class="nav navlinks"><a href="/#current">Current work</a><a href="/#research">Research</a><a href="/rlt/">Technical RLT</a><a href="/cross-fro/">Cross-FRO</a><a href="/diy/">DIY</a><a href="/about.html">About FRO</a><a href="/#audits">Earlier work</a><button aria-label="Toggle dark mode" aria-pressed="true" id="theme-toggle" class="theme-toggle" type="button">☼ Light</button></nav>
+<a aria-label="RLT-FRO home" class="brand" href="/">RLT<span>-FRO</span></a></div></header>
+<main id="main">
+<section class="hero"><div class="shell"><span class="kicker">Proof assistants · Mathematical logic · RLT-LEAN-001</span>
+<h1>How does Lean <span class="accent">check a proof?</span></h1>
+<p class="hero-subtitle">Formal statements. Explicit proof terms. A small trusted kernel.</p>
+<p class="hero-body">Lean is a programming language and interactive theorem prover. AI can propose long formal proofs; Lean's kernel checks their exact logical content against a declared proposition, rather than relying on confidence in the author or AI model.</p>
+<div class="actions"><a class="primary" href="#workflow">How checking works ↓</a><a class="secondary" href="#boundaries">Verification boundaries</a><a class="secondary" href="https://lean-lang.org/">Lean official site ↗</a></div>
+<p class="meta">December 5, 2026 · RLT explanation and reading-point specification · No original Lean proof replay claimed here</p>
+<div class="timeline">
+<article><b>2013</b><p>Leonardo de Moura began Lean at Microsoft Research.</p></article>
+<article><b>2022</b><p>Liquid Tensor Experiment completed in Lean on July 14.</p></article>
+<article><b>2023</b><p>Leonardo de Moura and Sebastian Ullrich founded the nonprofit Lean FRO.</p></article>
+<article><b>Mathlib</b><p>Open mathematical library of definitions, proofs, and reusable formal infrastructure.</p></article>
+</div></div></section>
+<section class="section" id="workflow"><div class="shell">
+<span class="eyebrow">Proof checking versus compilation</span><h2>What the kernel actually accepts</h2>
+<p class="section-desc">A tactic script may generate a proof term, and an elaborator resolves notation, implicit arguments, type classes and definitions. The trusted kernel checks the elaborated term against its exact theorem type.</p>
+<div class="pipeline" aria-label="Lean proof pipeline"><span>Human theorem statement</span><b>→</b><span>Elaboration</span><b>→</b><span>Proof term</span><b>→</b><span>Lean kernel</span></div>
+<div class="math">\[\Gamma\vdash p : P\]</div>
+<p>Read: under context \(\Gamma\), proof term \(p\) has type \(P\). The proposition-as-type correspondence makes verifying a proof a type-checking problem in Lean's foundational logic.</p>
+<div class="cards">
+<article class="card"><span class="tag">Minimal demonstration</span><h3>One plus one</h3><pre class="code-sample"><code>example : 1 + 1 = 2 := by
+  rfl</code></pre><p>The kernel can accept the elaborated proof of this exact equality. This is an illustrative Lean example, not a record of a command executed for this page.</p></article>
+<article class="card"><span class="tag">Trusted core</span><h3>Kernel versus tactics</h3><p>Tactics help construct proof terms; the kernel checks them. Imported axioms, definitions and the exact proposition remain part of the trust and interpretation boundary. A successful project build by itself is not a full scientific audit.</p></article>
+</div>
+<div class="note"><strong>Precise wording:</strong> “If it compiles, the logic has been checked” is a helpful introduction, but more accurately: when Lean's kernel accepts the elaborated proof term, the formal proposition is proved relative to the specified axioms and definitions. An intended informal claim still requires statement-fidelity review.</div>
+</div></section>
+<section class="section" id="history"><div class="shell">
+<span class="eyebrow">Historical precedents</span><h2>From research mathematics to machine checking</h2>
+<div class="cards">
+<article class="card"><span class="tag">Lean FRO</span><h3>An independent Focused Research Organization</h3><p>Founded in July 2023 by Leonardo de Moura and Sebastian Ullrich, the Lean FRO develops Lean, its tooling and mathematics infrastructure. It is a separate FRO from RLT-FRO.</p><a href="https://lean-lang.org/fro/about/">Lean FRO history ↗</a></article>
+<article class="card"><span class="tag">Liquid Tensor Experiment</span><h3>Completed July 14, 2022</h3><p>The community formalized a main theorem of liquid vector spaces from the work of Dustin Clausen and Fields medallist Peter Scholze. This established a landmark example of Lean's use for demanding research mathematics.</p><a href="https://leanprover-community.github.io/blog/posts/lte-final/">Completion announcement ↗</a></article>
+</div>
+<p class="small">The dates and organizations are attributed to official Lean and Lean community sources; they are historical context, not new RLT proof results.</p>
+</div></section>
+<section class="section" id="boundaries"><div class="shell">
+<span class="eyebrow">AI-assisted proofs · RLT audit framework</span><h2>Proof checking answers a precise question</h2>
+<div class="cards">
+<article class="card"><h3>01 · Statement fidelity</h3><p>Does the elaborated formal statement correspond to the mathematical claim people think was proved? Inspect definitions, simplifications, imports and equivalences.</p></article>
+<article class="card"><h3>02 · Kernel validity</h3><p>Does a checker accept the proof term for the specified theorem under its permitted axioms and trusted definitions?</p></article>
+<article class="card"><h3>03 · Reproducibility</h3><p>Can an independent party pin source and toolchain revisions, rebuild, inspect assumptions and replay the proof without changing the claim?</p></article>
+<article class="card"><h3>04 · Scientific correspondence</h3><p>Where the theorem describes a physical system, do actual measurements justify the model's assumptions and conclusions? Formal proof and physical measurement remain distinct evidence.</p></article>
+</div>
+<div class="note"><strong>RH connection:</strong> The recent Lean Riemann Hypothesis discussion is a concrete case where kernel acceptance, intended theorem fidelity, mathematical exposition and Clay's evaluation must be kept separate. See <a href="/RLT-RH-001/">RLT-RH-001</a>.</div>
+</div></section>
+<section class="section" id="status"><div class="shell">
+<div class="rlt-feature"><div><span class="eyebrow">Research registration · December 5, 2026</span><h3>A public explanation, not an independent Lean replay</h3><p>This page reports established Lean documentation and historical examples. It proposes an RLT verification framework and points to the existing RLT-RH-001 specification. No new theorem, checker build, or third-party proof acceptance is claimed.</p></div>
+<div class="feature-points"><h4>Scope</h4><dl><div class="item"><dt>Official documentation referenced</dt><dd>YES</dd></div><div class="item"><dt>Historical dates checked</dt><dd>YES</dd></div><div class="item"><dt>New Lean replay</dt><dd style="color:var(--warm)">NONE</dd></div><div class="item"><dt>RLT-RH-001 cross-reference</dt><dd>YES</dd></div></dl></div></div>
+<h3 style="margin-top:32px">Sources and related work</h3>
+<div class="sources">
+<a href="https://lean-lang.org/doc/reference/latest/ValidatingProofs/">Lean · validating proofs ↗</a>
+<a href="https://lean-lang.org/faq/">Lean FAQ ↗</a>
+<a href="https://lean-lang.org/fro/about/">Lean FRO ↗</a>
+<a href="https://leanprover-community.github.io/blog/posts/lte-final/">Liquid Tensor Experiment ↗</a>
+<a href="https://github.com/leanprover-community/mathlib4">Mathlib repository ↗</a>
+<a href="/RLT-RH-001/">RLT-RH-001 →</a>
+<a href="/rlt/">Technical RLT →</a>
+</div>
+</div></section>
+</main>
+<footer><div class="shell"><span>RLT-FRO · Reading Level Test · PiπΠ</span><div class="footer-links"><a href="/">Home</a><a href="/rlt/">Technical RLT</a><a href="/#research">Research</a><a href="/attribution/">Attribution</a></div></div></footer>
+<script>(function(){const b=document.getElementById('theme-toggle');const root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}let start='dark';try{const saved=localStorage.getItem('rlt-theme');if(saved==='light'||saved==='dark')start=saved}catch(e){}set(start);b.addEventListener('click',function(){const next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script>
+</body></html>
