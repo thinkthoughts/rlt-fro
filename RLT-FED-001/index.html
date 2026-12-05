@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>RLT-FED-001 — Federated Verifiable Utility | RLT-FRO</title>
+<meta name="description" content="Five principles for federated computation, attribution, independently qualified evidence, and reusable utility. A proposed RLT research specification.">
+<link rel="canonical" href="https://rlt-fro.now/RLT-FED-001/">
+<link href="/styles/site.css" rel="stylesheet"><link href="/styles/home.css" rel="stylesheet">
+<style>
+.fed .shell{width:min(1090px,calc(100% - 44px));margin:auto}
+.fed .hero{padding:63px 0 52px;background:radial-gradient(ellipse at 79% 2%,rgba(64,178,188,.15),transparent 49%)}
+.fed .hero h1{font-size:clamp(2.6rem,5.5vw,4.9rem);font-weight:450;letter-spacing:-.052em;max-width:950px;line-height:1.12}
+.fed .hero h1 .accent{color:gold;background:#142a38;border-radius:.12em;padding:0 .13em}
+.fed .section{padding:55px 0 46px;border-bottom:1px solid var(--line)}
+.fed .section h2{font-size:clamp(1.5rem,2.7vw,2.1rem);font-weight:590;letter-spacing:-.03em}
+.fed .principles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;margin-top:30px}
+.fed .principle{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 15px;min-height:175px}
+.fed .principle .number{color:var(--warm);letter-spacing:.13em;font-size:.78rem;font-weight:750}
+.fed .principle h2{font-size:1.14rem;letter-spacing:-.02em;margin:11px 0;line-height:1.35;font-weight:650}
+.fed .principle p{color:var(--muted);font-size:.86rem;margin:0;line-height:1.5}
+.fed .grid-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:25px}
+.fed .panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px}
+.fed .panel h3{margin:0 0 12px}
+.fed .panel p,.fed .panel li{color:var(--muted)}
+.fed .panel li{margin:7px 0}
+.fed .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:30px 0}
+.fed .flow span{border:1px solid var(--line);background:var(--paper2);border-radius:9px;padding:12px 14px;font-weight:600}
+.fed .flow b{color:var(--accent)}
+.fed .note{background:var(--paper2);padding:20px 22px;border-left:3px solid var(--accent);border-radius:0 12px 12px 0}
+.fed .formula{border:1px solid var(--line);border-radius:15px;background:var(--paper2);padding:21px;overflow-x:auto;margin:17px 0}
+.fed .formula p{font-size:.9rem;color:var(--muted)}
+.fed .meta{color:var(--muted);font-size:.85rem;margin:25px 0 0}
+.fed .source-links{display:flex;flex-wrap:wrap;gap:14px 22px}
+.fed footer{border-top:1px solid var(--line);padding:29px 0;color:var(--muted)}
+@media(max-width:970px){.fed .principles{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.fed .shell{width:min(100% - 30px,1090px)}.fed .principles,.fed .grid-cards{grid-template-columns:1fr}.fed .principle{min-height:0}.fed .hero{padding:43px 0}.fed .section{padding:40px 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body class="home fed">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell header-inner"><nav aria-label="Main navigation" class="nav navlinks">
+<a href="/#current">Current work</a><a href="/#research">Research</a><a href="/rlt/">Technical RLT</a><a href="/cross-fro/">Cross-FRO</a><a href="/diy/">DIY</a><a href="/about.html">About FRO</a><a href="/#audits">Earlier work</a>
+<button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="true">☼ Light</button>
+</nav><a href="/" class="brand" aria-label="RLT-FRO home">RLT<span>-FRO</span></a></div></header>
+<main id="main">
+<section class="hero"><div class="shell"><span class="kicker">Independent research · Federated systems · RLT-FED-001</span>
+<h1>Federated <span class="accent">Verifiable Utility</span></h1>
+<p class="hero-subtitle">Cooperate across computation and research without surrendering attribution or evidence standards.</p>
+<p class="hero-body">A proposed RLT-FRO specification organized around five principles. Each principle is a design objective, not a claim that a functioning federation has already been demonstrated.</p>
+<div class="actions"><a class="primary" href="#principles">Five principles ↓</a><a class="secondary" href="#qualification">Evidence qualification</a><a class="secondary" href="#specification">Verification targets</a></div>
+<p class="meta">December 5, 2026 · Initial research concept · Implementation and acceptance pending</p>
+<div class="principles" id="principles">
+<article class="principle"><span class="number">01</span><h2>Borrow computation.</h2><p>Use available compute under explicit permissions, limits and reproducible execution records.</p></article>
+<article class="principle"><span class="number">02</span><h2>Federate intelligence.</h2><p>Connect independent contributors and tools while keeping their judgments distinguishable.</p></article>
+<article class="principle"><span class="number">03</span><h2>Preserve attribution.</h2><p>Record who contributed specifications, code, experiments, evidence and interpretation.</p></article>
+<article class="principle"><span class="number">04</span><h2>Independently qualify evidence.</h2><p>Evaluate each claim against explicit tests, provenance, replay and physical scope.</p></article>
+<article class="principle"><span class="number">05</span><h2>Accumulate reusable utility.</h2><p>Publish useful, versioned methods and artifacts that others can reproduce and extend.</p></article>
+</div></div></section>
+<section class="section" id="qualification"><div class="shell"><span class="eyebrow">Evidence before acceptance</span><h2>Federation is not verification</h2>
+<p class="section-desc">Shared computation can produce results quickly. Independent evidence qualification determines which results support a particular claim.</p>
+<div class="flow" aria-label="Research evidence lifecycle"><span>Contribution</span><b>→</b><span>Recorded provenance</span><b>→</b><span>Independent replay</span><b>→</b><span>Scoped qualification</span><b>→</b><span>Reusable artifact</span></div>
+<div class="grid-cards">
+<div class="panel"><h3>Attribution record</h3><p>For each contribution, preserve a source identity, revision, author or agent role, license or permission, dependency list and traceable output. Attribution records authorship; they do not guarantee correctness.</p></div>
+<div class="panel"><h3>Qualification record</h3><p>For each claim, preserve an exact statement, input evidence, methods, pinned versions, checks performed, outcomes, unresolved assumptions and explicit limitations. A result can remain pending even when its computation succeeds.</p></div>
+</div>
+<div class="note"><strong>RLT boundary:</strong> A kernel-accepted mathematical proof, a software test, a reproducible simulation and a physical observation qualify different kinds of claims. Agreement across agents is not a replacement for independently examined evidence.</div>
+</div></section>
+<section class="section" id="specification"><div class="shell"><span class="eyebrow">Proposed formal research · MathJax</span><h2>Initial specification targets</h2>
+<p class="section-desc">Illustrative predicates for a future RLT-FED-001 schema. These are proposed definitions, not completed formal proofs.</p>
+<div class="grid-cards">
+<div class="panel"><h3>Traceable derived artifacts</h3><div class="formula">\[\operatorname{Accepted}(a)\Rightarrow\operatorname{Traceable}(a)\land\operatorname{Qualified}(a)\]</div><p>Acceptance policy: an accepted artifact must have its provenance and its evidence qualification recorded. The policy still needs explicit definitions of both predicates.</p></div>
+<div class="panel"><h3>Reusable evidence</h3><div class="formula">\[\operatorname{Reuse}(a,v)\Rightarrow\operatorname{Pinned}(a,v)\land\operatorname{PermissionsValid}(a)\]</div><p>A downstream use should identify an exact version and respect license, access and permission constraints. Version pinning alone does not establish scientific validity.</p></div>
+</div>
+<h3>Proposed adversarial checks</h3>
+<div class="grid-cards">
+<div class="panel"><h3>Provenance tests</h3><ul><li>Missing authorship or source revision</li><li>Duplicate or conflicting contributions</li><li>Unlicensed or unauthorized compute reuse</li><li>Undisclosed model or tool dependency</li></ul></div>
+<div class="panel"><h3>Evidence tests</h3><ul><li>Claim promoted without an independent check</li><li>Stale results paired with a changed specification</li><li>Simulation described as physical observation</li><li>Partial test passes labeled as full acceptance</li></ul></div></div>
+</div></section>
+<section class="section" id="status"><div class="shell"><div class="rlt-feature">
+<div><span class="eyebrow">Research status · initial registration</span><h3>Proposed architecture — no federation claimed</h3><p>This document registers five guiding principles and candidate verification obligations. No operating federation, accepted protocol, independent benchmark or kernel proof is asserted by this page.</p><p>Next evidence: a minimal versioned artifact schema, a reproducible cross-contributor pilot, and independently checked attribution and qualification gates.</p></div>
+<div class="feature-points"><h4>Initial gates</h4><dl>
+<div class="item"><dt>Principles registered</dt><dd>5 / 5</dd></div>
+<div class="item"><dt>Protocol implementation</dt><dd style="color:var(--warm)">PENDING</dd></div>
+<div class="item"><dt>Independent proof</dt><dd style="color:var(--warm)">PENDING</dd></div>
+<div class="item"><dt>Cross-party demonstration</dt><dd style="color:var(--warm)">PENDING</dd></div>
+</dl></div></div>
+<div class="source-links"><a href="/rlt/">RLT technical research →</a><a href="/attribution/">Attribution policy →</a><a href="/diy/">DIY verification research →</a><a href="/#research">Research index →</a></div>
+</div></section>
+</main>
+<footer><div class="shell"><span>RLT-FRO · Reading Level Test · PiπΠ</span><div class="footer-links"><a href="/">Home</a><a href="/rlt/">Technical RLT</a><a href="/#research">Research</a></div></div></footer>
+<script>(function(){const b=document.getElementById('theme-toggle');const root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}let start='dark';try{const saved=localStorage.getItem('rlt-theme');if(saved==='light'||saved==='dark')start=saved}catch(e){}set(start);b.addEventListener('click',function(){const next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script>
+</body></html>
