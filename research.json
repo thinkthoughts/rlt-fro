@@ -49,6 +49,25 @@
       ]
     },
     {
+      "id": "rlt-qnoise-001",
+      "title": "Device-wide quantum noise model learning",
+      "accent": "gold",
+      "subtitle": "RLT-QNOISE-001 · MPDO, Fisher information, QVM verification",
+      "description": "Independent assessment of Sakai–Yamashiro multi-circuit noise modeling: 7–16× lower mean TV in specified 10-qubit QVM comparisons, Fisher-identifiability results and scoped 16-qubit limitations. Formal and numerical reproduction pending.",
+      "url": "/RLT-QNOISE-001/",
+      "status": "December 5, 2026 initial source-based assessment. No Lean/RLT proof, independent QVM replay, or physical hardware validation claimed.",
+      "repositories": [
+        {
+          "name": "Original paper (arXiv 2612.06305v1)",
+          "url": "https://arxiv.org/html/2612.06305v1"
+        },
+        {
+          "name": "RLT proof kernel",
+          "url": "https://github.com/thinkthoughts/rlt"
+        }
+      ]
+    },
+    {
       "id": "rlt-qubit-001",
       "title": "Superconducting qubits up to 2 K",
       "accent": "gold",
