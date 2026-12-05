@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "observed": "2026-12-03",
+  "observed": "2026-12-04",
   "purpose": "Persistent independent research backlog; contribution status is maintained separately in contributions.json.",
   "policy": {
-    "cadence": "Use remaining Claude allowance before the Friday 00:00 reset for substantive research and portable evidence; after reset prioritize independent backlog verification, then resume Claude development when caught up. Do not skip verification gates. Reset timing is operator-reported.",
+    "cadence": "Prioritize maintainer-requested revisions, independently reproduce pinned evidence, then pursue research backlog. Open upstream issues before new contributions where required by maintainer policy. Do not skip verification gates.",
     "lifecycle": [
       "specified",
       "investigation",
@@ -19,22 +19,22 @@
   "items": [
     {
       "id": "RT-6F.1",
-      "status": "submitted",
+      "status": "maintainer_review",
       "revision": "15ca6d8c637f30cd23f026fd22604e84dc300d11",
       "baseline": "ede4fe6282c501e0b7d13dcc86b4b10e09609f47",
       "package": "RT-6F.tar.gz",
       "evidence": "evidence/RT-6/RT-6F.1-ASSESSMENT.md",
-      "next": "Await upstream review and CI; production validation remains outstanding.",
+      "next": "Contributor reply reports maintainer edits enabled; await proposed commit and independently replay original evidence.",
       "pr": 749
     },
     {
       "id": "RT-6G.1",
-      "status": "submitted",
+      "status": "maintainer_review",
       "revision": "12d0542583de36c280404c88fbddcdc25c5746d8",
       "baseline": "ede4fe6282c501e0b7d13dcc86b4b10e09609f47",
       "package": "RT-6G.tar.gz",
       "evidence": "evidence/RT-6/RT-6G.1-ASSESSMENT.md",
-      "next": "Await upstream review; initial non-reproduced Dask failures and production validation remain open.",
+      "next": "Contributor reply reports maintainer edits enabled; await proposed commit and independently replay original evidence.",
       "pr": 751
     },
     {
@@ -204,8 +204,10 @@
     },
     {
       "id": "RT-6D",
-      "status": "submitted",
-      "pr": 744
+      "status": "maintainer_review",
+      "pr": 744,
+      "revision": "f38b1aa7692ef637ac987f8dc6b264499f2c7d30",
+      "next": "Revised and pushed; await upstream CI and review."
     },
     {
       "id": "RT-6E.1A.1",
@@ -221,6 +223,47 @@
       "id": "RT-6E.3",
       "status": "submitted",
       "pr": 747
+    },
+    {
+      "id": "RT-4R",
+      "status": "maintainer_review",
+      "revision": "844ff9b55a5782ecc1a3af84f31c835def267e4e",
+      "next": "Revised #742 pushed after independent focused VPS PASS; await upstream CI and review."
+    },
+    {
+      "id": "SCB-005",
+      "status": "specified",
+      "next": "Pin upstream/fork, review sandbox and benchmark specification, independently replay reference and stub dry run."
+    },
+    {
+      "id": "RLT-CSTAR-003B",
+      "status": "evidence_received",
+      "revision": "ef56e6ed59b7607959832518f24faa80bbcd5f76",
+      "next": "Independent replay; issue-first upstream engagement before submission."
+    },
+    {
+      "id": "RLT-CSTAR-003A",
+      "status": "evidence_received",
+      "revision": "9846f4a46a1cae575365a69bf368318962cc8bba",
+      "next": "Independent replay; forcing interval specification questions remain."
+    },
+    {
+      "id": "RLT-HVF-005",
+      "status": "evidence_received",
+      "revision": "2a944073bc0f5ffcca8956a9d7a9e89750fa2b70",
+      "next": "Independently verify stagger and unmapped-target candidates; dependency and physical validation pending."
+    },
+    {
+      "id": "RLT-OM-002",
+      "status": "evidence_received",
+      "revision": "c2b9ff468e71270d2275d60695d7875e2a28494b",
+      "next": "Independent focused replay; full suite and OM-001 integration HOLD; column-first versus volume-weighted specification unresolved."
+    },
+    {
+      "id": "RLT-ASSESS-001",
+      "status": "evidence_received",
+      "revision": "58f1d40b3e07fb0e2681e5208da319a1f388a7ce",
+      "next": "Independent replay of foundational assessment; certificate-level Lean correspondence pilot."
     }
   ],
   "specificationHolds": [
