@@ -49,6 +49,25 @@
       ]
     },
     {
+      "id": "rlt-pbqp-001",
+      "title": "P versus BQP — claim and cryptography audit",
+      "accent": "gold",
+      "subtitle": "RLT-PBQP-001 · Complexity theory, Shor, NSA and NIST",
+      "description": "Independent reading-point assessment distinguishing unverified P=BQP rumors, conditional classical polynomial-time consequences for Shor-type tasks, and December 2026 NSA/NIST PQC transition statements.",
+      "url": "/RLT-PBQP-001/",
+      "status": "December 5, 2026 initial source assessment: NSA and NIST guidance verified, no P=BQP proof artifact independently identified or checked.",
+      "repositories": [
+        {
+          "name": "NSA December 2 transition advisory",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "name": "NIST December 3 statement",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+        }
+      ]
+    },
+    {
       "id": "rlt-fed-001",
       "title": "Federated Verifiable Utility",
       "accent": "gold",
