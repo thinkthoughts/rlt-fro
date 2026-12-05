@@ -49,6 +49,25 @@
       ]
     },
     {
+      "id": "rlt-qubit-001",
+      "title": "Superconducting qubits up to 2 K",
+      "accent": "gold",
+      "subtitle": "RLT-QUBIT-001 · Scientific measurement correspondence",
+      "description": "Independent initial reading-point assessment of Nb/Al multilayer transmon measurements: coherence tracked to 400 mK; a deteriorated dispersive microwave response identifiable up to 2 K. Model, proof and measurement scopes remain distinct.",
+      "url": "/RLT-QUBIT-001/",
+      "status": "Initial assessment December 5, 2026; full-paper audit, kernel proofs, independent numerical replay and physical validation pending.",
+      "repositories": [
+        {
+          "name": "Primary paper (arXiv v1)",
+          "url": "https://arxiv.org/abs/2611.40907v1"
+        },
+        {
+          "name": "RLT proof kernel",
+          "url": "https://github.com/thinkthoughts/rlt"
+        }
+      ]
+    },
+    {
       "id": "rlt-scb-001",
       "title": "Scientific Correctness Benchmark assessment",
       "accent": "green",
