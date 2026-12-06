@@ -12,7 +12,7 @@
       "subtitle": "RLT-FP-001 · Numerical mathematics · Lean",
       "description": "Independent FloatSpec reproduction, bounded Flocq correspondence and kernel-checked subtraction-error composition; exact subtraction can retain 25% or 100% relative error from rounded operands.",
       "url": "/RLT-FP-001/",
-      "status": "December 6, 2026: 001C accepted within registered mathematical scope after operator-reported independent VPS replay; 31 axiom audits and four byte-identical evidence records. 001D contribution preparation pending.",
+      "status": "December 6, 2026: 001C accepted within registered mathematical scope after operator-reported independent VPS replay; 31 axiom audits and four byte-identical evidence records. 001D independently replayed and accepted within its integration scope; PR #10 submitted and open for upstream review as of December 6.",
       "repositories": [
         {
           "name": "Pinned research module and evidence",
@@ -25,6 +25,14 @@
         {
           "name": "Flocq reference",
           "url": "https://gitlab.inria.fr/flocq/flocq/-/tree/7aab8f55bceec0cfafc3b3bc0e77e0dbb5a70c5f"
+        },
+        {
+          "name": "FloatSpec PR #10",
+          "url": "https://github.com/Beneficial-AI-Foundation/FloatSpec/pull/10"
+        },
+        {
+          "name": "What Is FloatSpec to Lean and RLT? (LinkedIn)",
+          "url": "https://www.linkedin.com/pulse/what-floatspec-lean-rlt-dan-hawkley-ytqqc"
         }
       ]
     },
