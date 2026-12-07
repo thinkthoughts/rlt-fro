@@ -189,9 +189,9 @@
       "status": "Merged",
       "github_state": "closed",
       "draft": false,
-      "verification": "VPS revision verification: 164 passed, 44 skipped, zero failures under xarray 2026.12.0; 11 pre-commit hooks passed.",
+      "verification": "VPS revision verification: 164 passed, 44 skipped, zero failures under xarray 2026.12.0; 11 pre-commit hooks passed. RT-6D.1 exact merged revision: source/test correspondence PASS, 26 eager and 26 Dask tests passed, two ffmpeg skips per mode, zero failures, clean tree.",
       "observed": "2026-12-07",
-      "observation": "GitHub confirms merge on 2026-12-07 at 18:46:22 UTC; merge commit 9de7a8d7fb27683c446adebc0868bee0859f98f4. Separate exact merged-revision replay pending.",
+      "observation": "GitHub confirms merge on 2026-12-07 at 18:46:22 UTC; merge commit 9de7a8d7fb27683c446adebc0868bee0859f98f4. Operator-executed exact merged-revision replay PASS (scoped). Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6D.1-POST-MERGE.md",
       "merge_commit": "9de7a8d7fb27683c446adebc0868bee0859f98f4"
     },
     {
