@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observed": "2026-12-04",
+  "observed": "2026-12-07",
   "policy": {
     "In progress": "Preparing, testing, or draft PR not ready for review.",
     "Not acknowledged": "Non-draft contribution submitted; no substantive maintainer acknowledgment recorded in checked public upstream records.",
@@ -66,14 +66,15 @@
       "id": "RT-4",
       "repository": "CWorthy-ocean/roms-tools",
       "title": "Zero-valued UCLA-ROMS stretching parameter support",
-      "commit": "844ff9b55a5782ecc1a3af84f31c835def267e4e",
+      "commit": "c54b289af74316d060f09b4d83000b2bf3de9f22",
       "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/742",
       "status": "Under review",
       "github_state": "open",
       "draft": false,
-      "verification": "RT-4R independent VPS PASS: 12 numerical criteria, six negative controls, 288 zero configurations, 876 unchanged comparisons, 28 independent tests; focused 103 passed/1 skipped; 11 pre-commit hooks. Full-suite developer report: 1824 passed, same 32 data-access failures/errors as baseline; not independently replayed.",
-      "observed": "2026-12-04",
-      "observation": "Maintainer requested adaptation after #753; contributor revised and pushed, updated description and replied. Open, mergeable, unmerged; upstream CI/acceptance pending. https://github.com/CWorthy-ocean/roms-tools/pull/742#issuecomment-7429315213"
+      "verification": "RT-4R independent VPS PASS: 12 numerical criteria, six negative controls, 288 zero configurations, 876 unchanged comparisons, 28 independent tests; focused 103 passed/1 skipped; 11 pre-commit hooks. Full-suite developer report: 1824 passed, same 32 data-access failures/errors as baseline; not independently replayed. RT-4R.1: scientific source and test identity preserved; 111 passed, 21 skipped, 11 pre-commit hooks.",
+      "observed": "2026-12-07",
+      "observation": "RT-4R.1 pushed; GitHub confirms open and mergeable. Upstream acceptance pending.",
+      "mergeable": true
     },
     {
       "id": "RT-5",
@@ -185,25 +186,27 @@
       "title": "Fix vertical regridding of automatically included velocity components",
       "commit": "f38b1aa7692ef637ac987f8dc6b264499f2c7d30",
       "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/744",
-      "status": "Under review",
-      "github_state": "open",
+      "status": "Merged",
+      "github_state": "closed",
       "draft": false,
       "verification": "VPS revision verification: 164 passed, 44 skipped, zero failures under xarray 2026.12.0; 11 pre-commit hooks passed.",
-      "observed": "2026-12-04",
-      "observation": "Maintainer recognized defect; upstream main merged, formatting and release note revised, contributor pushed and replied. Open, mergeable, unmerged; upstream CI/acceptance pending. https://github.com/CWorthy-ocean/roms-tools/pull/744#issuecomment-7429135279"
+      "observed": "2026-12-07",
+      "observation": "GitHub confirms merge on 2026-12-07 at 18:46:22 UTC; merge commit 9de7a8d7fb27683c446adebc0868bee0859f98f4. Separate exact merged-revision replay pending.",
+      "merge_commit": "9de7a8d7fb27683c446adebc0868bee0859f98f4"
     },
     {
       "id": "RT-6E.1A.1",
       "repository": "CWorthy-ocean/roms-tools",
       "title": "Preserve non-horizontal variables in ROMSOutput.regrid",
-      "commit": "fb76e3fba8c996acaf5352aa56f88553416f4329",
+      "commit": "6cc9b60fd636e4d1a988e5a414e5dffb13c9a09e",
       "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/745",
       "status": "Not acknowledged",
       "github_state": "open",
       "draft": false,
-      "verification": "Operator-executed VPS verification: 57 passed and 3 expected skips each in eager and Dask; three adversarial cases pass, original candidate rejected on two mixed selections; strict baseline snapshot comparison PASS at 7b83867d; local composition with #744 PASS in both modes; three focused tests pass after formatting.",
-      "observed": "2026-12-03",
-      "observation": "GitHub confirms open, non-draft, unmerged; zero issue and inline review comments. Full upstream CI, external review and physical validation pending. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6E.1A.1-ASSESSMENT.md"
+      "verification": "Operator-executed VPS verification: 57 passed and 3 expected skips each in eager and Dask; three adversarial cases pass, original candidate rejected on two mixed selections; strict baseline snapshot comparison PASS at 7b83867d; local composition with #744 PASS in both modes; three focused tests pass after formatting. RT-6E.1A.2: 36 regression plus 2 combined velocity/passthrough tests passed in each eager and Dask mode; two ffmpeg skips per mode; 11 pre-commit hooks.",
+      "observed": "2026-12-07",
+      "observation": "RT-6E.1A.2 pushed; GitHub confirms open and mergeable. Upstream acceptance pending.",
+      "mergeable": true
     },
     {
       "id": "RT-6E.2-r1",
@@ -261,14 +264,15 @@
       "id": "RLT-GPU-001A",
       "repository": "CWorthy-ocean/roms-marbl-gpu",
       "title": "Correct stored-value comparisons in cmp_nc.py",
-      "commit": "d1fc02f0759d4a8126f40a2150a2e27ab74d256c",
+      "commit": "61426d9d4b1f610fddb1d063b4b38a2a1fcd61c4",
       "pr": "https://github.com/CWorthy-ocean/roms-marbl-gpu/pull/91",
       "status": "Not acknowledged",
       "github_state": "open",
       "draft": false,
-      "verification": "Original and revised 30-fixture gates PASS; 22 unchanged outputs; 11 original negative controls; 5 integer and 3 character probes; 8 permanent tests pass, baseline and initial A each fail 5; 7 original and 13 supplementary hashes; tree identity PASS.",
-      "observed": "2026-12-03",
-      "observation": "GitHub confirms open, non-draft, unmerged at exact head; no issue or inline review comments. Original negative controls not rerun on revision; GPU compilation, physical parity, large-array performance and archive recheck outstanding. Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RLT-GPU-001/ASSESSMENT.md"
+      "verification": "Original and revised 30-fixture gates PASS; 22 unchanged outputs; 11 original negative controls; 5 integer and 3 character probes; 8 permanent tests pass, baseline and initial A each fail 5; 7 original and 13 supplementary hashes; tree identity PASS. GPU-001A.2: executable and test identity, 8 tests, 32 probe records identical except tool path, two evidence manifest entries verified. Full negative controls not rerun.",
+      "observed": "2026-12-07",
+      "observation": "GPU-001A.2 pushed; GitHub confirms open, mergeable, clean merge state. README-only conflict resolved; upstream acceptance pending.",
+      "mergeable": true
     },
     {
       "id": "RLT-GPU-002A",
