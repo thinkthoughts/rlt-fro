@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observed": "2026-12-04",
+  "observed": "2026-12-07",
   "purpose": "Persistent independent research backlog; contribution status is maintained separately in contributions.json.",
   "policy": {
     "cadence": "Prioritize maintainer-requested revisions, independently reproduce pinned evidence, then pursue research backlog. Open upstream issues before new contributions where required by maintainer policy. Do not skip verification gates.",
@@ -86,11 +86,11 @@
     {
       "id": "RLT-GPU-001A",
       "status": "submitted",
-      "revision": "d1fc02f0759d4a8126f40a2150a2e27ab74d256c",
+      "revision": "61426d9d4b1f610fddb1d063b4b38a2a1fcd61c4",
       "baseline": "dae6c1a185de4e63f889e7cc0638ba3892ce8230",
       "package": "RLT-GPU-001.tar.gz",
       "evidence": "evidence/RLT-GPU-001/ASSESSMENT.md",
-      "next": "Await upstream review; production output and performance unverified.",
+      "next": "GPU-001A.2 README integration PASS; source identity and 32 probe records match; pushed and mergeable; await review; production output and performance unverified.",
       "pr": 91
     },
     {
@@ -204,15 +204,18 @@
     },
     {
       "id": "RT-6D",
-      "status": "maintainer_review",
+      "status": "merged",
       "pr": 744,
       "revision": "f38b1aa7692ef637ac987f8dc6b264499f2c7d30",
-      "next": "Revised and pushed; await upstream CI and review."
+      "next": "Replay exact merged revision independently.",
+      "merge_commit": "9de7a8d7fb27683c446adebc0868bee0859f98f4"
     },
     {
       "id": "RT-6E.1A.1",
       "status": "submitted",
-      "pr": 745
+      "pr": 745,
+      "revision": "6cc9b60fd636e4d1a988e5a414e5dffb13c9a09e",
+      "next": "RT-6E.1A.2 combined behavior PASS in eager and Dask; pushed and mergeable; await upstream review."
     },
     {
       "id": "RT-6E.2-r1",
@@ -227,8 +230,8 @@
     {
       "id": "RT-4R",
       "status": "maintainer_review",
-      "revision": "844ff9b55a5782ecc1a3af84f31c835def267e4e",
-      "next": "Revised #742 pushed after independent focused VPS PASS; await upstream CI and review."
+      "revision": "c54b289af74316d060f09b4d83000b2bf3de9f22",
+      "next": "RT-4R.1 integration PASS; pushed and mergeable; await upstream CI and review."
     },
     {
       "id": "SCB-005",
