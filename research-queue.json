@@ -207,8 +207,9 @@
       "status": "merged",
       "pr": 744,
       "revision": "f38b1aa7692ef637ac987f8dc6b264499f2c7d30",
-      "next": "Replay exact merged revision independently.",
-      "merge_commit": "9de7a8d7fb27683c446adebc0868bee0859f98f4"
+      "next": "Scoped exact merged-revision replay PASS; archive operator logs if available. No new upstream PR required.",
+      "merge_commit": "9de7a8d7fb27683c446adebc0868bee0859f98f4",
+      "post_merge_evidence": "evidence/RT-6/RT-6D.1-POST-MERGE.md"
     },
     {
       "id": "RT-6E.1A.1",
