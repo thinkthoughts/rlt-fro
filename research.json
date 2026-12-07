@@ -43,7 +43,7 @@
       "subtitle": "Formalization and verification in ocean carbon science",
       "description": "Independent research and open-source contributions across C-Star, ROMS-Tools, UCLA-ROMS and the newly published ROMS-MARBL-GPU beta, separating mathematical proofs, reproducible software tests and physical evidence.",
       "url": "https://carbondioxide.now/cworthy/",
-      "status": "December 4, 2026: fourteen upstream PRs submitted. Four ROMS-Tools PRs under substantive maintainer review: #742 revised for Vstretching 4/5 after #753 (844ff9b5; independent VPS numerical criteria and focused tests PASS); #744 revised on upstream main (f38b1aa7; 164 passed, 44 skipped, all 11 pre-commit hooks PASS); #749 and #751 contributor replies recorded, maintainer edits enabled as reported, proposed commits and independent replay pending. All four open and unmerged. Other submission and dependency details remain in the contribution register. RLT-OM-001/002, HVF-005 and CSTAR-003 evidence received; independent replay and specification/dependency gates pending. No physical validation or upstream acceptance inferred.",
+      "status": "December 7, 2026: fourteen upstream PRs submitted; #744 merged upstream at 9de7a8d7. Three verified integration repairs pushed and confirmed mergeable: #742 c54b289a (111 tests, 11 hooks), #745 6cc9b60f (38 tests per eager/Dask mode, 11 hooks), GPU #91 61426d9 (8 tests, 32 matching probe records). #749 and #751 await proposed maintainer revisions. Exact merged-revision replay for #744, remaining upstream acceptance and physical validation pending. RLT-OM-001/002, HVF-005 and CSTAR-003 evidence received; independent replay and specification/dependency gates pending.",
       "repositories": [
         {
           "name": "UCLA-ROMS",
@@ -544,7 +544,7 @@
       "subtitle": "RLT-GPU-001/002 · Submitted",
       "description": "Independent verification of NetCDF stored-value comparison and reporting tools. Mathematical representation checks and reproducible software tests remain distinct from physical model validation.",
       "url": "/cross-fro/cworthy/#gpu",
-      "status": "December 3, 2026: GPU-001A #91 and GPU-002A #92 submitted; GPU-001B verified fork draft, dependency HOLD. GPU-002B original independent replay PASS; final interface verification pending. No GPU build, physical parity or performance validation.",
+      "status": "December 7, 2026: #91 documentation conflict repaired at 61426d9; executable and test identity preserved, 8 tests passed, 32 probe records match except tool path; GitHub confirms mergeable. #92 submitted; GPU-001B verified fork draft, dependency HOLD. GPU-002B original independent replay PASS; final interface verification pending. No GPU build, physical parity or performance validation.",
       "repositories": [
         {
           "name": "GPU source",
