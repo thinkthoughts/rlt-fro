@@ -43,7 +43,7 @@
       "subtitle": "Formalization and verification in ocean carbon science",
       "description": "Independent research and open-source contributions across C-Star, ROMS-Tools, UCLA-ROMS and the newly published ROMS-MARBL-GPU beta, separating mathematical proofs, reproducible software tests and physical evidence.",
       "url": "https://carbondioxide.now/cworthy/",
-      "status": "December 7, 2026: fourteen upstream PRs submitted; #744 merged upstream at 9de7a8d7. Three verified integration repairs pushed and confirmed mergeable: #742 c54b289a (111 tests, 11 hooks), #745 6cc9b60f (38 tests per eager/Dask mode, 11 hooks), GPU #91 61426d9 (8 tests, 32 matching probe records). #749 and #751 await proposed maintainer revisions. Exact merged-revision replay for #744, remaining upstream acceptance and physical validation pending. RLT-OM-001/002, HVF-005 and CSTAR-003 evidence received; independent replay and specification/dependency gates pending.",
+      "status": "December 7, 2026: fourteen upstream PRs submitted; #744 merged upstream at 9de7a8d7. Three verified integration repairs pushed and confirmed mergeable: #742 c54b289a (111 tests, 11 hooks), #745 6cc9b60f (38 tests per eager/Dask mode, 11 hooks), GPU #91 61426d9 (8 tests, 32 matching probe records). #749 and #751 await proposed maintainer revisions. Exact merged-revision replay for #744 PASS: 26 eager and 26 Dask tests, two ffmpeg skips per mode, source and test correspondence exact. Remaining upstream acceptance and physical validation pending. RLT-OM-001/002, HVF-005 and CSTAR-003 evidence received; independent replay and specification/dependency gates pending.",
       "repositories": [
         {
           "name": "UCLA-ROMS",
