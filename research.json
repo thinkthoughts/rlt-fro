@@ -6,6 +6,29 @@
   },
   "entries": [
     {
+      "id": "rlt-pde-001",
+      "title": "LeanPDE — Verified scientific computation",
+      "accent": "gold",
+      "subtitle": "RLT-PDE-001 · Numerical mathematics · Lean",
+      "description": "Operator-reported VPS replay: 131,088 exact-rational rounding comparisons, 8,193 containment inputs, 504 kernel-checked bit-pattern equalities and 504 declaration-specific axiom audits. Deterministic statement generation passed; independent semantic audit and independent proof checker replay pending.",
+      "url": "/RLT-PDE-001/",
+      "status": "December 7, 2026: operator-reported kernel and axiom gates PASS; acceptance pending.",
+      "repositories": [
+        {
+          "name": "Pinned research and evidence",
+          "url": "https://github.com/thinkthoughts/rlt/tree/286525bd11b0c3d437ae82892f8d9691e5dad8c8/research/pde-001"
+        },
+        {
+          "name": "FloatLib fork",
+          "url": "https://github.com/thinkthoughts/FloatLib"
+        },
+        {
+          "name": "SymLean fork",
+          "url": "https://github.com/thinkthoughts/SymLean"
+        }
+      ]
+    },
+    {
       "id": "rlt-fp-001",
       "title": "FloatSpec — Exact subtraction and operand accuracy",
       "accent": "gold",
