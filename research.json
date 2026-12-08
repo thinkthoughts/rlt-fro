@@ -6,6 +6,25 @@
   },
   "entries": [
     {
+      "id": "rlt-pde-002",
+      "title": "LeanPDE — Certified interval arithmetic",
+      "accent": "gold",
+      "subtitle": "RLT-PDE-002 · Numerical mathematics · Lean",
+      "description": "Accepted finite interval scope: 666 endpoint relationships and 22 domain declarations, 688 declaration-specific axiom audits and compiled correspondence obligations (operator-reported). All 25 published artifact fingerprints independently matched in the recorded review. Cumulative PDE research: 1,192 relationships and 38/38 matched artifacts; fresh external replication pending.",
+      "url": "/RLT-PDE-002/",
+      "status": "December 7, 2026: accepted within finite 002A–002D scope; external fresh replication pending.",
+      "repositories": [
+        {
+          "name": "Final scoped assessment",
+          "url": "https://github.com/thinkthoughts/rlt/blob/50ba4660aa3406fd5cd6b15e7f4f1b4ddca10c63/research/pde-002/ASSESSMENT-002D.md"
+        },
+        {
+          "name": "Sealed evidence",
+          "url": "https://github.com/thinkthoughts/rlt/tree/ced6e82edf27ae71e3f25bce853403ad3dbe7567/research/pde-002/evidence/002d"
+        }
+      ]
+    },
+    {
       "id": "rlt-pde-001",
       "title": "LeanPDE — Verified scientific computation",
       "accent": "gold",
