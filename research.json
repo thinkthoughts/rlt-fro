@@ -9,9 +9,9 @@
       "id": "rlt-marqov-001",
       "title": "Marqov — Quantum SDK verification",
       "subtitle": "RLT-MARQOV-001 · Quantum simulation and execution",
-      "description": "Pinned baseline and corrected candidate each agree in 10,800 differential comparisons and 625 distribution checks. Lean correspondence replay passed; 46 evidence artifacts sealed locally. Zero-width counts correction submitted.",
+      "description": "Pinned baseline and corrected candidate each agree in 10,800 differential comparisons and 625 distribution checks. Lean correspondence replay passed; 46 sealed evidence artifacts published; fresh GitHub clone verified 72/72 publication manifest entries. Zero-width counts correction submitted.",
       "url": "/RLT-MARQOV-001/",
-      "status": "December 9: PR #337 open, mergeable; integration CI and raw evidence publication pending.",
+      "status": "December 9: research archive published and remote artifact integrity verified; PR submitted, upstream integration CI separate.",
       "repositories": [
         {
           "name": "PR #337",
@@ -20,6 +20,10 @@
         {
           "name": "Verified candidate",
           "url": "https://github.com/thinkthoughts/marqov-sdk/commit/ce175c1335630a5789f86b30ca0ec0bdcd8884e6"
+        },
+        {
+          "name": "Permanent research archive",
+          "url": "https://github.com/thinkthoughts/marqov-sdk/tree/aaea56b0882a7d6db9d8e6ebf776ee9e3b590c55/research/marqov-001"
         }
       ],
       "accent": "gold"
