@@ -6,6 +6,93 @@
   },
   "entries": [
     {
+      "id": "rlt-marqov-001",
+      "title": "Marqov — Quantum SDK verification",
+      "subtitle": "RLT-MARQOV-001 · Quantum simulation and execution",
+      "description": "Pinned baseline and corrected candidate each agree in 10,800 differential comparisons and 625 distribution checks. Lean correspondence replay passed; 46 evidence artifacts sealed locally. Zero-width counts correction submitted.",
+      "url": "/RLT-MARQOV-001/",
+      "status": "December 9: PR #337 open, mergeable; integration CI and raw evidence publication pending.",
+      "repositories": [
+        {
+          "name": "PR #337",
+          "url": "https://github.com/marqov-dev/marqov-sdk/pull/337"
+        },
+        {
+          "name": "Verified candidate",
+          "url": "https://github.com/thinkthoughts/marqov-sdk/commit/ce175c1335630a5789f86b30ca0ec0bdcd8884e6"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
+      "id": "rlt-attest-001",
+      "title": "Attest — Declaration-specific axiom reports",
+      "subtitle": "RLT-ATTEST-001C · Formal verification infrastructure",
+      "description": "36/36 comparative checks, 105 verdict regressions, 93 genuine Lean checks and 44 mutants killed; five evidence files published.",
+      "url": "https://github.com/thinkthoughts/attest.ai/blob/2b7db6d428ca11f14a7de33192744d080f794bb4/research/RLT-ATTEST-001/ASSESSMENT-001C.md",
+      "status": "December 9: PR #4 merged; maintainer reports local review and testing. Merged-revision independent replay pending.",
+      "repositories": [
+        {
+          "name": "Merged PR #4",
+          "url": "https://github.com/vibhavjoshi123/attest.ai/pull/4"
+        },
+        {
+          "name": "Evidence",
+          "url": "https://github.com/thinkthoughts/attest.ai/tree/27cfdf14dc6523280b863df9874fc4ef00b94c09/research/RLT-ATTEST-001/evidence/001c"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
+      "id": "rlt-cert-001h",
+      "title": "DM3-lab — Reciprocal verification",
+      "subtitle": "RLT-CERT-001H · Mathematical certification",
+      "description": "R10 axiom-report parser: 17 regression tests and 15/15 comparative cases. Proposed reciprocal certification protocol. Separate Euler1747 referee independence gate blocked; no second referee verdict.",
+      "url": "https://github.com/thinkthoughts/DM3-lab/blob/b6e4046e6563e25fb44ee955a81ea63162350fe0/research/RLT-CERT-001/ASSESSMENT-001H.md",
+      "status": "December 9: PR #42 open and mergeable; Euler1747 second verification NOT_RUN.",
+      "repositories": [
+        {
+          "name": "PR #42",
+          "url": "https://github.com/TOTOGT/DM3-lab/pull/42"
+        },
+        {
+          "name": "Protocol",
+          "url": "https://github.com/thinkthoughts/DM3-lab/blob/89a3a8481377f076b80e4a3c0736cacf54d5287e/research/RLT-CERT-001/PROTOCOL-001F.md"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
+      "id": "rlt-yolofs-001",
+      "title": "YoloFS — Kernel bookkeeping verification",
+      "subtitle": "RLT-YOLOFS-001 · Systems software",
+      "description": "Pinned source and kernel module build assessment; proposed correction for staging file-descriptor count imbalance. No module load or runtime validation.",
+      "url": "https://github.com/YoloFS/YoloFS/pull/6",
+      "status": "December 9: PR #6 open and mergeable; upstream acceptance pending.",
+      "repositories": [
+        {
+          "name": "PR #6",
+          "url": "https://github.com/YoloFS/YoloFS/pull/6"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
+      "id": "rlt-lg-007g",
+      "title": "Strict reciprocity for shifted diagrams",
+      "subtitle": "RLT-LG-007G · Combinatorics",
+      "description": "Operator VPS replay: eight Lean modules, 373 declaration-specific axiom audits, 755 computational checks, 14 matching elaborated statements and 25 sealed files.",
+      "url": "https://github.com/thinkthoughts/rlt/blob/b961c2ca11fdca745ed9c3cd777041d254af1033/research/lg-001/REVIEWER-GUIDE.md",
+      "status": "Evidence published December 7; geometric identification and external replication pending.",
+      "repositories": [
+        {
+          "name": "Sealed evidence",
+          "url": "https://github.com/thinkthoughts/rlt/tree/ef4a99aa58a9c7a94dca1befa6a72db6a81031de/research/lg-001/evidence/007g"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
       "id": "rlt-pde-002",
       "title": "LeanPDE — Certified interval arithmetic",
       "accent": "gold",
@@ -575,7 +662,7 @@
       "subtitle": "Historical audit and upstream contributions",
       "description": "Historical source eee3eb57: 496 module replays and four top theorem nanoda checks accepted. Two draft contributions target 09357cf5; fresh validation pending.",
       "url": "https://github.com/thinkthoughts/IntelligenceRegulation/blob/formalize-now/intelligenceregulation-review/evidence/SUMMARY-FOR-VICTOR.md",
-      "status": "In progress — draft PRs #3 and #4; no current upstream replay claim.",
+      "status": "December 9: PRs #3 and #4 closed unmerged; no explicit rejection established. No current upstream replay claim.",
       "repositories": [
         {
           "name": "Per-module Lean kernel replay",
