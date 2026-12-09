@@ -1,20 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RLT-GEO-001 | RLT-FRO</title>
 <meta name="description" content="Verification specification for surface intersections and singularities.">
 <link rel="canonical" href="https://rlt-fro.now/RLT-GEO-001/">
-<style>
-:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.65; } body { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem; } h1 { font-size: 1.8rem; line-height: 1.25; font-weight: 550; } h2 { font-size: 1.2rem; } nav, footer, .meta { font-size: .9rem; } a { text-underline-offset: .2em; } footer { margin-top: 3rem; border-top: 1px solid #8886; padding-top: 1rem; } </style>
-</head>
-<body>
-<nav><a href="/" style="color: gold;">RLT-FRO</a> / Research / RLT-GEO-001</nav>
-<main>
-<h1 style="color: gold;">RLT-GEO-001 — Surface Intersections and Singularities</h1>
-<p class="meta">November 26, 2026 · Research specification · Revision 1.1</p>
-<p>An independent preliminary investigation of Akari Hayami’s orthogonal-circle ruled surface, its self-intersections, label multiplicity and interior singularities.</p>
+<link rel="stylesheet" href="/styles/site.css"><link rel="stylesheet" href="/styles/home.css"><style>.legacy-research .hero h1{font-size:clamp(2rem,5vw,3.6rem);overflow-wrap:anywhere}.legacy-research .hero{padding-bottom:30px}.legacy-research .record{padding:24px 0 36px;min-width:0}.legacy-research .record section{border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:clamp(16px,3vw,26px);margin:20px 0;min-width:0}.legacy-research .record h2{font-size:clamp(1.3rem,2.5vw,1.8rem);margin:28px 0 12px;color:var(--accent);line-height:1.25}.legacy-research .record section h2:first-child{margin-top:0}.legacy-research .meta,.legacy-research .legend{color:var(--muted);font-size:.9rem}.legacy-research .table-wrap{overflow-x:auto;max-width:100%}.legacy-research table{border-collapse:collapse;width:100%;font-size:.9rem;background:var(--paper);margin:12px 0}.legacy-research th,.legacy-research td{padding:.65rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.legacy-research th{background:var(--paper2)}.legacy-research code{overflow-wrap:anywhere}.legacy-research pre{overflow:auto;background:var(--paper2);border:1px solid var(--line);border-radius:10px;padding:1rem;font-size:.85rem}.legacy-research .bar{height:1rem;display:flex;border-radius:4px;overflow:hidden;background:var(--paper2)}.legacy-research .d{background:#39966a}.legacy-research .s{background:#d69b39}.legacy-research .i{background:#929292}.legacy-research .scope{border-left:3px solid var(--accent);padding:12px 17px;background:var(--paper2);margin:20px 0}.legacy-research a{overflow-wrap:anywhere}.legacy-research footer .shell{display:flex;flex-wrap:wrap;gap:14px}</style>
+</head><body class="home legacy-research"><a class="skip" href="#main">Skip to content</a><header class="header"><div class="shell header-inner"><nav class="nav navlinks" aria-label="Main navigation"><a href="/#current">Current work</a><a href="/#research">Research</a><a href="/rlt/">Technical RLT</a><a href="/cross-fro/">Cross-FRO</a><a href="/about.html">About FRO</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">◐ Theme</button></nav><a class="brand" href="/">RLT<span>-FRO</span></a></div></header><main class="shell" id="main"><section class="hero"><span class="kicker">RLT-FRO · Research specification</span><h1><span class="accent">RLT-GEO-001</span></h1><p class="hero-subtitle">Surface Intersections and Singularities</p><p class="meta">November 26, 2026 · Research specification · Revision 1.1</p><p class="hero-body">An independent preliminary investigation of Akari Hayami’s orthogonal-circle ruled surface, its self-intersections, label multiplicity and interior singularities.</p><div class="actions"><a class="primary" href="#record">Research record →</a><a class="secondary" href="/#research">Research index</a></div></section><div class="record" id="record">
 <p><strong><a href="RLT-GEO-001.pdf">Read the verification specification (PDF, 18 pages)</a></strong></p>
 <h2>Preliminary findings</h2>
 <p>Independent symbolic calculation confirms a nonzero Whitney determinant at the positive interior singular label, with the reflected point following by symmetry. Under Whitney’s classical criterion, this supports a cross-cap classification of both local map germs. The global image-germ conclusion additionally requires the singleton-fibre proof.</p>
@@ -22,6 +15,4 @@
 <p><a href="RLT-GEO-001.md">Markdown specification</a> · <a href="check_crosscap.py">Independent symbolic reproduction script (Python / SymPy)</a></p>
 <h2>Research sources</h2>
 <ul><li><a href="https://doi.org/10.5281/zenodo.23073642">Published article (v5)</a></li><li><a href="https://doi.org/10.5281/zenodo.23422777">Verification companion (v0.04)</a></li><li><a href="https://github.com/thinkthoughts/rlt">Reading Level Test (RLT)</a></li></ul>
-</main>
-<footer><a href="/">Reading Level Test — Focused Research Organization</a></footer>
-</body></html>
+</div></main><footer><div class="shell"><a href="/">Reading Level Test — Focused Research Organization</a></div></footer><script>(function(){const b=document.getElementById('theme-toggle');const root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}let start='light';try{const saved=localStorage.getItem('rlt-theme');if(saved==='light'||saved==='dark')start=saved}catch(e){}set(start);b.addEventListener('click',function(){const next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script></body></html>
