@@ -29,6 +29,29 @@
       "accent": "gold"
     },
     {
+      "id": "rlt-attest-002",
+      "title": "Attest — Historical decision verification",
+      "subtitle": "RLT-ATTEST-002 · TypeDB · Lean 4 · Historical proof correspondence",
+      "description": "Four stored verdicts independently reconstructed and rechecked after temporal fact changes: 4/4 verdict proofs, 4/4 axiom-free snapshot equalities, 9/9 complete standing sets and 72/72 fact memberships. Archived mathematical replay passed in a fresh workspace on the same VPS; 62 evidence files sealed. Complete original certificate identity not established.",
+      "url": "/RLT-ATTEST-002/",
+      "status": "December 9: research evidence published at immutable commit 172f6317; upstream implementation unchanged.",
+      "repositories": [
+        {
+          "name": "Permanent evidence archive",
+          "url": "https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002"
+        },
+        {
+          "name": "Assessment report",
+          "url": "https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002/ASSESSMENT.md"
+        },
+        {
+          "name": "Prior merged PR #4",
+          "url": "https://github.com/vibhavjoshi123/attest.ai/pull/4"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
       "id": "rlt-attest-001",
       "title": "Attest — Declaration-specific axiom reports",
       "subtitle": "RLT-ATTEST-001C · Formal verification infrastructure",
