@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RLT-ATTEST-002: independent verification of TypeDB historical decision records and Lean certificates, with sealed mathematical replay evidence.">
+<title>RLT-ATTEST-002 | RLT-FRO</title><link rel="canonical" href="https://rlt-fro.now/RLT-ATTEST-002/">
+<link rel="stylesheet" href="/styles/site.css"><link rel="stylesheet" href="/styles/home.css">
+<link rel="alternate" type="application/rss+xml" title="RLT-FRO research" href="/feed.xml">
+<style>
+.research-page .hero h1{font-size:clamp(2.2rem,5vw,4rem);overflow-wrap:anywhere}
+.research-page .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+.research-page .fact:nth-child(3n){border-right:0}
+.research-page .fact:nth-child(n+4){border-top:1px solid var(--line)}
+.research-page .identity{overflow-wrap:anywhere}
+.research-page .section{padding-bottom:28px}
+.research-page .project{min-width:0}
+.research-page pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:760px){
+.research-page .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.research-page .fact:nth-child(3){border-right:1px solid var(--line)}
+.research-page .fact:nth-child(2n){border-right:0}
+.research-page .fact:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+</head>
+<body class="home research-page"><a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell header-inner"><nav class="nav navlinks" aria-label="Main navigation">
+<a href="/#current">Current work</a><a href="/#research">Research</a><a href="/rlt/">Technical RLT</a>
+<a href="/cross-fro/">Cross-FRO</a><a href="/about.html">About FRO</a>
+<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">◐ Theme</button>
+</nav><a class="brand" href="/">RLT<span>-FRO</span></a></div></header>
+<main class="shell" id="main">
+<section class="hero" aria-labelledby="title">
+<span class="kicker">Historical decisions · TypeDB · Lean 4 · December 9, 2026</span>
+<h1 id="title">RLT<span class="accent">-ATTEST-002</span></h1>
+<p class="hero-subtitle">Independent historical decision verification</p>
+<p class="hero-body">Can a decision remain mathematically verifiable after its underlying facts change? This assessment independently reconstructs stored facts and proof certificates, checks temporal database boundaries, then replays historical decisions in the upstream Attest implementation. Original and corrected verdicts are both preserved within their respective historical scopes.</p>
+<p><span class="state">Scoped verification PASS</span><span class="state">Fresh-workspace Lean replay PASS</span><span class="state draft">Complete certificate hash not established</span></p>
+<div class="actions"><a class="primary" href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002">Permanent evidence archive →</a>
+<a class="secondary" href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002/ASSESSMENT.md">Assessment report</a>
+<a class="secondary" href="#replay">Reproduction and methods</a></div>
+<div class="facts" aria-label="Operator-reported verification results">
+<div class="fact"><strong>4 / 4</strong><span>Historical Lean verdicts rechecked</span></div>
+<div class="fact"><strong>4 / 4</strong><span>Axiom-free snapshot equalities</span></div>
+<div class="fact"><strong>9 / 9</strong><span>Temporal standing sets</span></div>
+<div class="fact"><strong>72 / 72</strong><span>Fact membership comparisons</span></div>
+<div class="fact"><strong>62 / 62</strong><span>Manifest-registered evidence files</span></div>
+<div class="fact"><strong>3 / 3</strong><span>Stored artifact hash identities</span></div>
+</div></section>
+<section class="section" id="finding"><div class="section-head"><h2>What the historical decisions establish</h2><span class="eyebrow">Two correction sequences</span></div>
+<article class="rlt-feature"><div>
+<span class="eyebrow">Historical case study · Sanctions fixture</span>
+<h3>Corrections do not erase verified history</h3>
+<p>The example stores decisions about whether a vendor is blocked under the encoded ownership and listing rule. After an ownership retraction, V-ACME changes from <strong>Blocked</strong> to <strong>not Blocked</strong>. After a listing addition, V-CLEAN changes from <strong>not Blocked</strong> to <strong>Blocked</strong>.</p>
+<p>RLT independently reproduced each historical snapshot hash from persisted records and reconstructed four Lean proofs directly from stored sources. Attest's own <code>recheck()</code> subsequently passed all four historical decisions: snapshot identity, generated case-file identity, kernel version, accepted proof and expected verdict.</p>
+<p>The result concerns the correctness of the encoded example at its recorded times. It does not prove the external sanctions data true or certify the policy as appropriate for real-world decisions.</p>
+<a class="text-link" href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002/002c/">Inspect temporal and historical evidence →</a>
+</div><div class="feature-points"><h4>Verified change history</h4>
+<p><strong>V-ACME</strong></p><div class="code"><code>Blocked → not Blocked</code></div>
+<p class="fine">Ownership chain retracted; earlier verdict remains recheckable.</p>
+<p><strong>V-CLEAN</strong></p><div class="code"><code>not Blocked → Blocked</code></div>
+<p class="fine">Listing added; earlier verdict remains recheckable.</p>
+<p><strong>Standing-set checks</strong></p><div class="code"><code>9/9 sets · 72/72 memberships</code></div>
+</div></article></section>
+<section class="section" id="replay"><div class="section-head"><h2>Verification record</h2><span class="eyebrow">Pinned source · execution evidence</span></div><div class="projects">
+<article class="project"><span class="eyebrow">002A · PASS</span><h3>Baseline and live integration</h3><p>Eight offline stages passed, including 105/105 core regressions, 93/93 genuine Lean fixtures, 9/9 real Lean acceptor checks and 44/44 mutation cases. Four live TypeDB example stages passed against the pinned upstream revision.</p><a class="text-link" href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002/002a/">002A evidence →</a></article>
+<article class="project"><span class="eyebrow">002B · PASS with limitation</span><h3>Independent proof and data correspondence</h3><p>Three stored artifact digests matched. Four stored verdict proofs rebuilt and kernel-replayed; four independently reconstructed historical snapshot bodies matched their recorded SHA-256 hashes. Lean proved all four snapshot equalities by <code>rfl</code>, with no axioms. Full original certificate identity was not established.</p><a class="text-link" href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002/002b/">002B evidence →</a></article>
+<article class="project"><span class="eyebrow">002C · PASS</span><h3>Historical consistency</h3><p>Nine selected boundary times matched between the independent oracle and TypeDB, including all 72 fact-membership comparisons. Attest historical recheck accepted all four stored decisions and matched their historical verdicts and case-file identities.</p><a class="text-link" href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002/002c/">002C evidence →</a></article>
+<article class="project"><span class="eyebrow">002D · PASS</span><h3>Sealed and reproducible mathematics</h3><p>62 evidence files verified against SHA-256. A fresh Lean workspace on the same VPS rebuilt the archived library and all four verdict proofs. All four independent snapshot equalities remained axiom-free. The archived replay does not depend on Attest or a TypeDB connection.</p><a class="text-link" href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002/replay-mathematics.sh">Replay script →</a></article>
+</div><p class="note">These are operator-reported VPS executions with saved logs and source files. Fresh-workspace Lean replay is not independently provisioned-machine replication. The complete offline baseline log and all original audit scripts were not preserved as executable artifacts.</p></section>
+<section class="section"><div class="section-head"><h2>Proof and trust boundary</h2><span class="eyebrow">Recorded assumptions</span></div>
+<div class="grid"><article class="card"><h3>Verdict proofs</h3><p>The four replayed <code>Case_*.holds</code> and <code>Case_*.fails</code> Lean declarations report the <code>propext</code> axiom. Each proof is about the exact encoded historical snapshot, not a future or globally valid record.</p></article>
+<article class="card"><h3>Snapshot correspondence</h3><p>RLT independently rendered the historical database snapshot as a Lean value, then verified equality to the stored proof's snapshot by definitional equality (<code>rfl</code>). All four equality declarations were axiom-free.</p></article></div>
+</section>
+<section class="section"><div class="section-head"><h2>Source and evidence identities</h2><a class="text-link" href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002">Browse sealed archive →</a></div><div class="grid identity">
+<div class="card"><span class="tag">Pinned upstream Attest revision</span><div class="code"><code>4a48dbb49ab49b74868b95731b09af66b425b09e</code></div></div>
+<div class="card"><span class="tag">Evidence publication commit</span><div class="code"><code>172f6317f127412c7a84e8fbeafe1001a80fffa0</code></div></div>
+<div class="card"><span class="tag">Final evidence manifest SHA-256</span><div class="code"><code>56d721e162c4aaf9d7215e00b3e27630ade81006c229129953da8d23935ce7d3</code></div></div>
+<div class="card"><span class="tag">Lean toolchain</span><div class="code"><code>4.35.0 · eb6cafb7290e8bd5f2937522d8d804f58f02bafc</code></div></div>
+</div></section>
+<section class="section"><div class="section-head"><h2>Reproduce the mathematical evidence</h2><span class="eyebrow">Standalone replay</span></div><article class="rlt-feature"><div>
+<p>Clone the pinned evidence commit and execute the registered replay script in its evidence directory. The script checks the preliminary registered manifest, constructs a new temporary Lean workspace, builds the stored library and checks four historical verdict and equality proofs.</p>
+<pre class="code"><code>git clone https://github.com/thinkthoughts/attest.ai.git
+cd attest.ai
+git checkout 172f6317f127412c7a84e8fbeafe1001a80fffa0
+cd research/rlt-attest-002
+sha256sum -c SHA256SUMS
+./replay-mathematics.sh</code></pre>
+<p class="fine">Requires the registered Lean 4.35.0 toolchain, Lake, Python 3 and standard POSIX command-line utilities. This replays the mathematics, not all live database integration tests.</p>
+</div><div class="feature-points"><h4>Artifact entry points</h4>
+<p><a href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002/ASSESSMENT.md">Assessment and limitations →</a></p>
+<p><a href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002/SHA256SUMS">Final manifest →</a></p>
+<p><a href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002/002d/independent-lean/">Standalone Lean sources →</a></p>
+<p><a href="https://github.com/thinkthoughts/attest.ai/tree/172f6317f127412c7a84e8fbeafe1001a80fffa0/research/rlt-attest-002/002d/publication-replay.log">Recorded replay →</a></p></div></article></section>
+<section class="section"><div class="section-head"><h2>Limitations and next engineering</h2></div><div class="grid">
+<article class="card"><h3>F01 · Certificate retention</h3><p>The complete canonical certificate body was not independently recovered and hashed to the original stored certificate digest. A proposed improvement is to persist the full canonical body and verify that hash directly during recheck. This is not a demonstrated mathematical defect.</p></article>
+<article class="card"><h3>F02 · Historical relationships</h3><p>All four selected fixtures matched their stored coverage and reliance relationships. A future recheck could explicitly validate those relationships against regenerated historical evidence. No incorrect relationship was observed.</p></article>
+<article class="card"><h3>Scope and corrected methods</h3><p>Findings apply only to the pinned revision and tested example records. Independent audit-script timestamp parsing and Lean formatting errors were corrected during the investigation; they were not upstream bugs. Human review of facts and policy remains required.</p></article>
+<article class="card"><h3>Prior upstream contribution</h3><p>The separate <a href="https://github.com/vibhavjoshi123/attest.ai/pull/4">Attest PR #4</a> strengthened declaration-specific axiom report parsing and was merged before this new historical assessment. The 002 evidence publication proposes no changes to upstream execution code.</p></article>
+</div></section>
+<section class="section"><div class="section-head"><h2>Attribution</h2></div><article class="project"><p>Attest implementation and original examples: upstream contributors. Independent assessment: Dan Hawkley / Reading Level Test (RLT). AI assisted the research, commands, review and documentation; acceptance derives from recorded executions, cryptographic identity and Lean kernel checks rather than an AI-generated verdict.</p><a class="text-link" href="/attribution/">Attribution policy →</a> · <a class="text-link" href="/ai-policy-rlt-pull-requests/">AI policy →</a></article></section>
+</main><footer><div class="shell"><span>RLT-FRO · Reading Level Test · independent research</span><div class="footer-links"><a href="/#research">Research</a><a href="/contributions.json">Contribution register</a><a href="https://focused-research.now/">Focused Research</a></div></div></footer>
+<script>(function(){const b=document.getElementById('theme-toggle');const root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}let start='light';try{const saved=localStorage.getItem('rlt-theme');if(saved==='light'||saved==='dark')start=saved}catch(e){}set(start);b.addEventListener('click',function(){const next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script>
+</body></html>
