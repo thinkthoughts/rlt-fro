@@ -70,3 +70,5 @@ Unreproduced benchmarks, unavailable inputs and unresolved acceptance decisions 
 This Markdown document is the **source-of-truth policy**. The [website attribution page](https://rlt-fro.now/attribution/) presents it for readers. Other RLT sites can link here and publish application-specific supplements. Upstream contribution, citation and AI disclosure policies continue to apply.
 
 For status definitions use [CONTRIBUTIONS.md](CONTRIBUTIONS.md); for individual records see [contributions.json](contributions.json). Research source: [thinkthoughts/rlt](https://github.com/thinkthoughts/rlt).
+
+PR-specific supplement: [AI Policy — RLT Pull Requests](AI_Policy_RLT_Pull_Requests.md) · [Reading page](https://rlt-fro.now/ai-policy-rlt-pull-requests/).
