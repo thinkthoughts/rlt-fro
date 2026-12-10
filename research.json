@@ -6,6 +6,29 @@
   },
   "entries": [
     {
+      "id": "rlt-lanyon-001",
+      "title": "Lanyon — Compressible Euler characteristic speeds",
+      "subtitle": "RLT-LANYON-001 · Scientific computing · Lean 4",
+      "description": "All 156 published Lean theorems re-check unmodified. 32 additional kernel-checked declarations show the flux Jacobian is the derivative of the flux and the specified wave speeds are its strictly ordered characteristic speeds, with full diagonalization, wherever density and pressure are positive. A state accepted by the published assumptions has negative pressure and is provably non-hyperbolic.",
+      "url": "/RLT-LANYON-001/",
+      "status": "December 10: kernel verification PASS and operator-reported independent VPS replay PASS at 7fbadde; upstream files unchanged; issue drafted, held for review.",
+      "repositories": [
+        {
+          "name": "Research branch (final record)",
+          "url": "https://github.com/thinkthoughts/CompressibleEuler/tree/baee4a86761c548627c08a782b3b938e59b0aa28/rlt-lanyon"
+        },
+        {
+          "name": "001A report",
+          "url": "https://github.com/thinkthoughts/CompressibleEuler/blob/baee4a86761c548627c08a782b3b938e59b0aa28/rlt-lanyon/reports/RLT-LANYON-001A.md"
+        },
+        {
+          "name": "Upstream at a736aa5",
+          "url": "https://github.com/lanyonai/CompressibleEuler/tree/a736aa5f8b17efd225c4692404e2442361d06729"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
       "id": "rlt-marqov-001",
       "title": "Marqov — Quantum SDK verification",
       "subtitle": "RLT-MARQOV-001 · Quantum simulation and execution",
