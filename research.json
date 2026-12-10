@@ -7,23 +7,27 @@
   "entries": [
     {
       "id": "rlt-lanyon-001",
-      "title": "Lanyon — Compressible Euler characteristic speeds",
-      "subtitle": "RLT-LANYON-001 · Scientific computing · Lean 4",
-      "description": "All 156 published Lean theorems re-check unmodified. 32 additional kernel-checked declarations show the flux Jacobian is the derivative of the flux and the specified wave speeds are its strictly ordered characteristic speeds, with full diagonalization, wherever density and pressure are positive. A state accepted by the published assumptions has negative pressure and is provably non-hyperbolic.",
+      "title": "Lanyon — Euler verification, correspondence and admissibility",
+      "subtitle": "RLT-LANYON-001A–C · Six Euler models · Lean 4",
+      "description": "001A reproduces 156 upstream Lean theorems and adds 32 strengthened declarations (independent VPS PASS). 001B mechanically compares 496 expression positions across six Euler models: 484 matched wherever counterparts exist, 0 expression mismatches, 392 kernel-checked Racket→Lean equalities; numerical semantics remain separate. 001C generates 18 formal validity predicates and reports 51 kernel-checked declarations; for compressible 1D, real diagonalizability under published validity is equivalent to positive pressure.",
       "url": "/RLT-LANYON-001/",
-      "status": "December 10: kernel verification PASS and operator-reported independent VPS replay PASS at 7fbadde; upstream files unchanged; issue drafted, held for review.",
+      "status": "December 10: 001A independent VPS PASS; 001B and 001C fresh-clone development PASS, independent VPS replays pending. Upstream issue #5 open. Physical validation and Lean→C refinement not established.",
       "repositories": [
         {
-          "name": "Research branch (final record)",
-          "url": "https://github.com/thinkthoughts/CompressibleEuler/tree/baee4a86761c548627c08a782b3b938e59b0aa28/rlt-lanyon"
+          "name": "Research branch (001C)",
+          "url": "https://github.com/thinkthoughts/CompressibleEuler/tree/2b7d23d/rlt-lanyon"
         },
         {
-          "name": "001A report",
-          "url": "https://github.com/thinkthoughts/CompressibleEuler/blob/baee4a86761c548627c08a782b3b938e59b0aa28/rlt-lanyon/reports/RLT-LANYON-001A.md"
+          "name": "001B correspondence report",
+          "url": "https://github.com/thinkthoughts/CompressibleEuler/blob/47b8d4e/rlt-lanyon/reports/RLT-LANYON-001B.md"
         },
         {
-          "name": "Upstream at a736aa5",
-          "url": "https://github.com/lanyonai/CompressibleEuler/tree/a736aa5f8b17efd225c4692404e2442361d06729"
+          "name": "001C validity report",
+          "url": "https://github.com/thinkthoughts/CompressibleEuler/blob/2b7d23d/rlt-lanyon/reports/RLT-LANYON-001C.md"
+        },
+        {
+          "name": "Upstream issue #5",
+          "url": "https://github.com/lanyonai/CompressibleEuler/issues/5"
         }
       ],
       "accent": "gold"
