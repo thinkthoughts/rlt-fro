@@ -107,3 +107,8 @@
 
 /* Upstream response is separate from mathematical and engineering verification. */
 .contribution-meta{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin-top:8px}.contribution-status{display:inline-block;font-size:.78rem;font-weight:700;line-height:1.4;border:1px solid currentColor;border-radius:5px;padding:3px 8px}.contribution-status.in-progress{color:light-dark(#175da6,#83baff)}.contribution-status.not-acknowledged{color:light-dark(#a52232,#ff8992)}.contribution-status.under-review{color:var(--muted)}.contribution-status.rejected{color:light-dark(#9a4800,#ffae63)}.contribution-status.accepted,.contribution-status.merged{color:var(--good)}
+
+/* Research records are full-width stacked cards, not flex-column project tiles.
+   Block layout also keeps inline source links and separators on the same line. */
+.home #research > .project{display:block;margin-bottom:18px}
+.home #research > .project:last-child{margin-bottom:0}
