@@ -57,6 +57,29 @@
       "featured_note": "001A–001F independent VPS replay PASS. Mathematical proofs are not IEEE-754 C implementation or physical-validation certificates."
     },
     {
+      "id": "rlt-ec-001",
+      "title": "Stanley's Enumerative Combinatorics — science reading points",
+      "subtitle": "RLT-EC-001 · Axiom Math's Lean formalization, theorem interpretation and physical meaning",
+      "accent": "gold",
+      "description": "Source-based mathematical introduction to Stanley's enumerative combinatorics and Axiom's Lean library, distinguishing combinatorial counting, formal proof, book-to-statement fidelity and real-world evidence.",
+      "url": "/RLT-EC-001/",
+      "status": "December 11, 2026: science page published from upstream sources; no independent Lean build, comparator execution or mathematical audit verdict claimed.",
+      "repositories": [
+        {
+          "name": "Axiom formalization source",
+          "url": "https://github.com/AxiomMath/EnumerativeCombinatorics"
+        },
+        {
+          "name": "Pinned upstream snapshot",
+          "url": "https://github.com/AxiomMath/EnumerativeCombinatorics/tree/21382f1a5df31de0b713e59fd2bd0f8318cd6bfa"
+        },
+        {
+          "name": "Stanley original books",
+          "url": "https://math.mit.edu/~rstan/ec/"
+        }
+      ]
+    },
+    {
       "id": "rlt-marqov-001",
       "title": "Marqov — Quantum SDK verification",
       "subtitle": "RLT-MARQOV-001 · Quantum simulation and execution",
