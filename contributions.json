@@ -1,15 +1,92 @@
 {
   "schemaVersion": 1,
-  "observed": "2026-12-09",
+  "observed": "2026-12-10",
   "policy": {
     "In progress": "Preparing, testing, or draft PR not ready for review.",
     "Not acknowledged": "Non-draft contribution submitted; no substantive maintainer acknowledgment recorded in checked public upstream records.",
     "Under review": "Substantive maintainer acknowledgment or review recorded; acceptance not established.",
     "Rejected": "Explicit maintainer refusal; closure alone is insufficient.",
     "Accepted": "Explicit maintainer acceptance, not necessarily merged.",
-    "Merged": "GitHub confirms incorporation by merge."
+    "Merged": "GitHub confirms incorporation by merge.",
+    "Closed — unmerged": "GitHub PR is closed without merge. This is a repository state, not evidence of a maintainer rejection."
   },
   "records": [
+    {
+      "id": "RT-6D",
+      "repository": "CWorthy-ocean/roms-tools",
+      "title": "Fix vertical regridding of automatically included velocity components",
+      "commit": "f38b1aa7692ef637ac987f8dc6b264499f2c7d30",
+      "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/744",
+      "status": "Merged",
+      "github_state": "closed",
+      "draft": false,
+      "verification": "VPS revision verification: 164 passed, 44 skipped, zero failures under xarray 2026.12.0; 11 pre-commit hooks passed. RT-6D.1 exact merged revision: source/test correspondence PASS, 26 eager and 26 Dask tests passed, two ffmpeg skips per mode, zero failures, clean tree.",
+      "observed": "2026-12-09",
+      "observation": "GitHub confirms merge on 2026-12-07 at 18:46:22 UTC; merge commit 9de7a8d7fb27683c446adebc0868bee0859f98f4. Operator-executed exact merged-revision replay PASS (scoped). Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6D.1-POST-MERGE.md December 9 recheck: GitHub state and head unchanged.",
+      "merge_commit": "9de7a8d7fb27683c446adebc0868bee0859f98f4"
+    },
+    {
+      "id": "RLT-ATTEST-001",
+      "repository": "vibhavjoshi123/attest.ai",
+      "title": "Harden declaration-specific axiom report validation",
+      "pr": "https://github.com/vibhavjoshi123/attest.ai/pull/4",
+      "status": "Merged",
+      "github_state": "closed",
+      "draft": false,
+      "observed": "2026-12-10",
+      "observation": "GitHub confirmed merged December 9, 2026, at 20:14:36 UTC. Independent post-merge replay is not implied by merge status.",
+      "verification": "Independent RLT axiom report validation research; merge confirmed upstream."
+    },
+    {
+      "id": "RLT-MARQOV-001",
+      "repository": "marqov-dev/marqov-sdk",
+      "title": "Refuse a zero-width circuit instead of keying its shots as zero",
+      "pr": "https://github.com/marqov-dev/marqov-sdk/pull/337",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "observed": "2026-12-10",
+      "observation": "GitHub confirmed open, non-draft, unmerged. Upstream CI/reception is separate from RLT replay.",
+      "verification": "Independent RLT source and Lean correspondence evidence, differential comparisons, regression tests and publication manifest replay PASS."
+    },
+    {
+      "id": "RLT-YOLOFS-001",
+      "repository": "YoloFS/YoloFS",
+      "title": "Fix staging fd_count imbalance for access-mode-3 opens",
+      "commit": "80af366342c5aef64b5d925ef29b97020c3ff61c",
+      "pr": "https://github.com/YoloFS/YoloFS/pull/6",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "verification": "Source and kernel-module build assessment; no runtime validation.",
+      "observed": "2026-12-10",
+      "observation": "GitHub confirmed open and unmerged. Runtime module loading not performed.",
+      "mergeable": true
+    },
+    {
+      "id": "RLT-DM3-R10",
+      "repository": "TOTOGT/DM3-lab",
+      "title": "Harden R10 declaration-specific axiom report validation",
+      "pr": "https://github.com/TOTOGT/DM3-lab/pull/42",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "observed": "2026-12-10",
+      "observation": "GitHub confirmed open and unmerged. Reciprocal mathematics assessment tracked separately.",
+      "verification": "Declaration-specific checker hardening and independent tests; see PR."
+    },
+    {
+      "id": "RLT-FP-001",
+      "repository": "Beneficial-AI-Foundation/FloatSpec",
+      "title": "Add reusable Sterbenz subtraction and operand-error lemmas",
+      "pr": "https://github.com/Beneficial-AI-Foundation/FloatSpec/pull/10",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "observed": "2026-12-10",
+      "observation": "GitHub confirmed open and unmerged.",
+      "verification": "Lean theorem checking and reproducible RLT-FP-001 audit; does not imply full IEEE-754 behavior."
+    },
     {
       "id": "UR-3",
       "repository": "CESR-lab/ucla-roms",
@@ -108,12 +185,12 @@
       "title": "Per-module Lean kernel replay",
       "commit": "21956b5d2a2c64617a74d82e01a8689ba86f4901",
       "pr": "https://github.com/VictorRielly/IntelligenceRegulation/pull/3",
-      "status": "In progress",
+      "status": "Closed — unmerged",
       "github_state": "closed",
       "draft": true,
       "verification": "Adapted tool tests and current-upstream replay pending",
-      "observed": "2026-12-09",
-      "observation": "GitHub confirms closed, unmerged draft; no explicit rejection recorded. Research status retained separately.",
+      "observed": "2026-12-10",
+      "observation": "GitHub confirmed closed and unmerged on December 4, 2026. No explicit maintainer rejection established. The independent research can be revisited but the upstream PR is not in progress.",
       "mergeable": false
     },
     {
@@ -122,12 +199,12 @@
       "title": "Independent nanoda replay and axiom controls",
       "commit": "d9ee0618ded5d4a4527bfd1206af2048e90c288e",
       "pr": "https://github.com/VictorRielly/IntelligenceRegulation/pull/4",
-      "status": "In progress",
+      "status": "Closed — unmerged",
       "github_state": "closed",
       "draft": true,
       "verification": "Adapted tool regression and current-upstream replay pending",
-      "observed": "2026-12-09",
-      "observation": "GitHub confirms closed, unmerged draft; no explicit rejection recorded. Research status retained separately.",
+      "observed": "2026-12-10",
+      "observation": "GitHub confirmed closed and unmerged on December 4, 2026. No explicit maintainer rejection established. The independent research can be revisited but the upstream PR is not in progress.",
       "mergeable": false
     },
     {
@@ -181,20 +258,6 @@
       "verification": "Independent implementation audit PASS: 39 tests in two environments; 13/14 mutations rejected with one redundant survivor; 285,726 exact reference comparisons; 12 real xESMF synthetic-grid comparisons, five excess-point cases corrected.",
       "observed": "2026-12-02",
       "observation": "Frozen candidate stacked on metadata PR #3; submission deferred. Source-coordinate NaNs now rejected; axis pairing, staggering and bilinear method preserved. Production manifestation and scientific suitability unverified. Audit record: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RLT-HVF-002-003/FINAL-AUDIT.md"
-    },
-    {
-      "id": "RT-6D",
-      "repository": "CWorthy-ocean/roms-tools",
-      "title": "Fix vertical regridding of automatically included velocity components",
-      "commit": "f38b1aa7692ef637ac987f8dc6b264499f2c7d30",
-      "pr": "https://github.com/CWorthy-ocean/roms-tools/pull/744",
-      "status": "Merged",
-      "github_state": "closed",
-      "draft": false,
-      "verification": "VPS revision verification: 164 passed, 44 skipped, zero failures under xarray 2026.12.0; 11 pre-commit hooks passed. RT-6D.1 exact merged revision: source/test correspondence PASS, 26 eager and 26 Dask tests passed, two ffmpeg skips per mode, zero failures, clean tree.",
-      "observed": "2026-12-09",
-      "observation": "GitHub confirms merge on 2026-12-07 at 18:46:22 UTC; merge commit 9de7a8d7fb27683c446adebc0868bee0859f98f4. Operator-executed exact merged-revision replay PASS (scoped). Evidence: https://github.com/thinkthoughts/rlt-fro/blob/main/evidence/RT-6/RT-6D.1-POST-MERGE.md December 9 recheck: GitHub state and head unchanged.",
-      "merge_commit": "9de7a8d7fb27683c446adebc0868bee0859f98f4"
     },
     {
       "id": "RT-6E.1A.1",
@@ -343,20 +406,6 @@
       "observed": "2026-12-09",
       "observation": "GitHub confirms merge 4a48dbb49ab49b74868b95731b09af66b425b09e; maintainer reports local review and testing. Independent replay of merged revision not yet recorded.",
       "mergeable": false
-    },
-    {
-      "id": "RLT-YOLOFS-001",
-      "repository": "YoloFS/YoloFS",
-      "title": "Fix staging fd_count imbalance for access-mode-3 opens",
-      "commit": "80af366342c5aef64b5d925ef29b97020c3ff61c",
-      "pr": "https://github.com/YoloFS/YoloFS/pull/6",
-      "status": "Not acknowledged",
-      "github_state": "open",
-      "draft": false,
-      "verification": "Pinned kernel module build and source assessment; no module load or runtime validation.",
-      "observed": "2026-12-09",
-      "observation": "GitHub confirms open, mergeable, unmerged. No upstream acceptance established.",
-      "mergeable": true
     },
     {
       "id": "RLT-MARQOV-001D",
