@@ -7,23 +7,23 @@
   "entries": [
     {
       "id": "rlt-lanyon-001",
-      "title": "Lanyon — Euler mathematical verification through 001D",
-      "subtitle": "RLT-LANYON-001A–D · Six Euler models · 11 directions",
-      "description": "Independent VPS replays PASS at original 001A, 001B, 001C commits and final 001D commit 0f96e71. 001B validates symbolic correspondence across six models (392 Lean equalities); 001C formalizes validity assumptions; 001D kernel-checks 211 theorems, proves all five outstanding 001C mathematical obligations and ten multidimensional flux derivatives, with exact real-diagonalizability conditions under published validity.",
+      "title": "Lanyon — Euler arbitrary-direction hyperbolicity through 001E",
+      "subtitle": "RLT-LANYON-001A–E · Six Euler models · arbitrary spatial directions",
+      "description": "Independent VPS replay PASS for all five Lanyon stages. 001B independently rechecks 392 source-correspondence Lean theorems; 001D verifies 211 multidimensional coordinate-direction theorems; 001E adds 203 audited theorems proving the directional characteristic polynomial, real diagonalizability criteria and selected zero-density boundary results across four multidimensional Euler models.",
       "url": "/RLT-LANYON-001/",
-      "status": "December 10: 001A–001D independent VPS replay PASS, including 001D full regression, SymPy oracle, 9 mutation runs and standard-axiom audit. OPEN: arbitrary-direction proof, density-zero boundary, floating-point implementation and physical validation. Upstream issue #5 open.",
+      "status": "December 10: independently replayed 001E at e9c3502, with 001B/001C/001D regressions PASS. 001E: seven questions PROVED, 40 property cells PASS, 70 SymPy oracle cases agree, 7 mutations PASS. OPEN: degenerate eigenspace count, remaining zero-density questions, IEEE-754 behavior, physical validation. Upstream issue #5 open.",
       "repositories": [
         {
-          "name": "001D research at independently replayed commit",
-          "url": "https://github.com/thinkthoughts/CompressibleEuler/tree/0f96e71/rlt-lanyon"
+          "name": "Independently replayed 001E commit",
+          "url": "https://github.com/thinkthoughts/CompressibleEuler/tree/e9c3502/rlt-lanyon"
         },
         {
-          "name": "001D mathematical report",
-          "url": "https://github.com/thinkthoughts/CompressibleEuler/blob/0f96e71/rlt-lanyon/reports/RLT-LANYON-001D.md"
+          "name": "001E research report",
+          "url": "https://github.com/thinkthoughts/CompressibleEuler/blob/e9c3502/rlt-lanyon/reports/RLT-LANYON-001E.md"
         },
         {
-          "name": "001B correspondence",
-          "url": "https://github.com/thinkthoughts/CompressibleEuler/blob/47b8d4e/rlt-lanyon/reports/RLT-LANYON-001B.md"
+          "name": "001E verification script",
+          "url": "https://github.com/thinkthoughts/CompressibleEuler/blob/e9c3502/rlt-lanyon/scripts/verify-001e.sh"
         },
         {
           "name": "Upstream issue #5",
@@ -32,29 +32,29 @@
       ],
       "accent": "gold",
       "featured_at": "2026-12-10",
-      "featured_label": "Latest independently reproduced milestone",
-      "featured_summary": "RLT-LANYON-001A–D: independent VPS replays passed across all four stages. 001D checks 211 Lean theorems, closes five mathematical obligations and verifies hyperbolicity criteria in 11 coordinate directions. Arbitrary-direction proofs and C floating-point correspondence remain open.",
+      "featured_label": "Latest independently reproduced milestone · RLT-LANYON-001E",
+      "featured_summary": "Five Lanyon research stages independently replayed on the VPS. 001E proves arbitrary-direction Euler hyperbolicity criteria across four multidimensional models with 203 new Lean theorems (414 audited across 001D/E), 70 symbolic-oracle cases and seven mutation runs. Degenerate eigenspace, floating-point and physical questions remain open.",
       "featured_href": "/RLT-LANYON-001/",
       "featured_metrics": [
         {
-          "label": "Kernel-audited Lean theorems",
-          "value": "211 / 211"
+          "label": "New 001E Lean theorems",
+          "value": "203 / 203"
         },
         {
-          "label": "Mathematical obligations closed",
-          "value": "5 / 5"
+          "label": "Stage questions proved",
+          "value": "7 / 7"
         },
         {
-          "label": "Coordinate-direction property checks",
+          "label": "Directional property cells",
+          "value": "40 / 40"
+        },
+        {
+          "label": "SymPy oracle checks",
           "value": "70 / 70"
-        },
-        {
-          "label": "Mutation controls",
-          "value": "9 / 9"
         }
       ],
-      "featured_source_url": "https://github.com/thinkthoughts/CompressibleEuler/tree/0f96e71/rlt-lanyon",
-      "featured_note": "Theorem validity is not proof of C floating-point or physical behavior. VPS replay completed December 10, 2026 (Mountain Time)."
+      "featured_source_url": "https://github.com/thinkthoughts/CompressibleEuler/tree/e9c3502/rlt-lanyon",
+      "featured_note": "001A–001E VPS replay PASS. Formal mathematical proof does not validate IEEE-754 C behavior or physical modeling."
     },
     {
       "id": "rlt-marqov-001",
