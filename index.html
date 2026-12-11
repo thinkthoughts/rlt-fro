@@ -34,12 +34,12 @@
 <div><span class="eyebrow" id="latest-label">Latest independently reproduced milestone · December 10, 2026</span>
 <h3 id="latest-title">Lanyon AI · Euler hyperbolicity verification</h3>
 <p id="latest-summary">Independent VPS replays PASS for RLT-LANYON-001A–D. The latest 001D research checks 211 Lean theorems, closes all five outstanding mathematical obligations, and establishes coordinate-direction diagonalizability criteria across six Euler models. Arbitrary-direction, floating-point and physical-validation questions remain open.</p>
-<div class="quick-links"><a class="text-link" id="latest-link" href="/RLT-LANYON-001/">Read the latest research →</a><a class="text-link" href="https://github.com/thinkthoughts/CompressibleEuler/tree/0f96e71/rlt-lanyon">Independently replayed source →</a><a class="text-link" href="/research.json">Research register →</a></div>
-</div><div class="feature-points"><h4>001D independent VPS replay</h4><dl>
+<div class="quick-links"><a class="text-link" id="latest-link" href="/RLT-LANYON-001/">Read the latest research →</a><a class="text-link" id="latest-source-link" href="https://github.com/thinkthoughts/CompressibleEuler/tree/0f96e71/rlt-lanyon">Independently replayed source →</a><a class="text-link" href="/research.json">Research register →</a></div>
+</div><div class="feature-points"><h4 id="latest-metrics-heading">001D independent VPS replay</h4><dl id="latest-metrics">
 <div class="item"><dt>Kernel-audited Lean theorems</dt><dd>211 / 211</dd></div>
 <div class="item"><dt>001C mathematical obligations closed</dt><dd>5 / 5</dd></div>
 <div class="item"><dt>Coordinate-direction property checks</dt><dd>70 / 70</dd></div>
-<div class="item"><dt>Mutation controls</dt><dd>9 / 9</dd></div></dl><p class="fine">Theorem validity is not proof of C floating-point or physical behavior. VPS replay completed December 10, 2026 (Mountain Time).</p></div>
+<div class="item"><dt>Mutation controls</dt><dd>9 / 9</dd></div></dl><p class="fine" id="latest-note">Theorem validity is not proof of C floating-point or physical behavior. VPS replay completed December 10, 2026 (Mountain Time).</p></div>
 </article>
 <div class="section-head"><h3>Ongoing contributions</h3><span class="eyebrow">Separate from latest completed research</span></div>
 <article class="rlt-feature">
@@ -226,6 +226,20 @@
     label.textContent=(e.featured_label||'Latest research milestone')+' · '+date;
     stamp.textContent='Latest registered milestone · '+date;
     link.href=e.featured_href||e.url;link.textContent='Read the latest research →';
+    const source=document.getElementById('latest-source-link'),note=document.getElementById('latest-note'),
+      heading=document.getElementById('latest-metrics-heading'),metrics=document.getElementById('latest-metrics');
+    if(source){source.href=e.featured_source_url||(e.repositories&&e.repositories[0]&&e.repositories[0].url)||e.url;source.textContent='Research source →';}
+    if(note)note.textContent=e.featured_note||'Refer to the research record for scope, assumptions and remaining open questions.';
+    if(heading)heading.textContent='Recorded verification evidence';
+    if(metrics){
+      metrics.replaceChildren();
+      (Array.isArray(e.featured_metrics)?e.featured_metrics:[]).forEach(item=>{
+        const wrap=document.createElement('div');wrap.className='item';
+        const dt=document.createElement('dt');dt.textContent=item.label||'';
+        const dd=document.createElement('dd');dd.textContent=item.value||'';
+        wrap.append(dt,dd);metrics.append(wrap);
+      });
+    }
   }).catch(()=>{});
 })();
 </script>
