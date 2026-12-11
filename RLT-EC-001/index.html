@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light">
+<title>RLT-EC-001 — Enumerative Combinatorics and Formal Proof | RLT-FRO</title>
+<meta name="description" content="A science reading point on Stanley's enumerative combinatorics, Axiom Math's Lean formalization, mathematical counts, proof checking and source fidelity.">
+<link rel="canonical" href="https://rlt-fro.now/RLT-EC-001/">
+<link rel="stylesheet" href="/styles/site.css"><link rel="stylesheet" href="/styles/home.css">
+<style>
+.ec .shell{width:min(1090px,calc(100% - 44px));margin:0 auto}
+.ec .hero{padding:58px 0 51px;background:radial-gradient(ellipse at 82% 5%,rgba(64,178,188,.15),transparent 52%)}
+.ec .hero h1{font-size:clamp(2.65rem,5.5vw,4.8rem);line-height:1.12;letter-spacing:-.052em;font-weight:450;max-width:930px}
+.ec .hero h1 .accent{color:gold;background:#142a38;padding:0 .13em;border-radius:6px}
+.ec .section{padding:51px 0 44px;border-bottom:1px solid var(--line)}
+.ec .section h2{font-size:clamp(1.58rem,2.8vw,2.14rem);font-weight:590;letter-spacing:-.03em;margin:0 0 18px}
+.ec .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0}
+.ec .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}
+.ec .panel{border:1px solid var(--line);border-radius:15px;background:var(--paper);padding:24px;box-shadow:var(--shadow)}
+.ec .panel h3{font-size:1.13rem;line-height:1.3;margin:9px 0}
+.ec .panel p,.ec .panel li{color:var(--muted);font-size:.94rem;line-height:1.65}
+.ec .tagline{font-size:.78rem;color:var(--warm);font-weight:750;letter-spacing:.09em;text-transform:uppercase}
+.ec .math{background:var(--paper2);border:1px solid var(--line);padding:18px 14px;margin:18px 0;border-radius:13px;overflow-x:auto}
+.ec .math-note{color:var(--muted);font-size:.88rem}
+.ec .meta,.ec .small{font-size:.87rem;color:var(--muted)}
+.ec .note{border-left:3px solid var(--accent);padding:17px 20px;background:var(--paper2);border-radius:0 12px 12px 0;margin:20px 0}
+.ec .readout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:23px}
+.ec .readout article{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px}
+.ec .readout b{display:block;color:var(--accent);font-size:1.7rem}
+.ec .readout span{display:block;color:var(--muted);font-size:.88rem;margin-top:7px}
+.ec .source-links{display:flex;gap:12px 22px;flex-wrap:wrap;margin:22px 0}
+.ec .source-links a{font-weight:650}
+.ec footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted)}
+@media(max-width:750px){.ec .shell{width:min(100% - 30px,1090px)}.ec .grid2,.ec .grid3,.ec .readout{grid-template-columns:1fr}.ec .hero{padding:40px 0}.ec .section{padding:38px 0}}
+</style>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body class="home ec">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell header-inner">
+<nav class="nav navlinks" aria-label="Main navigation"><a href="/#current">Current work</a><a href="/#research">Research</a><a href="/rlt/">Technical RLT</a><a href="/cross-fro/">Cross-FRO</a><a href="/diy/">DIY</a><a href="/about.html">About FRO</a><a href="/#audits">Earlier work</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="true">☼ Light</button></nav>
+<a class="brand" href="/" aria-label="RLT-FRO home">RLT<span>-FRO</span></a></div></header>
+<main id="main">
+<section class="hero"><div class="shell">
+<span class="kicker">Mathematics · Combinatorics · RLT-EC-001</span>
+<h1>How many? <span class="accent">What was proved?</span></h1>
+<p class="hero-subtitle">Stanley's enumerative combinatorics, Axiom's Lean formalization and the meaning of counting.</p>
+<p class="hero-body">Axiom Math has published a substantial Lean formalization of Richard P. Stanley's <em>Enumerative Combinatorics</em>. This page introduces its mathematics and identifies what a kernel check, a source comparison and an actual observation can each establish.</p>
+<div class="actions"><a class="primary" href="#math">Explore the mathematics ↓</a><a class="secondary" href="#release">Formalization details</a><a class="secondary" href="https://github.com/AxiomMath/EnumerativeCombinatorics">Published source ↗</a></div>
+<p class="meta">December 11, 2026 · Source-based RLT science reading page · No independent proof replay performed</p>
+<div class="readout">
+<article><b>2 volumes</b><span>Stanley's main text, as described by Axiom</span></article>
+<article><b>2,766</b><span>Blueprint entries stated in Axiom's announcement; scope to be reconciled</span></article>
+<article><b>≈200k</b><span>Lean source lines reported in the announcement, not a count of verified theorems</span></article>
+</div></div></section>
+<section class="section" id="math"><div class="shell">
+<span class="eyebrow">Science reading points</span><h2>Counting requires a definition of what counts</h2>
+<p class="section-intro">The mathematical question “How many?” begins by specifying the objects and when two outcomes count as different. An identical integer can describe different objects without making those objects physically identical.</p>
+<div class="grid3">
+<article class="panel"><span class="tagline">Permutations</span><h3>How many orders?</h3><div class="math">\[n!=n(n-1)\cdots2\cdot1\]</div><p>A deck of 52 distinct cards has \(52!\) possible orders. Whether any particular ordering occurred is a separate observation.</p></article>
+<article class="panel"><span class="tagline">Combinations</span><h3>How many selections?</h3><div class="math">\[\binom nk=\frac{n!}{k!(n-k)!}\]</div><p>For a set of \(n\) distinct objects, the formula counts subsets of size \(k\), without ordering them.</p></article>
+<article class="panel"><span class="tagline">Generating functions</span><h3>How many at each size?</h3><div class="math">\[G(x)=\sum_{n\geq0}a_nx^n\]</div><p>Coefficients \(a_n\) encode counts of specified objects. The definition of those objects is indispensable.</p></article>
+</div>
+<div class="note"><strong>RLT reading point:</strong> Two oxygen atoms and two human beings can both be represented by \(1+1=2\). This establishes the same arithmetic relationship, not a physical equivalence of atoms and people. Neither the equation nor a formal proof substitutes for the observation of the counted objects.</div>
+</div></section>
+<section class="section" id="release"><div class="shell">
+<span class="eyebrow">Axiom Math · Public formalization</span><h2>A formally checkable mathematical library</h2>
+<p>Axiom's public repository identifies the formalization of the main text of Volume 1 (second edition, Chapters 1–4) and Volume 2 (Chapters 5–7 and appendices to Chapter 7). Exercises are outside the recorded scope.</p>
+<div class="grid2">
+<article class="panel"><span class="tagline">Upstream description</span><h3>Book-to-Lean traceability</h3><p>The published <code>formalization.yaml</code> describes <strong>910 definitions and results</strong>, restated as <strong>957 challenge statements</strong>, and <strong>2,598 tagged book entries</strong>. Its website and announcement use a broader blueprint-entry count. A count reconciliation is a verification task, not an assumed defect.</p><p>The author named in the manifest is Colin Defant; Axiom states that a mathematician reviewed statements against the book before proofs were generated.</p></article>
+<article class="panel"><span class="tagline">Mechanically checked claims</span><h3>Kernel and comparator</h3><p>The public repository provides <code>Challenge/Basic.lean</code>, a comparator configuration, and a pinned Lean 4.33.0 toolchain. Its self-assessment reports zero <code>sorry</code> in the completed library and the standard axioms <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>.</p><p>The formal challenge contains statements requiring proof; placeholders within that challenge are not themselves evidence that the main library depends on admitted theorems.</p></article>
+</div>
+<p class="small">Public source snapshot: <a href="https://github.com/AxiomMath/EnumerativeCombinatorics/tree/21382f1a5df31de0b713e59fd2bd0f8318cd6bfa">upstream commit 21382f1 (December 4, 2026)</a>. All build, comparator and axiom claims above are upstream reports; no separate RLT execution is claimed.</p>
+</div></section>
+<section class="section" id="cases"><div class="shell">
+<span class="eyebrow">Selected proof reading points</span><h2>Three concrete mathematical relationships</h2>
+<div class="grid3">
+<article class="panel"><span class="tagline">Vol. 1 · Prop. 3.7.1</span><h3>Möbius inversion</h3><p>Recover one collection of values from cumulative information over a partially ordered set. A Lean theorem must be read with its exact poset, finiteness and algebraic assumptions.</p><a href="https://github.com/AxiomMath/EnumerativeCombinatorics">Inspect formal source →</a></article>
+<article class="panel"><span class="tagline">Vol. 2 · Thm. 5.4.2</span><h3>Lagrange inversion</h3><p>Extract coefficients of implicitly specified formal power series. Its source equivalence depends on precisely stated power-series and coefficient conventions.</p><a href="https://github.com/AxiomMath/EnumerativeCombinatorics">Inspect formal source →</a></article>
+<article class="panel"><span class="tagline">Vol. 2 · Cor. 7.21.6</span><h3>Hook-length formula</h3><p>Counts standard Young tableaux of a partition shape \(\lambda\):</p><div class="math">\[f^\lambda=\frac{|\lambda|!}{\prod_{u\in\lambda}h(u)}\]</div><p>A combinatorial count is a theorem within its defined structures, not a physical measurement.</p></article>
+</div></div></section>
+<section class="section" id="boundary"><div class="shell">
+<span class="eyebrow">RLT evidence boundaries</span><h2>Proof, interpretation and observation</h2>
+<div class="grid2">
+<article class="panel"><h3>What Lean checks</h3><p>A proof term is accepted for its exact elaborated proposition within its trusted formal framework. A successful kernel check does not independently compare the formal statement with every sentence of the source textbook.</p></article>
+<article class="panel"><h3>What source fidelity checks</h3><p>Confirm that the theorem's meaning matches its designated definition, proposition or theorem in the original text, including assumptions, conventions and scope. This is an additional mathematical-reading obligation.</p></article>
+<article class="panel"><h3>What a reproducibility check adds</h3><p>Pin the repository, Lean version, dependencies and comparator configuration, then run and record the actual outcomes. This page contains no such RLT run or verdict.</p></article>
+<article class="panel"><h3>What physical correspondence needs</h3><p>If mathematics is applied to oxygen, people, cards or any real-world system, the objects, measurements and uncertainty require evidence independent of a formal deduction.</p></article>
+</div>
+<p class="note"><strong>Status:</strong> A source-based mathematical introduction, not a new RLT proof, not an audit verdict and not an endorsement by Axiom, Stanley or Ken Ono. A deeper repository audit can be opened separately if the published challenge becomes a priority.</p>
+<div class="source-links">
+<a href="https://enumerativecombinatorics.axiommath.ai/">Axiom interactive blueprint ↗</a>
+<a href="https://github.com/AxiomMath/EnumerativeCombinatorics">Axiom GitHub source ↗</a>
+<a href="https://github.com/AxiomMath/EnumerativeCombinatorics/blob/main/formalization.yaml">Formalization manifest ↗</a>
+<a href="https://math.mit.edu/~rstan/ec/">Stanley book source ↗</a>
+<a href="/RLT-LEAN-001/">How Lean checks proofs →</a>
+<a href="/rlt/">RLT methodology →</a>
+</div></div></section>
+</main>
+<footer><div class="shell"><span>RLT-FRO · Reading Level Test · PiπΠ</span><div class="footer-links"><a href="/">Home</a><a href="/rlt/">Technical RLT</a><a href="/#research">Research</a></div></div></footer>
+<script>(function(){const b=document.getElementById('theme-toggle');const root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}let start='dark';try{const saved=localStorage.getItem('rlt-theme');if(saved==='light'||saved==='dark')start=saved}catch(e){}set(start);b.addEventListener('click',function(){const next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script>
+</body></html>
