@@ -30,7 +30,11 @@
           "url": "https://github.com/lanyonai/CompressibleEuler/issues/5"
         }
       ],
-      "accent": "gold"
+      "accent": "gold",
+      "featured_at": "2026-12-10",
+      "featured_label": "Latest independently reproduced milestone",
+      "featured_summary": "RLT-LANYON-001A–D: independent VPS replays passed across all four stages. 001D checks 211 Lean theorems, closes five mathematical obligations and verifies hyperbolicity criteria in 11 coordinate directions. Arbitrary-direction proofs and C floating-point correspondence remain open.",
+      "featured_href": "/RLT-LANYON-001/"
     },
     {
       "id": "rlt-marqov-001",
