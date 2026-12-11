@@ -7,23 +7,23 @@
   "entries": [
     {
       "id": "rlt-lanyon-001",
-      "title": "Lanyon — Euler verification, correspondence and admissibility",
-      "subtitle": "RLT-LANYON-001A–C · Six Euler models · Lean 4",
-      "description": "001A reproduces 156 upstream Lean theorems and adds 32 strengthened declarations (independent VPS PASS). 001B mechanically compares 496 expression positions across six Euler models: 484 matched wherever counterparts exist, 0 expression mismatches, 392 kernel-checked Racket→Lean equalities; numerical semantics remain separate. 001C generates 18 formal validity predicates and reports 51 kernel-checked declarations; for compressible 1D, real diagonalizability under published validity is equivalent to positive pressure.",
+      "title": "Lanyon — Euler mathematical verification through 001D",
+      "subtitle": "RLT-LANYON-001A–D · Six Euler models · 11 directions",
+      "description": "Independent VPS replays PASS at original 001A, 001B, 001C commits and final 001D commit 0f96e71. 001B validates symbolic correspondence across six models (392 Lean equalities); 001C formalizes validity assumptions; 001D kernel-checks 211 theorems, proves all five outstanding 001C mathematical obligations and ten multidimensional flux derivatives, with exact real-diagonalizability conditions under published validity.",
       "url": "/RLT-LANYON-001/",
-      "status": "December 10: 001A independent VPS PASS; 001B and 001C fresh-clone development PASS, independent VPS replays pending. Upstream issue #5 open. Physical validation and Lean→C refinement not established.",
+      "status": "December 10: 001A–001D independent VPS replay PASS, including 001D full regression, SymPy oracle, 9 mutation runs and standard-axiom audit. OPEN: arbitrary-direction proof, density-zero boundary, floating-point implementation and physical validation. Upstream issue #5 open.",
       "repositories": [
         {
-          "name": "Research branch (001C)",
-          "url": "https://github.com/thinkthoughts/CompressibleEuler/tree/2b7d23d/rlt-lanyon"
+          "name": "001D research at independently replayed commit",
+          "url": "https://github.com/thinkthoughts/CompressibleEuler/tree/0f96e71/rlt-lanyon"
         },
         {
-          "name": "001B correspondence report",
+          "name": "001D mathematical report",
+          "url": "https://github.com/thinkthoughts/CompressibleEuler/blob/0f96e71/rlt-lanyon/reports/RLT-LANYON-001D.md"
+        },
+        {
+          "name": "001B correspondence",
           "url": "https://github.com/thinkthoughts/CompressibleEuler/blob/47b8d4e/rlt-lanyon/reports/RLT-LANYON-001B.md"
-        },
-        {
-          "name": "001C validity report",
-          "url": "https://github.com/thinkthoughts/CompressibleEuler/blob/2b7d23d/rlt-lanyon/reports/RLT-LANYON-001C.md"
         },
         {
           "name": "Upstream issue #5",
