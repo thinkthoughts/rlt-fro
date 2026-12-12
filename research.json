@@ -11,7 +11,7 @@
       "subtitle": "RLT-GI-002 · Numerical mathematics · Julia · Lean",
       "description": "68 baseline tests, 94 candidate tests, 14 Lean theorems and 3 RLT registrations; 12/13 original VPS gates. Two numerical files differed and are investigated in GI-003.",
       "url": "/RLT-GI-002/",
-      "status": "December 11: 12/13 original VPS gates; comparison failure preserved; independent VPS archive published.",
+      "status": "December 11: 12/13 original VPS gates; comparison failure preserved; independent VPS archive published. Upstream documentation PR #15 open; exact candidate documentation build pending.",
       "repositories": [
         {
           "name": "Pinned research evidence",
@@ -24,6 +24,10 @@
         {
           "name": "Permanent independent VPS archive",
           "url": "https://github.com/thinkthoughts/GeometricInference.jl/tree/6031c7aaf0b31a2aa9e8f4575a9fbab47ad5a4f5/research/rlt-gi-002/evidence/independent-vps"
+        },
+        {
+          "name": "Upstream documentation PR #15",
+          "url": "https://github.com/planning-with-geometry/GeometricInference.jl/pull/15"
         }
       ],
       "accent": "gold"
@@ -34,7 +38,7 @@
       "subtitle": "RLT-GI-003 · Numerical mathematics · Julia · Lean",
       "description": "Controlled BLAS attribution, 6,816 regression assertions, 11 Lean theorems, 3 RLT registrations and 21 detected corruptions. 17 gates satisfied across two VPS execution records.",
       "url": "/RLT-GI-003/",
-      "status": "December 11: 16/17 full VPS replay plus separate Node 22 PASS; independent VPS archive published.",
+      "status": "December 11: 16/17 full VPS replay plus separate Node 22 PASS; independent VPS archive published. Upstream documentation PR #15 open; exact candidate documentation build pending.",
       "repositories": [
         {
           "name": "Pinned research evidence",
@@ -47,6 +51,10 @@
         {
           "name": "Permanent independent VPS archive",
           "url": "https://github.com/thinkthoughts/GeometricInference.jl/tree/6031c7aaf0b31a2aa9e8f4575a9fbab47ad5a4f5/research/rlt-gi-003/evidence/independent-vps"
+        },
+        {
+          "name": "Upstream documentation PR #15",
+          "url": "https://github.com/planning-with-geometry/GeometricInference.jl/pull/15"
         }
       ],
       "accent": "gold"
@@ -492,7 +500,7 @@
       "subtitle": "RLT-SCB-002",
       "description": "Three-file candidate restores schema-valid stub outputs and scoring.",
       "url": "/RLT-SCB-002/",
-      "status": "Operator-reported VPS 60/60; same-environment byte identity PASS; cross-environment identity FAIL; upstream submission pending.",
+      "status": "Operator-reported VPS 60/60; same-environment byte identity PASS; cross-environment identity FAIL; upstream PR #1 open, mergeable and unmerged as of December 11.",
       "repositories": [
         {
           "name": "Research fork",
@@ -501,6 +509,10 @@
         {
           "name": "Upstream",
           "url": "https://github.com/Jayapreethi/scientific-correctness-benchmark"
+        },
+        {
+          "name": "Upstream PR #1",
+          "url": "https://github.com/Jayapreethi/scientific-correctness-benchmark/pull/1"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observed": "2026-12-10",
+  "observed": "2026-12-11",
   "policy": {
     "In progress": "Preparing, testing, or draft PR not ready for review.",
     "Not acknowledged": "Non-draft contribution submitted; no substantive maintainer acknowledgment recorded in checked public upstream records.",
@@ -11,6 +11,20 @@
     "Closed — unmerged": "GitHub PR is closed without merge. This is a repository state, not evidence of a maintainer rejection."
   },
   "records": [
+    {
+      "id": "RLT-GI-002-STRANG",
+      "repository": "planning-with-geometry/GeometricInference.jl",
+      "title": "Clarify Strang composition and Euler substep accuracy",
+      "commit": "c2b6a524c0abe23441cc14f19bae3fecde5904df",
+      "pr": "https://github.com/planning-with-geometry/GeometricInference.jl/pull/15",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "mergeable": true,
+      "observed": "2026-12-11",
+      "observation": "Open, mergeable, non-draft, one documentation file changed; initial CI action_required. No maintainer acceptance claimed.",
+      "verification": "GI-002 independent VPS convergence replay and checked polynomial relationships; original comparison failure preserved and investigated in GI-003. Exact candidate documentation build not independently replayed."
+    },
     {
       "id": "RT-6D",
       "repository": "CWorthy-ocean/roms-tools",
@@ -420,6 +434,20 @@
       "observed": "2026-12-09",
       "observation": "GitHub confirms open, mergeable, unmerged. No upstream acceptance established.",
       "mergeable": true
+    },
+    {
+      "id": "RLT-SCB-002",
+      "repository": "Jayapreethi/scientific-correctness-benchmark",
+      "title": "Make the offline stub emit schema-valid verdicts so dry runs exercise scoring",
+      "commit": "75c15732ac639524fee60c8df91b7529dae179b8",
+      "pr": "https://github.com/Jayapreethi/scientific-correctness-benchmark/pull/1",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "mergeable": true,
+      "observed": "2026-12-11",
+      "observation": "Open, unmerged; maintainer acceptance not established.",
+      "verification": "Operator-reported 60/60 tests; same-environment identity PASS, cross-environment identity FAIL; no model performance claim."
     }
   ]
 }
