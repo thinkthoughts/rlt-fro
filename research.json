@@ -63,7 +63,7 @@
       "accent": "gold",
       "description": "Source-based mathematical introduction to Stanley's enumerative combinatorics and Axiom's Lean library, distinguishing combinatorial counting, formal proof, book-to-statement fidelity and real-world evidence.",
       "url": "/RLT-EC-001/",
-      "status": "December 11, 2026: science page published from upstream sources; no independent Lean build, comparator execution or mathematical audit verdict claimed.",
+      "status": "December 11, 2026: science page published; research fork pinned at upstream commit 21382f1, no independent Lean build, comparator replay or verification verdict yet.",
       "repositories": [
         {
           "name": "Axiom formalization source",
@@ -76,6 +76,10 @@
         {
           "name": "Stanley original books",
           "url": "https://math.mit.edu/~rstan/ec/"
+        },
+        {
+          "name": "RLT research fork — unchanged upstream baseline",
+          "url": "https://github.com/thinkthoughts/EnumerativeCombinatorics"
         }
       ]
     },
