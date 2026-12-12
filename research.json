@@ -11,7 +11,7 @@
       "subtitle": "RLT-GI-002 · Numerical mathematics · Julia · Lean",
       "description": "68 baseline tests, 94 candidate tests, 14 Lean theorems and 3 RLT registrations; 12/13 original VPS gates. Two numerical files differed and are investigated in GI-003.",
       "url": "/RLT-GI-002/",
-      "status": "December 11: 12/13 original VPS gates; comparison failure preserved.",
+      "status": "December 11: 12/13 original VPS gates; comparison failure preserved; independent VPS archive published.",
       "repositories": [
         {
           "name": "Pinned research evidence",
@@ -20,6 +20,10 @@
         {
           "name": "Assessment",
           "url": "https://github.com/thinkthoughts/GeometricInference.jl/tree/7281ee51a924ecfdb1ccdd94054532501dc9fe51/research/rlt-gi-002/ASSESSMENT.md"
+        },
+        {
+          "name": "Permanent independent VPS archive",
+          "url": "https://github.com/thinkthoughts/GeometricInference.jl/tree/6031c7aaf0b31a2aa9e8f4575a9fbab47ad5a4f5/research/rlt-gi-002/evidence/independent-vps"
         }
       ],
       "accent": "gold"
@@ -30,7 +34,7 @@
       "subtitle": "RLT-GI-003 · Numerical mathematics · Julia · Lean",
       "description": "Controlled BLAS attribution, 6,816 regression assertions, 11 Lean theorems, 3 RLT registrations and 21 detected corruptions. 17 gates satisfied across two VPS execution records.",
       "url": "/RLT-GI-003/",
-      "status": "December 11: 16/17 full VPS replay plus separate Node 22 PASS; raw VPS archive local.",
+      "status": "December 11: 16/17 full VPS replay plus separate Node 22 PASS; independent VPS archive published.",
       "repositories": [
         {
           "name": "Pinned research evidence",
@@ -39,6 +43,10 @@
         {
           "name": "Assessment",
           "url": "https://github.com/thinkthoughts/GeometricInference.jl/tree/36d0928952b08783aa642c28808afd69b89f84c4/research/rlt-gi-003/ASSESSMENT.md"
+        },
+        {
+          "name": "Permanent independent VPS archive",
+          "url": "https://github.com/thinkthoughts/GeometricInference.jl/tree/6031c7aaf0b31a2aa9e8f4575a9fbab47ad5a4f5/research/rlt-gi-003/evidence/independent-vps"
         }
       ],
       "accent": "gold"
