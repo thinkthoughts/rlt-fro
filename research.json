@@ -6,6 +6,63 @@
   },
   "entries": [
     {
+      "id": "rlt-law-001",
+      "title": "Independent computational law verification",
+      "subtitle": "Computational law · Lean · RLT",
+      "description": "396 written theorems; 8,203 differential cases; 86/86 checksums reproduced.",
+      "url": "/RLT-LAW-001/",
+      "status": "Independent VPS replay; legal validation not run; separate kernel blocked.",
+      "repositories": [
+        {
+          "name": "Pinned evidence",
+          "url": "https://github.com/thinkthoughts/lean-tr-law/tree/fe056b62d6c1f99886f844a6fc78d25df3aa963e/research/law-001"
+        },
+        {
+          "name": "Upstream PR #2",
+          "url": "https://github.com/pCwOrM/lean-tr-law/pull/2"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
+      "id": "rlt-law-002",
+      "title": "Upstream evolution and audit integrity",
+      "subtitle": "Computational law · Lean · RLT",
+      "description": "443 written theorems; 17/17 patched adversarial classifications; 27/27 v0.5.0 integration tests.",
+      "url": "/RLT-LAW-002/",
+      "status": "110/111 checksums; metadata difference; PR #2 open.",
+      "repositories": [
+        {
+          "name": "Pinned evidence",
+          "url": "https://github.com/thinkthoughts/lean-tr-law/tree/e3be451adbe3c3075fc6942de92f011a4a08e512/research/law-002"
+        },
+        {
+          "name": "Upstream PR #2",
+          "url": "https://github.com/pCwOrM/lean-tr-law/pull/2"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
+      "id": "acl",
+      "title": "Auditable Computational Law",
+      "subtitle": "Computational law · Lean · RLT",
+      "description": "Turkey as a specified example; source, proof, audit and correspondence boundaries.",
+      "url": "/ACL/",
+      "status": "Proposed research methodology; no formal partnership claimed.",
+      "repositories": [
+        {
+          "name": "Pinned evidence",
+          "url": "https://github.com/thinkthoughts/lean-tr-law/tree/e3be451adbe3c3075fc6942de92f011a4a08e512/research/law-002"
+        },
+        {
+          "name": "Upstream PR #2",
+          "url": "https://github.com/pCwOrM/lean-tr-law/pull/2"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
       "id": "rlt-gi-002",
       "title": "GeometricInference — Independent numerical verification",
       "subtitle": "RLT-GI-002 · Numerical mathematics · Julia · Lean",

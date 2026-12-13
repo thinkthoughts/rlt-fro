@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observed": "2026-12-11",
+  "observed": "2026-12-12",
   "policy": {
     "In progress": "Preparing, testing, or draft PR not ready for review.",
     "Not acknowledged": "Non-draft contribution submitted; no substantive maintainer acknowledgment recorded in checked public upstream records.",
@@ -11,6 +11,20 @@
     "Closed — unmerged": "GitHub PR is closed without merge. This is a repository state, not evidence of a maintainer rejection."
   },
   "records": [
+    {
+      "id": "RLT-LAW-PR-001",
+      "repository": "pCwOrM/lean-tr-law",
+      "title": "Strictly parse and reconcile axiom reports",
+      "commit": "ed096d2cd883d91096a60927c6f3daa9b5530853",
+      "pr": "https://github.com/pCwOrM/lean-tr-law/pull/2",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "mergeable": true,
+      "observed": "2026-12-12",
+      "observation": "Open and mergeable at submission observation; CI action_required; no acceptance claimed.",
+      "verification": "27/27 v0.5.0 integration tests; 17/17 patched adversarial report classifications; 110/111 RLT-LAW-002 artifact checksums, sole mismatch environment metadata."
+    },
     {
       "id": "RLT-GI-002-STRANG",
       "repository": "planning-with-geometry/GeometricInference.jl",

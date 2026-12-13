@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Auditable Computational Law: Turkey as a Specified Example">
+<title>ACL | RLT-FRO</title><link rel="canonical" href="https://rlt-fro.now/ACL/">
+<link rel="stylesheet" href="/styles/site.css"><link rel="stylesheet" href="/styles/home.css">
+<link rel="alternate" type="application/rss+xml" title="RLT-FRO research" href="/feed.xml">
+<style>
+.research-page .hero h1{font-size:clamp(2.2rem,5vw,4rem);overflow-wrap:anywhere}
+.research-page .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+.research-page .fact:nth-child(3n){border-right:0}
+.research-page .fact:nth-child(n+4){border-top:1px solid var(--line)}
+.research-page .identity{overflow-wrap:anywhere}
+.research-page .section{padding-bottom:28px}
+.research-page .project{min-width:0}
+.research-page .section > .project + .project{margin-top:16px}
+.research-page pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:760px){
+.research-page .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.research-page .fact:nth-child(3){border-right:1px solid var(--line)}
+.research-page .fact:nth-child(2n){border-right:0}
+.research-page .fact:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+</head>
+<body class="home research-page"><a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell header-inner"><nav class="nav navlinks" aria-label="Main navigation">
+<a href="/#current">Current work</a><a href="/#research">Research</a><a href="/rlt/">Technical RLT</a>
+<a href="/cross-fro/">Cross-FRO</a><a href="/about.html">About FRO</a>
+<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">◐ Theme</button>
+</nav><a class="brand" href="/">RLT<span>-FRO</span></a></div></header>
+<main class="shell" id="main">
+<section class="hero"><span class="kicker">Auditable Computational Law · Türkiye · December 12, 2026</span><h1><span class="accent">ACL</span></h1><p class="hero-subtitle">Auditable Computational Law: Turkey as a Specified Example</p><p class="hero-body">What legislation says, what a computational model represents, what a kernel proves and what the available evidence establishes are distinct questions.</p><p><span class="state">Proposed research methodology · two independently replayed assessments</span></p><div class="actions"><a class="primary" href="/RLT-LAW-001/">Baseline research →</a><a class="secondary" href="/RLT-LAW-002/">Audit integrity</a><a class="secondary" href="https://github.com/pCwOrM/lean-tr-law/pull/2">Upstream contribution</a></div><div class="facts"><div class="fact"><strong>01</strong><span>Source identity</span></div><div class="fact"><strong>02</strong><span>Formal correspondence</span></div><div class="fact"><strong>03</strong><span>Kernel verification</span></div><div class="fact"><strong>04</strong><span>Audit integrity</span></div><div class="fact"><strong>05</strong><span>Independent reproduction</span></div><div class="fact"><strong>06</strong><span>Practical applicability</span></div></div></section><section class="section"><div class="section-head"><h2>From arithmetic to law</h2></div><article class="project"><h3>Specified relationships</h3><p>(1 + 1) × 3 × 5 = 30 under ordinary natural-number arithmetic. A formal proof constrains what follows from specified conventions; it does not establish that thirty objects exist. ACL applies this distinction to written legislation, encoded relationships and recorded circumstances.</p></article><article class="project"><h3>Türkiye as the specified example</h3><p><a href="https://github.com/pCwOrM/lean-tr-law">lean-tr-law</a> provides a concrete Lean 4 implementation. The general ACL methodology is not jurisdiction-specific. Source authenticity, temporal applicability and interpretive choices require separate evidence and qualified expertise.</p></article><article class="project"><h3>Audit the audit</h3><p>A valid proof and an accurate report of that proof are separate obligations. RLT-LAW-002 reproduced a report parser defect with actual Lean output, then tested a correction against adversarial cases.</p></article></section><section class="section"><div class="section-head"><h2>Research records</h2></div><article class="project"><h3>RLT-LAW-001</h3><p><a href="/RLT-LAW-001/">Independent baseline</a>: 396 written theorems, 8,203 differential cases, 86/86 replay checksums. Qualified legal validation not performed.</p></article><article class="project"><h3>RLT-LAW-002</h3><p><a href="/RLT-LAW-002/">Upstream evolution</a>: 443 written theorems; 110/111 artifact checksums matched, sole difference environment metadata. <a href="https://github.com/pCwOrM/lean-tr-law/pull/2">PR #2</a> submitted, acceptance pending.</p></article></section><section class="section"><div class="section-head"><h2>Practical scope</h2></div><article class="project"><h3>Research and deployment</h3><p>Candidate uses include date-aware statutory calculators, source-grounded citation checking and audit APIs. Production readiness, customer traction and legal suitability have not been established. The term ACL is used here as a proposed research direction, not a claim of naming priority.</p></article></section><section class="section"><div class="section-head"><h2>Attribution and boundary</h2></div><article class="project"><h3>Independent research</h3><p>Original formalization: Volkan and lean-tr-law contributors; adapted CC0 work attributed at file level according to upstream NOTICE. Research direction: Dan Hawkley / RLT-FRO. Claude assisted implementation and assessment; ChatGPT assisted review and publication. Independent VPS executions are operator-reported. No formal partnership, legal advice, or qualified legal validation is claimed. <a href="/attribution/">Attribution policy →</a></p></article></section></main><footer><div class="shell"><span>RLT-FRO · Reading Level Test · independent research</span><div class="footer-links"><a href="/#research">Research</a><a href="/contributions.json">Contribution register</a><a href="https://focused-research.now/">Focused Research</a></div></div></footer>
+<script>(function(){const b=document.getElementById('theme-toggle');const root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}let start='light';try{const saved=localStorage.getItem('rlt-theme');if(saved==='light'||saved==='dark')start=saved}catch(e){}set(start);b.addEventListener('click',function(){const next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script>
+</body></html>
