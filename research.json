@@ -20,6 +20,14 @@
         {
           "name": "Upstream PR #2",
           "url": "https://github.com/pCwOrM/lean-tr-law/pull/2"
+        },
+        {
+          "name": "Upstream public peer-review attribution",
+          "url": "https://pcworm.github.io/lean-tr-law/vitrin.html"
+        },
+        {
+          "name": "Merged revision CI (success)",
+          "url": "https://github.com/pCwOrM/lean-tr-law/actions/runs/49086530965"
         }
       ],
       "accent": "gold"
@@ -30,7 +38,7 @@
       "subtitle": "Computational law · Lean · RLT",
       "description": "443 written theorems; 17/17 patched adversarial classifications; 27/27 v0.5.0 integration tests.",
       "url": "/RLT-LAW-002/",
-      "status": "110/111 checksums; metadata difference; PR #2 open.",
+      "status": "110/111 checksums; metadata difference; PR #2 merged December 13.",
       "repositories": [
         {
           "name": "Pinned evidence",
@@ -39,6 +47,14 @@
         {
           "name": "Upstream PR #2",
           "url": "https://github.com/pCwOrM/lean-tr-law/pull/2"
+        },
+        {
+          "name": "Upstream public peer-review attribution",
+          "url": "https://pcworm.github.io/lean-tr-law/vitrin.html"
+        },
+        {
+          "name": "Merged revision CI (success)",
+          "url": "https://github.com/pCwOrM/lean-tr-law/actions/runs/49086530965"
         }
       ],
       "accent": "gold"
@@ -49,7 +65,7 @@
       "subtitle": "Computational law · Lean · RLT",
       "description": "Turkey as a specified example; source, proof, audit and correspondence boundaries.",
       "url": "/ACL/",
-      "status": "Proposed research methodology; no formal partnership claimed.",
+      "status": "Proposed research methodology; PR #2 merged December 13; no formal partnership claimed.",
       "repositories": [
         {
           "name": "Pinned evidence",
@@ -58,6 +74,14 @@
         {
           "name": "Upstream PR #2",
           "url": "https://github.com/pCwOrM/lean-tr-law/pull/2"
+        },
+        {
+          "name": "Upstream public peer-review attribution",
+          "url": "https://pcworm.github.io/lean-tr-law/vitrin.html"
+        },
+        {
+          "name": "Merged revision CI (success)",
+          "url": "https://github.com/pCwOrM/lean-tr-law/actions/runs/49086530965"
         }
       ],
       "accent": "gold"
