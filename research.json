@@ -6,6 +6,29 @@
   },
   "entries": [
     {
+      "id": "rlt-lemma-001",
+      "title": "LemmaPilot — Reciprocal verification of agent-generated mathematics",
+      "subtitle": "RLT-LEMMA-001 · Lean · Independent RLT kernel · DIY",
+      "description": "14/14 same-machine fresh-clone replay steps; formal harness-to-upstream correspondence; 25/26 preregistered adversarial outcomes; ten RLT component certificates and seven negative controls.",
+      "url": "/RLT-LEMMA-001/",
+      "status": "Evidence published December 13; external reviewer replay pending. Proposed no-double-write theorem and formal two-system bridge remain open.",
+      "repositories": [
+        {
+          "name": "Pinned evidence",
+          "url": "https://github.com/thinkthoughts/LemmaPilot-evidence/tree/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001"
+        },
+        {
+          "name": "Assessment",
+          "url": "https://github.com/thinkthoughts/LemmaPilot-evidence/blob/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/ASSESSMENT.md"
+        },
+        {
+          "name": "Reciprocal review",
+          "url": "https://github.com/thinkthoughts/LemmaPilot-evidence/blob/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/RECIPROCAL.md"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
       "id": "rlt-law-001",
       "title": "Independent computational law verification",
       "subtitle": "Computational law · Lean · RLT",
