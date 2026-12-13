@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "rlt-lemma-001",
+  "purpose": "Independent reciprocal review of LemmaPilot A026225 evidence and RLT component certificates",
+  "status": "external_review_pending",
+  "revision": "e4b80e597c2ba4b6d4e38457ab8f375340edf70c",
+  "repository": "https://github.com/thinkthoughts/LemmaPilot-evidence",
+  "evidence": "https://github.com/thinkthoughts/LemmaPilot-evidence/tree/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/",
+  "documents": {
+    "ASSESSMENT.md": "https://github.com/thinkthoughts/LemmaPilot-evidence/blob/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/ASSESSMENT.md",
+    "RECIPROCAL.md": "https://github.com/thinkthoughts/LemmaPilot-evidence/blob/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/RECIPROCAL.md",
+    "REPLAY.md": "https://github.com/thinkthoughts/LemmaPilot-evidence/blob/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/REPLAY.md",
+    "MANIFEST.sha256": "https://github.com/thinkthoughts/LemmaPilot-evidence/blob/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/MANIFEST.sha256",
+    "MEETING.md": "https://github.com/thinkthoughts/LemmaPilot-evidence/blob/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/MEETING.md",
+    "CORRESPONDENCE.md": "https://github.com/thinkthoughts/LemmaPilot-evidence/blob/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/CORRESPONDENCE.md",
+    "ADVERSARIAL.md": "https://github.com/thinkthoughts/LemmaPilot-evidence/blob/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/ADVERSARIAL.md",
+    "COMPRESSION.md": "https://github.com/thinkthoughts/LemmaPilot-evidence/blob/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/COMPRESSION.md",
+    "RLT.md": "https://github.com/thinkthoughts/LemmaPilot-evidence/blob/e4b80e597c2ba4b6d4e38457ab8f375340edf70c/research/rlt-lemma-001/RLT.md"
+  },
+  "workflow": "https://rlt-fro.now/diy/verification/",
+  "reviewOutcomes": [
+    "ACCEPT",
+    "REJECT",
+    "BLOCKED",
+    "NOT_RUN"
+  ],
+  "executionOutcomes": [
+    "PASS",
+    "FAIL",
+    "BLOCKED",
+    "NOT_RUN"
+  ],
+  "limitations": [
+    "same-operator same-machine fresh-clone replay",
+    "full theorem outside RLT language",
+    "general no-double-write theorem open",
+    "external reviewer acceptance pending",
+    "underlying agent not assessed"
+  ],
+  "reviewRecordFields": [
+    "claim",
+    "revision",
+    "outcome",
+    "evidence",
+    "limitations",
+    "reviewer_role",
+    "environment"
+  ],
+  "executionPolicy": "Inspect scripts before isolated execution. No automatic acceptance or release authority. Preserve dissent."
+}
