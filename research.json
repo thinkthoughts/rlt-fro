@@ -11,7 +11,7 @@
       "subtitle": "Computational law · Lean · RLT",
       "description": "396 written theorems; 8,203 differential cases; 86/86 checksums reproduced.",
       "url": "/RLT-LAW-001/",
-      "status": "Independent VPS replay; legal validation not run; separate kernel blocked.",
+      "status": "Independent VPS replay complete; qualified legal review pending; full separate-kernel coverage BLOCKED.",
       "repositories": [
         {
           "name": "Pinned evidence",
@@ -38,7 +38,7 @@
       "subtitle": "Computational law · Lean · RLT",
       "description": "443 written theorems; 17/17 patched adversarial classifications; 27/27 v0.5.0 integration tests.",
       "url": "/RLT-LAW-002/",
-      "status": "110/111 checksums; metadata difference; PR #2 merged December 13.",
+      "status": "110/111 checksums matched; strict byte-identity FAIL (environment metadata); PR #2 merged December 13.",
       "repositories": [
         {
           "name": "Pinned evidence",
@@ -63,9 +63,9 @@
       "id": "acl",
       "title": "Auditable Computational Law",
       "subtitle": "Computational law · Lean · RLT",
-      "description": "Turkey as a specified example; source, proof, audit and correspondence boundaries.",
+      "description": "Turkey as a specified example; engineering statements for source identity, proof, audit and correspondence.",
       "url": "/ACL/",
-      "status": "Proposed research methodology; PR #2 merged December 13; no formal partnership claimed.",
+      "status": "Proposed research methodology; PR #2 merged December 13; independent research and upstream peer review.",
       "repositories": [
         {
           "name": "Pinned evidence",
