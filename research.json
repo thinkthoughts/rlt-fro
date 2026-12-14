@@ -374,13 +374,17 @@
       "id": "rlt-yolofs-001",
       "title": "YoloFS — Kernel bookkeeping verification",
       "subtitle": "RLT-YOLOFS-001 · Systems software",
-      "description": "Pinned source and kernel module build assessment; proposed correction for staging file-descriptor count imbalance. No module load or runtime validation.",
+      "description": "RLT identified a staging file-descriptor accounting defect and submitted regression tests. PR #6 reports 295 unit and 589 end-to-end tests passed on the RLT candidate. Upstream implemented a separate, simpler correction.",
       "url": "https://github.com/YoloFS/YoloFS/pull/6",
-      "status": "December 9: PR #6 open and mergeable; upstream acceptance pending.",
+      "status": "December 14: defect acknowledged and fixed upstream in 35f7615; PR #6 closed without merge. Independent replay of upstream fix not performed.",
       "repositories": [
         {
           "name": "PR #6",
           "url": "https://github.com/YoloFS/YoloFS/pull/6"
+        },
+        {
+          "name": "Upstream fix 35f7615",
+          "url": "https://github.com/YoloFS/YoloFS/commit/35f7615cf820f55033d641a81d35606ac32e846d"
         }
       ],
       "accent": "gold"
