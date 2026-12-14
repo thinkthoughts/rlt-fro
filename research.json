@@ -121,10 +121,10 @@
       ],
       "accent": "gold",
       "featured_at": "2026-12-13",
-      "featured_label": "Upstream accepted · independently reproduced assessments",
-      "featured_summary": "Auditable Computational Law (ACL) specifies legislative source statements, computational specifications, kernel-checked propositions and evidence statements. The axiom-report correction merged as lean-tr-law PR #2 on December 13. Independent exact merged-revision VPS replay: 51/51 tests, 495 axiom reports, zero violations. Upstream CI passed and the public peer-review log credits RLT-LAW-001/002.",
+      "featured_label": "Latest merged upstream contribution · Volkan Dagli",
+      "featured_summary": "Volkan Dagli’s lean-tr-law is a Lean 4 implementation of Turkish computational law. RLT independently assessed its verification pipeline and contributed strict multiline axiom-report parsing and declaration reconciliation. PR #2 merged December 13, 2026. Independent replay of the exact merged revision: 51/51 regression tests, 495 axiom reports, zero audit violations. Qualified legal correspondence and official-source authentication remain separate verification obligations.",
       "featured_href": "/ACL/",
-      "featured_source_url": "https://github.com/pCwOrM/lean-tr-law/pull/2",
+      "featured_source_url": "https://github.com/pCwOrM/lean-tr-law",
       "featured_note": "RLT-LAW-003A: nine evidence files sealed and published. Remaining obligations: complete separate-kernel coverage, official-source authentication and qualified legal correspondence review.",
       "featured_metrics": [
         {
@@ -143,7 +143,8 @@
           "label": "Upstream contribution",
           "value": "PR #2 · Merged"
         }
-      ]
+      ],
+      "featured_merge_at": "2026-12-13T08:20:33Z"
     },
     {
       "id": "rlt-gi-002",
