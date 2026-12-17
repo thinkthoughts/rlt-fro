@@ -6,6 +6,29 @@
   },
   "entries": [
     {
+      "id": "rlt-pact-001",
+      "title": "Pact — Verification oracles and reciprocal engineering",
+      "subtitle": "RLT-PACT-001 · Jonathan Hill · Ent · Autopoietic AI Agents",
+      "description": "915 Python test outcomes per environment; VPS 846 passed, 69 skipped; three Lean rewrite controls reproduced; stricter oracle prototype and dependency portability reviewed.",
+      "url": "/RLT-PACT-001/",
+      "status": "December 17: partial VPS reproduction; 27/27 operator-reported evidence checksums; Ent VPS unsupported; research direction open; no upstream submission.",
+      "repositories": [
+        {
+          "name": "Pinned Pact record",
+          "url": "https://github.com/thinkthoughts/pact/blob/d532ee337f9538446feee5a5e8cbbd149e48bdfc/RLT-PACT-001.md"
+        },
+        {
+          "name": "Ent record",
+          "url": "https://github.com/thinkthoughts/ent/blob/9cb190515a29629fb89764af0e29d0888b3602fc/RLT-ENT-001.md"
+        },
+        {
+          "name": "Agent source review",
+          "url": "https://github.com/thinkthoughts/autopoietic-ai-agents/blob/bd9c07400dc6404cb7c5395699d40ce5a5fb4b55/RLT-AUTO-001.md"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
       "id": "rlt-kf-001",
       "title": "Normal Form — formal verification of stationary linear filters",
       "subtitle": "RLT-KF-001 · John Holder · Lean · RLT-RV",
