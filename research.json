@@ -6,6 +6,29 @@
   },
   "entries": [
     {
+      "id": "rlt-kf-001",
+      "title": "Normal Form — formal verification of stationary linear filters",
+      "subtitle": "RLT-KF-001 · John Holder · Lean · RLT-RV",
+      "description": "John Holder identified Normal Form as the starting point in a December 17 research discussion. RLT is developing exact mathematical proofs, source correspondence and independent replay for the white-noise relay; implementation is underway and verification results are pending.",
+      "url": "/RLT-KF-001/",
+      "status": "December 17: source and two roadmaps registered; formalization underway; independent replay pending.",
+      "repositories": [
+        {
+          "name": "Pinned mathematical roadmap",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/505faf6b7b0c0abfc4aa9173033f0515d143be73/RLT-KF-001.md"
+        },
+        {
+          "name": "Pinned classifier roadmap",
+          "url": "https://github.com/thinkthoughts/KF-Classification-Application/blob/8e25060e4867ccf78d2e459270574e605c4d6f3b/RLT-KF-001.md"
+        },
+        {
+          "name": "Thesis manuscript",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/99ff3d16c88d8a65b24cc32129a87c2230d97be3/thesis/Thesis_Draft_full.md"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
       "id": "rlt-lemma-001",
       "title": "LemmaPilot — Reciprocal verification of agent-generated mathematics",
       "subtitle": "RLT-LEMMA-001 · Lean · Independent RLT kernel · DIY",
