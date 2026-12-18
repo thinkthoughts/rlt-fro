@@ -114,6 +114,6 @@
 .home #research > .project:last-child{margin-bottom:0}
 
 /* Keep adjacent research cards separate and wrap links as complete items. */
-.home .rlt-feature + .rlt-feature { margin-top: 24px; }
-.home .rlt-feature .quick-links { align-items: baseline; gap: 8px 20px; }
-.home .rlt-feature .quick-links a { margin: 0; max-width: 100%; }
+.home #current > article + article { margin-top: 24px; }
+.home #current > article .quick-links { align-items: baseline; gap: 8px 20px; }
+.home #current > article .quick-links a { margin: 0; max-width: 100%; }
