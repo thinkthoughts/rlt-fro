@@ -6,6 +6,25 @@
   },
   "entries": [
     {
+      "id": "rlt-monoclinic-003b",
+      "title": "Spherical exclusion in Lean 4",
+      "subtitle": "RLT-MONOCLINIC-003B · John A. Evans · Theorem A.2",
+      "description": "A moving-frame proof and Lean 4 formalization of Theorem A.2 in John A. Evans’s work on incompressible monoclinic solids.",
+      "url": "/RLT-MONOCLINIC-003B/",
+      "status": "Spherical case verified · VPS replay passed",
+      "repositories": [
+        {
+          "name": "Release",
+          "url": "https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean/tree/559059627898563df275395f361c882ab58d20a9/rlt/monoclinic-003b"
+        },
+        {
+          "name": "Lean theorem",
+          "url": "https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean/blob/33a481ee7f978968c83fe0db9c82b553905501b8/rlt/monoclinic-002i/Review.lean#L67"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-mcift-001",
       "title": "MCIFT — Multi-channel relationships and independent verification",
       "subtitle": "RLT-MCIFT-001 · Martin Kasala · Mathematical specifications · Engineering evidence",
