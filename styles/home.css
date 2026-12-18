@@ -112,3 +112,8 @@
    Block layout also keeps inline source links and separators on the same line. */
 .home #research > .project{display:block;margin-bottom:18px}
 .home #research > .project:last-child{margin-bottom:0}
+
+/* Keep adjacent research cards separate and wrap links as complete items. */
+.home .rlt-feature + .rlt-feature { margin-top: 24px; }
+.home .rlt-feature .quick-links { align-items: baseline; gap: 8px 20px; }
+.home .rlt-feature .quick-links a { margin: 0; max-width: 100%; }
