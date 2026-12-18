@@ -78,9 +78,9 @@
       "id": "rlt-kf-001",
       "title": "Normal Form — formal verification of stationary linear filters",
       "subtitle": "RLT-KF-001 · John Holder · Lean · RLT-RV",
-      "description": "Following the December 17 research discussion with John Holder, RLT formalized Normal Form and the floor-crossing relationship. Operator-reported independent VPS reproduction: 23/23 stages across two runs, 7/7 SDK obligations, 11/11 acceptance checksums. Reciprocal verification remains INCOMPLETE: mathematical source review pending.",
+      "description": "RLT formalized Normal Form and the floor-crossing relationship. Independent VPS reproduction passed 23/23 stages across two runs; 7/7 SDK obligations. Author reading accepted December 18, 2026; sealed evidence published. RLT-RV machine status: INCOMPLETE (7/8 mandatory VERIFIED_PASS; KF-R08 CLAIMED_PASS).",
       "url": "/RLT-KF-001/",
-      "status": "December 17: operator-reported independent VPS reproduction PASS (23/23 across two runs); acceptance checksums 11/11; RV INCOMPLETE, source review pending; raw VPS evidence not yet publicly archived.",
+      "status": "December 18: 23/23 independent VPS replay stages PASS; author reading accepted; sealed evidence published; machine RV INCOMPLETE (7/8 VERIFIED_PASS, KF-R08 CLAIMED_PASS).",
       "repositories": [
         {
           "name": "Pinned mathematical roadmap",
@@ -105,6 +105,14 @@
         {
           "name": "Reproduction commands",
           "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/75b4136c08e565343364a354ffa516c11ab36846/rlt-kf-001/README.md"
+        },
+        {
+          "name": "Published evidence report",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/fe9c1f04d77353424c83ce28f28cf061ddfd6a3f/rlt-kf-001/REPORT.md"
+        },
+        {
+          "name": "Reconciled matrix",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/fe9c1f04d77353424c83ce28f28cf061ddfd6a3f/rlt-kf-001/evidence/author-reconciliation/matrix.tsv"
         }
       ],
       "accent": "gold"
