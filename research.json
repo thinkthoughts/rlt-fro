@@ -6,6 +6,33 @@
   },
   "entries": [
     {
+      "id": "rlt-mcift-001",
+      "title": "MCIFT — Multi-channel relationships and independent verification",
+      "subtitle": "RLT-MCIFT-001 · Martin Kasala · Mathematical specifications · Engineering evidence",
+      "description": "64 binary and 729 three-status abstract gate configurations enumerated, with zero warning-hierarchy violations. Source correspondence, package and benchmark replay pending.",
+      "url": "/RLT-MCIFT-001/",
+      "status": "December 18: Initial research roadmap; abstract decision policy checked, not Python execution or physical validation. Benchmark artifact access pending.",
+      "repositories": [
+        {
+          "name": "Pinned roadmap",
+          "url": "https://github.com/thinkthoughts/MCIFT/blob/b21961c4ab039ec3f7933ef62b85dc8e727d046d/RLT-MCIFT-001.md"
+        },
+        {
+          "name": "Pinned upstream",
+          "url": "https://github.com/corpobear/MCIFT/tree/4861d291cefec07d888c6b6d6c1453dfe13e6d9c"
+        },
+        {
+          "name": "MCIFT research",
+          "url": "https://www.mcift.com/"
+        },
+        {
+          "name": "RLT RH verification",
+          "url": "https://rlt-fro.now/RLT-RH-001/"
+        }
+      ],
+      "accent": "gold"
+    },
+    {
       "id": "rlt-pact-001",
       "title": "Pact — Verification oracles and reciprocal engineering",
       "subtitle": "RLT-PACT-001 · Jonathan Hill · Ent · Autopoietic AI Agents",
