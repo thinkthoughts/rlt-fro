@@ -6,11 +6,11 @@
   },
   "entries": [
     {
-      "id": "rlt-monoclinic-003b",
-      "title": "Spherical exclusion in Lean 4",
-      "subtitle": "RLT-MONOCLINIC-003B · John A. Evans · Theorem A.2",
+      "id": "rlt-monoclinic",
+      "title": "Monoclinic solids · Theorem A.2 in Lean 4",
+      "subtitle": "RLT-MONOCLINIC · John A. Evans · Theorem A.2",
       "description": "A moving-frame proof and Lean 4 formalization of Theorem A.2 in John A. Evans’s work on incompressible monoclinic solids.",
-      "url": "/RLT-MONOCLINIC-003B/",
+      "url": "/RLT-MONOCLINIC/",
       "status": "Spherical case verified · VPS replay passed",
       "repositories": [
         {
