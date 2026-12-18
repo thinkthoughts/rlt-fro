@@ -465,11 +465,11 @@
     },
     {
       "id": "rlt-cert-001h",
-      "title": "DM3-lab — Reciprocal verification",
-      "subtitle": "RLT-CERT-001H · Mathematical certification",
-      "description": "R10 axiom-report parser: 17 regression tests and 15/15 comparative cases. Proposed reciprocal certification protocol. Separate Euler1747 referee independence gate blocked; no second referee verdict.",
-      "url": "https://github.com/thinkthoughts/DM3-lab/blob/b6e4046e6563e25fb44ee955a81ea63162350fe0/research/RLT-CERT-001/ASSESSMENT-001H.md",
-      "status": "December 9: PR #42 open and mergeable; Euler1747 second verification NOT_RUN.",
+      "title": "RLT × dm3-lab — Reciprocal verification",
+      "subtitle": "Euler 1747 · Schubert geometry · RLT-RV",
+      "description": "Independent mathematical research exchange, public R10 parser review, pinned Schubert evidence and reusable RLT verification software. Pablo's correction and four regression tests reproduced by RLT: 21/21 corrected parser tests.",
+      "url": "/RV/",
+      "status": "December 18: PR #42 under review, open and unmerged; joint Euler report publication pending mutual approval; geometric identification and external Schubert review pending.",
       "repositories": [
         {
           "name": "PR #42",
@@ -478,9 +478,25 @@
         {
           "name": "Protocol",
           "url": "https://github.com/thinkthoughts/DM3-lab/blob/89a3a8481377f076b80e4a3c0736cacf54d5287e/research/RLT-CERT-001/PROTOCOL-001F.md"
+        },
+        {
+          "name": "Earlier parser assessment",
+          "url": "https://github.com/thinkthoughts/DM3-lab/blob/b6e4046e6563e25fb44ee955a81ea63162350fe0/research/RLT-CERT-001/ASSESSMENT-001H.md"
+        },
+        {
+          "name": "Euler frozen verification specification",
+          "url": "https://github.com/TOTOGT/dm3-lab-reciprocal-verification/tree/d9f068dad6aee1ce1f974056aab7cc50c84b88c1/euler1747-reciprocal-verification/B-REVIEWER-INPUT/VERIFICATION_SPEC.md"
+        },
+        {
+          "name": "RLT-LG-007G sealed evidence",
+          "url": "https://github.com/thinkthoughts/rlt/tree/ef4a99aa58a9c7a94dca1befa6a72db6a81031de/research/lg-001/evidence/007g"
+        },
+        {
+          "name": "RLT-RV",
+          "url": "https://github.com/thinkthoughts/rlt-rv"
         }
       ],
-      "accent": "gold"
+      "accent": "blue"
     },
     {
       "id": "rlt-yolofs-001",

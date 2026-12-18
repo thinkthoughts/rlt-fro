@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="RLT-FRO and dm3-lab reciprocal research verification: Euler 1747, Schubert geometry, public evidence, review obligations and reusable verification software.">
+<title>Reciprocal Verification — RLT × DM3-lab | RLT-FRO</title>
+<link rel="canonical" href="https://rlt-fro.now/RV/">
+<link rel="stylesheet" href="/styles/site.css"><link rel="stylesheet" href="/styles/home.css">
+<link rel="alternate" type="application/rss+xml" title="RLT-FRO research" href="/feed.xml">
+<style>
+.rv .hero h1{max-width:100%;font-size:clamp(2.35rem,5vw,4.2rem);overflow-wrap:anywhere}
+.rv .hero h1 .accent{background:#142a38;border-radius:6px;padding:0 .12em}
+.rv .section{padding-bottom:28px}
+.rv .section .project{display:block;min-width:0}
+.rv .project p{font-size:.96rem;flex:none}
+.rv .project p:last-child{margin-bottom:0}
+.rv .section>.project+.project,.rv .section>.rlt-feature+.project,.rv .section>.project+.rlt-feature{margin-top:16px}
+.rv .facts{grid-template-columns:repeat(3,minmax(0,1fr));margin:22px 0}
+.rv .fact{border-top:0}.rv .fact:nth-child(3){border-right:0}
+.rv code{overflow-wrap:anywhere}
+.rv .state{margin-bottom:11px}.rv .state.draft{color:var(--warm)}
+.rv .obligations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 0}
+.rv .obligations article{border-left:2px solid var(--line);padding:0 0 0 14px}
+.rv .obligations h4{margin:0 0 6px;font-size:1rem}
+.rv .obligations p{margin:0;font-size:.94rem;color:var(--muted)}
+.rv .quick-links{gap:8px 18px;margin-top:16px}
+.rv .quick-links a{font-weight:650}
+.rv .footnote{font-size:.86rem;color:var(--muted)}
+.rv .projects + .project{margin-top:16px}
+@media(max-width:720px){.rv .facts{grid-template-columns:1fr}.rv .fact{border-right:0!important}.rv .fact+.fact{border-top:1px solid var(--line)}.rv .obligations{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="home rv">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell header-inner">
+<nav class="nav navlinks" aria-label="Main navigation">
+<a href="/#current">Current work</a><a href="/#research">Research</a><a href="/RV/" aria-current="page">Reciprocal verification</a><a href="/rlt/">Technical RLT</a><a href="/cross-fro/">Cross-FRO</a><a href="/about.html">About FRO</a>
+<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="true">☼ Light</button>
+</nav><a class="brand" href="/" aria-label="RLT-FRO home">RLT<span>-FRO</span></a></div></header>
+<main class="shell" id="main">
+<section class="hero" aria-labelledby="title">
+<span class="kicker">Mathematics · Research collaboration · December 18, 2026</span>
+<h1 id="title">Reciprocal <span class="accent">verification</span></h1>
+<p class="hero-subtitle">RLT × dm3-lab / G6</p>
+<p class="hero-body">Dan Hawkley and Pablo Nogueira Grossi are exploring how independent researchers can verify each other's mathematical and computational work. Each result needs an exact source, a stated acceptance criterion and reproducible evidence; each unresolved obligation remains visible.</p>
+<div class="actions"><a class="primary" href="#euler">Euler 1747 review ↓</a><a class="secondary" href="#schubert">Schubert geometry review</a><a class="secondary" href="#software">Reusable verification software</a></div>
+<p class="note"><strong>Publication status:</strong> This page records public research sources, the public parser collaboration and proposed next steps. The consolidated Euler 1747 referee assessment, reconciliation and researcher sign-off await mutual approval before publication.</p>
+</section>
+<section class="section" id="euler" aria-labelledby="euler-title">
+<div class="section-head"><h2 id="euler-title">Euler 1747 · dm3-lab → RLT</h2><span class="state draft">Joint verdict pending</span></div>
+<article class="project"><h3>Two mathematical subjects, separate decisions</h3>
+<p>The proposed theorem states that each positive integer congruent to 2 modulo 4 is a sum of two positive integers whose prime divisors are all congruent to 1 modulo 4; the summand 1 is permitted. The frozen package specifies two separate examinations.</p>
+<div class="obligations">
+<article><h4>Layer A · Lean formalization</h4><p>Target: <code>F8Final.euler_1747_unconditional</code>. Check statement fidelity, dependency closure and axioms, pinned-source replay, the external Ramanujan–Petersson development and finite controls.</p></article>
+<article><h4>Layer B · Classical manuscript</h4><p>Frozen v13, using a route through Codogni–Lido. Check the derivation, theorem applicability, analytic and computational steps and citation obligations independently of Layer A.</p></article></div>
+<p class="quick-links"><a href="https://github.com/TOTOGT/dm3-lab-reciprocal-verification/tree/d9f068dad6aee1ce1f974056aab7cc50c84b88c1/euler1747-reciprocal-verification/START-HERE.md">Frozen package instructions →</a><a href="https://github.com/TOTOGT/dm3-lab-reciprocal-verification/tree/d9f068dad6aee1ce1f974056aab7cc50c84b88c1/euler1747-reciprocal-verification/B-REVIEWER-INPUT/VERIFICATION_SPEC.md">Exact verification specification</a><a href="https://github.com/TOTOGT/DM3-lab/tree/46c6cae37e560ddeb5f666eb1a7a27baafd91767">Pinned Lean source</a><a href="https://github.com/TOTOGT/DM3-lab/actions/runs/47867017691">Author CI run #10</a></p>
+<p class="footnote">Package <code>d9f068dad6aee1ce1f974056aab7cc50c84b88c1</code> · Subject <code>46c6cae37e560ddeb5f666eb1a7a27baafd91767</code> · Lean 4.35.0. The specification labels the package uncertified and separates author CI from independent replay.</p></article>
+<article class="rlt-feature"><div><span class="eyebrow">RLT-CERT-001H · Public reciprocal code review</span><h3>Declaration-specific axiom report validation</h3>
+<p>Dan proposed stricter parsing of axiom reports in PR #42. Pablo found an order-dependent false rejection of a valid no-axioms report, supplied a one-line multiline matching correction and four regression cases. Dan incorporated the patch with attribution and reproduced the failure and correction on the VPS using Python 3.10.12.</p>
+<p>Both reviewers' public test results agree on the correction. The original executable mode was restored after Pablo's follow-up review. GitHub shows PR #42 open and unmerged as of December 18.</p>
+<p class="quick-links"><a href="https://github.com/TOTOGT/DM3-lab/pull/42">Public PR and discussion →</a><a href="https://github.com/TOTOGT/DM3-lab/pull/42#issuecomment-7681953978">RLT VPS results</a><a href="https://github.com/TOTOGT/DM3-lab/pull/42#issuecomment-7695197621">Pablo's review</a><a href="https://github.com/thinkthoughts/DM3-lab/blob/b6e4046e6563e25fb44ee955a81ea63162350fe0/research/RLT-CERT-001/ASSESSMENT-001H.md">Earlier assessment</a></p>
+<p class="fine">The results establish the tested parser behavior. Mathematical statement fidelity, independent proof replay and upstream CI require their own evidence.</p></div>
+<div class="feature-points"><h4>Recorded parser regression results</h4><dl>
+<div class="item"><dt>Original suite</dt><dd>17 / 17</dd></div><div class="item"><dt>Expanded suite, original parser</dt><dd>19 / 21</dd></div><div class="item"><dt>Corrected parser</dt><dd>21 / 21</dd></div><div class="item"><dt>PR status</dt><dd>Under review</dd></div>
+</dl><p class="fine">Correction commit <code>17badcd60c97a8c43b9f6959aec561fb393ead10</code>; mode restored at <code>eb1c27b91b4e2e465c83cbbfa2090e65bfdc6cff</code>.</p></div></article>
+<article class="project" id="euler-report"><span class="state draft">Report release pending</span><h3>Next citable deliverable</h3>
+<p>Consolidate the independent Euler-side module replay, declaration audit, both frozen referee reports and the outstanding mathematical obligations into a scoped reproducibility report. Each mandatory requirement will identify its source, evidence, reviewer status and the action needed to close it. Record the Lean and classical manuscript decisions separately, preserving disagreement and incomplete evidence.</p>
+<p>Publish the evidence manifest, reconciliation matrix and signed assessment at a fixed repository revision after both researchers approve the exact release. This page will link that record when available.</p></article>
+</section>
+<section class="section" id="schubert" aria-labelledby="schubert-title">
+<div class="section-head"><h2 id="schubert-title">Schubert geometry · RLT → dm3-lab</h2><span class="state draft">External review invited</span></div>
+<article class="project"><h3>Strict reciprocity for Schubert varieties in the Lagrangian Grassmannian</h3>
+<p>Originating draft by Grandpa Rick and Clio Vega, shared by Robin Langer. RLT-LG independently reconstructs parity-constrained order-map counts and formalizes combinatorial lemmas on shifted diagrams, coefficient counts and recursion. The pinned reviewer guide and fresh replay record make the proof obligations available for reciprocal study.</p>
+<div class="facts" aria-label="RLT-LG-007G recorded replay scope"><div class="fact"><strong>8 / 8</strong><span>Fresh Lean project modules</span></div><div class="fact"><strong>373</strong><span>Environment declarations audited</span></div><div class="fact"><strong>755</strong><span>Passing finite check instances</span></div></div>
+<p class="footnote">Operator-reported RLT-LG-007G replay with Lean 4.34.1 and pinned Mathlib cache: project build and axiom audit passed; external acceptance pending. Counts overlap in scope and are limited to the registered checks.</p>
+<p class="quick-links"><a href="https://github.com/thinkthoughts/rlt/blob/ef4a99aa58a9c7a94dca1befa6a72db6a81031de/research/lg-001/REVIEWER-GUIDE.md">Reviewer guide →</a><a href="https://github.com/thinkthoughts/rlt/tree/ef4a99aa58a9c7a94dca1befa6a72db6a81031de/research/lg-001/evidence/007g">Sealed replay evidence</a><a href="https://github.com/thinkthoughts/rlt/tree/176e91e6a9bdfef516439966e49e882186cc7b49/research/lg-001">Exact mathematical source candidate</a></p>
+<p class="footnote">Draft PDF SHA-256 recorded by RLT: <code>2ec9ae9f54f009007aea4925caa1f3083118b80e506170ec42fc03e6e56464ed</code>; independent identity confirmation remains required. Obtain the exact draft from its author/share route; it is not redistributed here.</p></article>
+<article class="project"><h3>Related dm3-lab formalization and proposed review</h3>
+<p>In his December 8 article on enumerative geometry, representation theory and formal verification, Pablo describes a dm3-lab formalization of the weighted-character identity, reporting 818 declarations and 58 compiled modules, type C crystal operators, Demazure recursions and a weight-preserving bijection. Independent verification and geometric identification remain outstanding by the article's own scope.</p>
+<div class="obligations"><article><h4>Mathematical correspondence</h4><p>Review the Hilbert function identification with parity-constrained weak maps, order-polytope lattice count and applicability of Ehrhart–Macdonald reciprocity.</p></article><article><h4>Independent replay and transfer</h4><p>Review the RLT combinatorial statements and axiom closure; compare the dm3-lab weighted-character formalization at an agreed pinned revision. Establish geometric consequences after their identification lemmas are supplied.</p></article></div>
+<p class="quick-links"><a href="https://www.linkedin.com/pulse/enumerative-geometry-representation-theory-formal-nogueira-grossi-jfa5e/">Pablo's published article →</a><a href="https://github.com/TOTOGT/DM3-lab">dm3-lab source</a></p></article>
+</section>
+<section class="section" id="method" aria-labelledby="method-title">
+<div class="section-head"><h2 id="method-title">The reciprocal verification method</h2></div><div class="method">
+<div class="method-item"><strong>Specify and freeze</strong><p>Register the claim, exact source revision, dependencies, toolchain and acceptance criteria.</p></div>
+<div class="method-item"><strong>Review independently</strong><p>Separate review sessions and evidence production. Record raw outputs, assumptions and limitations before comparison.</p></div>
+<div class="method-item"><strong>Reconcile and publish</strong><p>Resolve discrepancies from evidence; keep incomplete evidence blocked; publish scoped results and unresolved obligations with attribution.</p></div></div>
+<p class="quick-links"><a href="https://github.com/thinkthoughts/DM3-lab/blob/89a3a8481377f076b80e4a3c0736cacf54d5287e/research/RLT-CERT-001/PROTOCOL-001F.md">Proposed shared certification protocol →</a><a href="/diy/verification/">RLT verification workflow</a></p></section>
+<section class="section" id="software" aria-labelledby="software-title">
+<div class="section-head"><h2 id="software-title">From the pilot to reusable software</h2></div>
+<p class="section-desc">The Euler and Schubert research helped motivate a reusable, independently deployable workflow for scientific evidence. RLT software is developed in its own repositories with its own acceptance criteria; dm3-lab is a research and testing collaborator.</p>
+<div class="projects"><article class="project"><h3>RLT · Proof kernel and bounded prover</h3><p>Replay derivations with the independent kernel, recording written statements, axioms and assumptions with each checked relationship.</p><a href="https://github.com/thinkthoughts/rlt">RLT source →</a></article>
+<article class="project"><h3>RLT-RV · Reciprocal verification</h3><p>Register requirements, import and validate evidence, retain provenance, compare findings and produce reconciliation records. Evidence receipt and verified satisfaction remain distinct.</p><p class="quick-links"><a href="https://github.com/thinkthoughts/rlt-rv">RLT-RV source →</a><a href="https://github.com/thinkthoughts/rlt-rv/blob/ad64a5ee272bc682b31d2fc413510cca568e085d/docs/RLT-RV-005-INDEPENDENT-ACCEPTANCE.md">RV-005 operator acceptance record</a></p></article></div>
+<article class="project"><span class="state plan">Developer preview</span><h3>RLT-SDK · Reproducible local access</h3><p>A Python interface to the pinned RLT executable and RLT-RV comparative verification, designed for local use without an AI model. Documented platform: Linux x86_64 with Python 3.10 or later. Sandbox scope: trusted local fixtures. Production release and wider platform support remain separate work.</p><a href="https://github.com/thinkthoughts/rlt-rv/blob/d8463e8aad0436754ee8bfbdbaf029303657c1f4/sdk/README.md">Developer preview installation and documentation →</a></article></section>
+<section class="section" id="attribution" aria-labelledby="attribution-title"><div class="section-head"><h2 id="attribution-title">Researchers and attribution</h2></div>
+<div class="projects"><article class="project"><h3>Dan Hawkley</h3><p>Research and software contributions using Reading Level Test (RLT). Independent assessment, evidence reproducibility, parser hardening, Schubert combinatorial formalization and RLT verification infrastructure.</p><a href="https://github.com/thinkthoughts/rlt">RLT research and software</a></article>
+<article class="project"><h3>Pablo Nogueira Grossi</h3><p>dm3-lab / G6. Euler 1747 formalization and reviewer-package design, Schubert formalization research, upstream parser review, correction and regression tests.</p><a href="https://github.com/TOTOGT/DM3-lab">dm3-lab research and software</a></article></div>
+<p class="footnote">Original mathematical work remains attributed to its authors and sources. Claude and ChatGPT assisted formalization, code review, testing, assessment and documentation; human researchers remain responsible for specifications, judgments and release decisions. Attribution follows <a href="/attribution/">the RLT-FRO policy</a>. Reciprocal research collaboration and software ownership are distinct, as are research collaboration and joint mathematical certification.</p></section>
+</main>
+<footer><div class="shell"><span>RLT-FRO · Reading Level Test · independent research</span><div class="footer-links"><a href="/#research">Research</a><a href="/contributions.json">Contribution register</a><a href="/attribution/">Attribution</a><a href="https://focused-research.now/">Focused Research</a></div></div></footer>
+<script>(function(){const b=document.getElementById('theme-toggle');const root=document.documentElement;function set(t){root.dataset.theme=t;b.setAttribute('aria-pressed',String(t==='dark'));b.textContent=t==='dark'?'☼ Light':'◐ Dark'}let start='dark';try{const saved=localStorage.getItem('rlt-theme');if(saved==='light'||saved==='dark')start=saved}catch(e){}set(start);b.addEventListener('click',function(){const next=root.dataset.theme==='dark'?'light':'dark';set(next);try{localStorage.setItem('rlt-theme',next)}catch(e){}})})();</script>
+</body></html>

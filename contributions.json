@@ -96,12 +96,14 @@
       "repository": "TOTOGT/DM3-lab",
       "title": "Harden R10 declaration-specific axiom report validation",
       "pr": "https://github.com/TOTOGT/DM3-lab/pull/42",
-      "status": "Not acknowledged",
+      "status": "Under review",
       "github_state": "open",
       "draft": false,
-      "observed": "2026-12-10",
-      "observation": "GitHub confirmed open and unmerged. Reciprocal mathematics assessment tracked separately.",
-      "verification": "Declaration-specific checker hardening and independent tests; see PR."
+      "observed": "2026-12-18",
+      "observation": "Pablo provided a substantive review, correction and four regression cases; corrected parser reproduced by RLT. GitHub confirms open and unmerged.",
+      "verification": "Historical 17/17 tests and 15/15 comparative cases; expanded suite 19/21 on original parser and 21/21 after Pablo's correction. Parser behavior only; no new Euler kernel replay asserted.",
+      "commit": "eb1c27b91b4e2e465c83cbbfa2090e65bfdc6cff",
+      "mergeable": true
     },
     {
       "id": "RLT-FP-001",
@@ -411,14 +413,14 @@
       "id": "RLT-CERT-001H",
       "repository": "TOTOGT/DM3-lab",
       "title": "Harden R10 declaration-specific axiom report validation",
-      "commit": "35f0f82753f293e545d60ae0d3ea0f7a1405b372",
+      "commit": "eb1c27b91b4e2e465c83cbbfa2090e65bfdc6cff",
       "pr": "https://github.com/TOTOGT/DM3-lab/pull/42",
-      "status": "Not acknowledged",
+      "status": "Under review",
       "github_state": "open",
       "draft": false,
-      "verification": "17 regression tests and 15/15 comparative cases; original 8/15. No new Euler kernel replay.",
-      "observed": "2026-12-09",
-      "observation": "GitHub confirms open, mergeable, unmerged. No upstream acceptance established.",
+      "verification": "Historical 17/17 tests and 15/15 comparative cases; expanded suite 19/21 on original parser and 21/21 after Pablo's correction. Parser behavior only; no new Euler kernel replay asserted.",
+      "observed": "2026-12-18",
+      "observation": "Pablo provided a substantive review, correction and four regression cases; corrected parser reproduced by RLT. GitHub confirms open and unmerged.",
       "mergeable": true
     },
     {
