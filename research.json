@@ -78,9 +78,9 @@
       "id": "rlt-kf-001",
       "title": "Normal Form — formal verification of stationary linear filters",
       "subtitle": "RLT-KF-001 · John Holder · Lean · RLT-RV",
-      "description": "RLT formalized Normal Form and the floor-crossing relationship. Independent VPS reproduction passed 23/23 stages across two runs; 7/7 SDK obligations. Author reading accepted December 18, 2026; sealed evidence published. RLT-RV machine status: INCOMPLETE (7/8 mandatory VERIFIED_PASS; KF-R08 CLAIMED_PASS).",
+      "description": "001A/B: 23/23 independent VPS stages PASS and author reading accepted. 001C: 57 registered Lean statements on derivatives and the optimal envelope; 26/26 independent VPS stages PASS and 62/62 published checksums matched. 001C author reading pending; machine RLT-RV INCOMPLETE (8/9 mandatory VERIFIED_PASS).",
       "url": "/RLT-KF-001/",
-      "status": "December 18: 23/23 independent VPS replay stages PASS; author reading accepted; sealed evidence published; machine RV INCOMPLETE (7/8 VERIFIED_PASS, KF-R08 CLAIMED_PASS).",
+      "status": "001A/B author reading accepted; 001C independent VPS PASS 26/26, published checksums 62/62; machine RV INCOMPLETE (8/9 VERIFIED_PASS, KC-R09 CLAIMED_PASS), author review pending.",
       "repositories": [
         {
           "name": "Pinned mathematical roadmap",
@@ -113,6 +113,18 @@
         {
           "name": "Reconciled matrix",
           "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/fe9c1f04d77353424c83ce28f28cf061ddfd6a3f/rlt-kf-001/evidence/author-reconciliation/matrix.tsv"
+        },
+        {
+          "name": "001C evidence report",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/0f1edb531d3dda2fb252469502f995017ac444eb/rlt-kf-001c/REPORT.md"
+        },
+        {
+          "name": "001C VPS evidence",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/tree/0f1edb531d3dda2fb252469502f995017ac444eb/rlt-kf-001c/evidence/vps-acceptance"
+        },
+        {
+          "name": "External audit register",
+          "url": "https://rlt-fro.now/RLT-KF-001/external-audit/"
         }
       ],
       "accent": "gold"
