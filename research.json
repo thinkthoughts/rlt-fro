@@ -78,9 +78,9 @@
       "id": "rlt-kf-001",
       "title": "Normal Form — formal verification of stationary linear filters",
       "subtitle": "RLT-KF-001 · John Holder · Lean · RLT-RV",
-      "description": "001A/B: 23/23 independent VPS stages PASS and author reading accepted. 001C: 57 registered Lean statements on derivatives and the optimal envelope; 26/26 independent VPS stages PASS and 62/62 published checksums matched. 001C author reading pending; machine RLT-RV INCOMPLETE (8/9 mandatory VERIFIED_PASS).",
+      "description": "001A/B: 23/23 independent VPS stages PASS and author reading accepted. 001C: 57 registered Lean statements on derivatives and the optimal envelope; 26/26 independent VPS stages PASS and 62/62 published checksums matched. 001C author reading accepted; RV import pending; machine RLT-RV INCOMPLETE (8/9 mandatory VERIFIED_PASS).",
       "url": "/RLT-KF-001/",
-      "status": "001A/B author reading accepted; 001C independent VPS PASS 26/26, published checksums 62/62; machine RV INCOMPLETE (8/9 VERIFIED_PASS, KC-R09 CLAIMED_PASS), author review pending.",
+      "status": "001A/B author reading accepted; 001C independent VPS PASS 26/26, published checksums 62/62; machine RV INCOMPLETE (8/9 VERIFIED_PASS, KC-R09 CLAIMED_PASS), author reading accepted; separate import pending.",
       "repositories": [
         {
           "name": "Pinned mathematical roadmap",
@@ -116,7 +116,7 @@
         },
         {
           "name": "001C evidence report",
-          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/0f1edb531d3dda2fb252469502f995017ac444eb/rlt-kf-001c/REPORT.md"
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/4fb4059d841d407cb30bd7236c014f88cf1580a2/rlt-kf-001c/REPORT.md"
         },
         {
           "name": "001C VPS evidence",
