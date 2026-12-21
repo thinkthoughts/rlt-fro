@@ -25,6 +25,33 @@
       "accent": "blue"
     },
     {
+      "id": "rlt-oxi-001-integration",
+      "title": "RLT-OXI-001 — Independent same-export backend comparison",
+      "subtitle": "RLT-RV · SDK-004C · O1/F01 · O2",
+      "description": "SDK-004C: 28/28 stages, 46/46 procedure controls. O1/F01: 46/46 controls, 11/11 mutants detected. O2: 22/22 stages, 45+42 controls, 318 sealed files; 263 records per engine over 15 exports. Ten primary execution-error rows retained; zero kernel disagreements in either matrix. Patched Nanoda sensitivity is not upstream acceptance.",
+      "url": "/#software-status",
+      "status": "December 20: accepted branch candidates; O3 open, no main merge or release",
+      "repositories": [
+        {
+          "name": "SDK-004C acceptance",
+          "url": "https://github.com/thinkthoughts/rlt-rv/blob/2f5910b3a4eb9a6a7b3c6d2de41f7b1d237ca0a6/docs/RLT-SDK-004C-INDEPENDENT-ACCEPTANCE.md"
+        },
+        {
+          "name": "O1/F01 acceptance",
+          "url": "https://github.com/thinkthoughts/rlt-rv/blob/2a5274f14230946d71da2e9a8903a5619c66da9e/docs/RLT-OXI-001-O1-ACCEPTANCE.md"
+        },
+        {
+          "name": "O2 acceptance",
+          "url": "https://github.com/thinkthoughts/rlt-rv/blob/5b8a95e3541be478cee18e3a52305681daa41641/docs/RLT-OXI-001-O2-ACCEPTANCE.md"
+        },
+        {
+          "name": "Comparison details",
+          "url": "https://formalize.now/oxilean/#rlt-oxi-001-o2"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-mcift-001",
       "title": "MCIFT — Multi-channel relationships and independent verification",
       "subtitle": "RLT-MCIFT-001 · Martin Kasala · Mathematical specifications · Engineering evidence",
