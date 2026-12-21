@@ -6,6 +6,33 @@
   },
   "entries": [
     {
+      "id": "rlt-rl-001",
+      "title": "InfinityTwo — Exact finite exchange and PDE correspondence",
+      "subtitle": "RLT-RL-001 · David Swanagon · Relational Lysis · Lean and RLT-RV",
+      "description": "259/259 original checks reproduced; 65/65 mutation detections; six implementation/test corrections preserve all published logs. 33 Lean theorems and 32,104 export records per external checker; 14/14 independent VPS acceptance stages, 47/47 hardening controls.",
+      "url": "/RLT-RL-001/",
+      "status": "December 21: independent VPS acceptance verified; upstream fixes branch prepared, PR submission pending.",
+      "repositories": [
+        {
+          "name": "Sealed independent evidence",
+          "url": "https://github.com/thinkthoughts/InfinityTwo/blob/82c7a8ad0a7654259804ecd4226a5e289317b8cd/RLT-RL-001A/publication/2026-12-21/README.md"
+        },
+        {
+          "name": "Mathematical findings",
+          "url": "https://github.com/thinkthoughts/InfinityTwo/blob/82c7a8ad0a7654259804ecd4226a5e289317b8cd/RLT-RL-001A/findings/FINDINGS.md"
+        },
+        {
+          "name": "Upstream fixes branch",
+          "url": "https://github.com/thinkthoughts/InfinityTwo/tree/rlt-rl-001a-upstream-fixes"
+        },
+        {
+          "name": "Author archive",
+          "url": "https://github.com/theorem46/InfinityTwo"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-monoclinic",
       "title": "Monoclinic solids · Theorem A.2 in Lean 4",
       "subtitle": "RLT-MONOCLINIC · John A. Evans · Theorem A.2",
