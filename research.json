@@ -144,9 +144,9 @@
       "id": "rlt-kf-001",
       "title": "Normal Form — formal verification of stationary linear filters",
       "subtitle": "RLT-KF-001 · John Holder · Lean · RLT-RV",
-      "description": "001A/B: 23/23 independent VPS stages PASS and author reading accepted. 001C: 57 registered Lean statements on derivatives and the optimal envelope; 26/26 independent VPS stages PASS and 62/62 published checksums matched. 001C author reading accepted; RV import pending; machine RLT-RV INCOMPLETE (8/9 mandatory VERIFIED_PASS).",
+      "description": "001A/B: 23/23 independent VPS stages PASS; 001C: 26/26 PASS, 57 registered statements, author reading reconciled. 002: matched-variance correlation time, 46 registered Lean statements, 27 formal refutations, 32/32 independent VPS stages PASS; author reading pending. Machine RLT-RV status remains INCOMPLETE.",
       "url": "/RLT-KF-001/",
-      "status": "001A/B author reading accepted; 001C independent VPS PASS 26/26, published checksums 62/62; machine RV INCOMPLETE (8/9 VERIFIED_PASS, KC-R09 CLAIMED_PASS), author reading accepted; separate import pending.",
+      "status": "001A/B and 001C author readings accepted and reconciled. 002 independent VPS PASS 32/32; 82 sealed checksums; K2-R09 author reading pending. Machine RV INCOMPLETE (8/9 mandatory VERIFIED_PASS in 001C and 002).",
       "repositories": [
         {
           "name": "Pinned mathematical roadmap",
@@ -182,7 +182,7 @@
         },
         {
           "name": "001C evidence report",
-          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/4fb4059d841d407cb30bd7236c014f88cf1580a2/rlt-kf-001c/REPORT.md"
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/2c6f57435058f631e146a1677cc638a93ae900f0/rlt-kf-001c/REPORT.md"
         },
         {
           "name": "001C VPS evidence",
@@ -191,6 +191,22 @@
         {
           "name": "External audit register",
           "url": "https://rlt-fro.now/RLT-KF-001/external-audit/"
+        },
+        {
+          "name": "001C author reconciliation",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/tree/2c6f57435058f631e146a1677cc638a93ae900f0/rlt-kf-001c/evidence/author-reconciliation"
+        },
+        {
+          "name": "002 evidence report",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/90ef2f2141191f58ebb2ef0e42959b0cc1fe1e2d/rlt-kf-002/REPORT.md"
+        },
+        {
+          "name": "002 sealed VPS evidence",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/tree/90ef2f2141191f58ebb2ef0e42959b0cc1fe1e2d/rlt-kf-002/evidence/vps-acceptance"
+        },
+        {
+          "name": "002 author questions",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/90ef2f2141191f58ebb2ef0e42959b0cc1fe1e2d/rlt-kf-002/AUTHOR_QUESTIONS.md"
         }
       ],
       "accent": "gold"
