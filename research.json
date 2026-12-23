@@ -144,9 +144,9 @@
       "id": "rlt-kf-001",
       "title": "Normal Form — formal verification of stationary linear filters",
       "subtitle": "RLT-KF-001 · John Holder · Lean · RLT-RV",
-      "description": "001A/B: 23/23 independent VPS stages PASS; 001C: 26/26 PASS, 57 registered statements, author reading reconciled. 002: matched-variance correlation time, 46 registered Lean statements, 27 formal refutations, 32/32 independent VPS stages PASS; author reading pending. Machine RLT-RV status remains INCOMPLETE.",
+      "description": "001A/B: 23/23 independent VPS stages PASS; 001C: 26/26 PASS, 57 registered statements, author reading reconciled. 002: matched-variance correlation time, 46 registered Lean statements, 27 formal refutations, 32/32 independent VPS stages PASS; all ten author readings accepted and reconciled. Machine RLT-RV status remains INCOMPLETE.",
       "url": "/RLT-KF-001/",
-      "status": "001A/B and 001C author readings accepted and reconciled. 002 independent VPS PASS 32/32; 82 sealed checksums; K2-R09 author reading pending. Machine RV INCOMPLETE (8/9 mandatory VERIFIED_PASS in 001C and 002).",
+      "status": "001A/B, 001C and 002 author readings accepted and reconciled. 002 independent VPS PASS 32/32; 82 sealed replay files and 11 author reconciliation files. Machine RV INCOMPLETE (8/9 mandatory VERIFIED_PASS in 001C and 002; author reading CLAIMED_PASS).",
       "repositories": [
         {
           "name": "Pinned mathematical roadmap",
@@ -198,7 +198,7 @@
         },
         {
           "name": "002 evidence report",
-          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/90ef2f2141191f58ebb2ef0e42959b0cc1fe1e2d/rlt-kf-002/REPORT.md"
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/fb53e7c0a341c19e9a718b2013a1443e26978c8a/rlt-kf-002/REPORT.md"
         },
         {
           "name": "002 sealed VPS evidence",
@@ -207,6 +207,14 @@
         {
           "name": "002 author questions",
           "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/90ef2f2141191f58ebb2ef0e42959b0cc1fe1e2d/rlt-kf-002/AUTHOR_QUESTIONS.md"
+        },
+        {
+          "name": "002 reconciled author reading",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/tree/fb53e7c0a341c19e9a718b2013a1443e26978c8a/rlt-kf-002/evidence/author-reconciliation"
+        },
+        {
+          "name": "002 proposed matched-variance remark",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/fb53e7c0a341c19e9a718b2013a1443e26978c8a/rlt-kf-002/MATCHED_VARIANCE_REMARK.md"
         }
       ],
       "accent": "gold"
