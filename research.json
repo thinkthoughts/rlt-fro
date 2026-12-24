@@ -9,10 +9,18 @@
       "id": "rlt-rl-001",
       "title": "InfinityTwo — Exact finite exchange and PDE correspondence",
       "subtitle": "RLT-RL-001 · David Swanagon · Relational Lysis · Lean and RLT-RV",
-      "description": "001A: 259 original checks, 65 faults, six corrections, 33 Lean theorems and 14/14 VPS stages. 001B–D2: 12/12 independent VPS stages, 4,727 records per checker, 159 RLT proofs inventoried, exact bounded fractional exchange and explicit foundational limits.",
+      "description": "001A: 259 original checks, 65 faults, six corrections, 33 Lean theorems and 14/14 VPS stages. 001B–D2: 12/12 independent VPS stages, 4,727 records per checker, 159 RLT proofs inventoried, exact bounded fractional exchange and explicit foundational limits. 001E/002: bounded finite-model arithmetic, matched-cost composition and 12/12 stages reproduced across three independent VPS runs. RLT-RV reconciliation remains INCOMPLETE (35/39 verified).",
       "url": "/RLT-RL-001/",
-      "status": "December 22: 001A and 001B–D2 independently accepted; upstream PR #1 open; finite-model RLT foundations proposed.",
+      "status": "December 24: 001A and 001B–D2 independently accepted; 001E/002 reproduced across three VPS runs. Manuscript-dependent requirements and author correspondence remain open.",
       "repositories": [
+        {
+          "name": "001E/002 independent VPS evidence",
+          "url": "https://github.com/thinkthoughts/InfinityTwo/blob/7c82b68eff8207cce0df5a893885e250e88656bd/RLT-RL-ACCEPT-002/publication/2026-12-24/README.md"
+        },
+        {
+          "name": "001E/002 unchanged candidate",
+          "url": "https://github.com/thinkthoughts/InfinityTwo/tree/28ae1cab79b85cf06380d478fa10c29268ea09d8"
+        },
         {
           "name": "001B–D2 sealed VPS evidence",
           "url": "https://github.com/thinkthoughts/InfinityTwo/blob/19f30a24434deee43df8b206fbe811c46d0a37cd/RLT-RL-001BD-ACCEPTANCE/publication/2026-12-22/README.md"
