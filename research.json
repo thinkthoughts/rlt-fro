@@ -144,9 +144,9 @@
       "id": "rlt-kf-001",
       "title": "Normal Form — formal verification of stationary linear filters",
       "subtitle": "RLT-KF-001 · John Holder · Lean · RLT-RV",
-      "description": "001A/B, 001C and 002: independent VPS replay and author readings reconciled (23/23, 26/26 and 32/32 stages). 003: Lemma 7.6a, 21 registered Lean statements, 10 formal refutations, 20/20 independent engine-scope stages PASS; author reading and full SDK/RLT-RV integration pending. Theorem 7.6 remains unverified.",
+      "description": "001A/B, 001C and 002: independent VPS replay and author readings reconciled (23/23, 26/26 and 32/32 stages). 003: Lemma 7.6a, 21 registered Lean statements, 10 formal refutations, 20/20 independent engine-scope stages PASS; all eleven author readings accepted; full SDK/RLT-RV integration deferred. Next: Proposition 3.1 stochastic relay derivation (KF-R09), then the remaining Theorem 7.6 steps.",
       "url": "/RLT-KF-001/",
-      "status": "001A/B, 001C and 002 author readings accepted and reconciled; 003 independent engine VPS PASS 20/20, 48 sealed checksums, author reading and full SDK/RLT-RV pending. Theorem 7.6 unverified.",
+      "status": "001A/B, 001C and 002 author readings reconciled; 003 independent engine VPS PASS 20/20, 48 sealed checksums, all eleven author readings accepted (not RV-reconciled). Full SDK/RV deferred; next KF-R09 stochastic relay derivation, then remaining Theorem 7.6 steps.",
       "repositories": [
         {
           "name": "Pinned mathematical roadmap",
@@ -218,7 +218,7 @@
         },
         {
           "name": "003 Lemma 7.6a report",
-          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/dd977b192cacecc49768c270a41df2d393df1322/rlt-kf-003/REPORT.md"
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/d2e68b4b247b2fd615e78ebad6392014fa357502/rlt-kf-003/REPORT.md"
         },
         {
           "name": "003 sealed engine-scope evidence",
@@ -227,6 +227,10 @@
         {
           "name": "003 author questions",
           "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/dd977b192cacecc49768c270a41df2d393df1322/rlt-kf-003/AUTHOR_QUESTIONS.md"
+        },
+        {
+          "name": "003 accepted author reading",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/d2e68b4b247b2fd615e78ebad6392014fa357502/rlt-kf-003/AUTHOR_READING.md"
         }
       ],
       "accent": "gold"
