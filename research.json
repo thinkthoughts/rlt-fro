@@ -8,10 +8,10 @@
     {
       "id": "rlt-tot-001",
       "title": "Totem — Verifiable agent coordination",
-      "subtitle": "RLT-TOT-001 · Totem Router · AMAMLJ (proposed)",
-      "description": "001A and 001A-P independently accepted for stored-score verification: 464/466 correct, 233 distinct encoded payloads, zero wrong selections, zero flips. Port: 18/18 VPS stages, 41 mapped control categories, 113 subcases, 50 planted defects detected and 9/9 corrected independent reviewer challenges. Pinned-weight inference and AMAMLJ protocol formalization proposed.",
+      "subtitle": "RLT-TOT-001 · Totem Router · AMAMLJ abstract model",
+      "description": "001A and 001A-P independently accepted for stored-score verification: 464/466 correct, 233 distinct encoded payloads, zero wrong selections, zero flips. Port: 18/18 VPS stages, 41 mapped control categories, 113 subcases, 50 planted defects detected and 9/9 corrected independent reviewer challenges. Router PR #4 open. AMAMLJ 001C: 13 formal obligations, 21/21 replay stages, 33/33 reviewer predictions; accepted within abstract model scope. Pinned-weight inference proposed.",
       "url": "/RLT-TOT-001/",
-      "status": "December 24: model-independent evaluation and port accepted by RLT; upstream submission/merge not verified, AMAMLJ formalization not implemented.",
+      "status": "December 24: 001A/001A-P and 001C accepted; Router PR #4 open, AMAMLJ contribution prepared pending licensing; production correspondence unverified.",
       "repositories": [
         {
           "name": "001A acceptance",
@@ -22,16 +22,24 @@
           "url": "https://github.com/thinkthoughts/totem-router/blob/e80beea01b64ff9e72e8dd497a9184a521729e9d/research/rlt-tot-001/001A-P/INDEPENDENT-ACCEPTANCE.md"
         },
         {
-          "name": "Upstream contribution branch",
-          "url": "https://github.com/thinkthoughts/totem-router/tree/rlt-tot-001a-pr"
+          "name": "Router upstream PR #4",
+          "url": "https://github.com/brandontautuan/totem-router/pull/4"
         },
         {
           "name": "Router upstream",
           "url": "https://github.com/brandontautuan/totem-router"
         },
         {
-          "name": "AMAMLJ specification (proposed formalization)",
+          "name": "AMAMLJ specification",
           "url": "https://github.com/samiel-azmaien/amamlj/tree/2d28909edf084eb7c4c33e2a32d91598b0b365e1"
+        },
+        {
+          "name": "001C independent acceptance",
+          "url": "https://github.com/thinkthoughts/amamlj/blob/f9e8c82304f7cc15e3dd994d4f014b438b25b966/research/rlt-tot-001/001C/reviewer/INDEPENDENT-ACCEPTANCE.md"
+        },
+        {
+          "name": "AMAMLJ prepared contribution",
+          "url": "https://github.com/thinkthoughts/amamlj/tree/rlt-tot-001c-pr"
         }
       ],
       "accent": "blue"
