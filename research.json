@@ -183,9 +183,9 @@
       "id": "rlt-kf-001",
       "title": "Normal Form — formal verification of stationary linear filters",
       "subtitle": "RLT-KF-001 · John Holder · Lean · RLT-RV",
-      "description": "001A/B, 001C and 002: independent VPS replay and author readings reconciled (23/23, 26/26 and 32/32 stages). 003: Lemma 7.6a, 20/20 independent engine-scope stages PASS; all eleven author readings accepted. 001D-R1: Proposition 3.1 stochastic relay derivation proved for the registered model; independent engine replay 25/25 PASS, author correspondence pending. SDK/RV deferred; Theorem 7.6 remains unverified.",
+      "description": "001A/B, 001C and 002: independent VPS replay and author readings reconciled (23/23, 26/26 and 32/32 stages). 003: Lemma 7.6a, 20/20 independent engine-scope stages PASS; all eleven author readings accepted. 001D-R1: Proposition 3.1 stochastic relay derivation proved for the registered model; independent engine replay 25/25 PASS, all ten author readings accepted (not RV-reconciled). SDK/RV deferred; Theorem 7.6 remains unverified.",
       "url": "/RLT-KF-001/",
-      "status": "001A/B, 001C and 002 author readings reconciled; 003 independent engine VPS PASS 20/20, 48 sealed checksums, all eleven author readings accepted (not RV-reconciled). 001D-R1 independent engine VPS PASS 25/25, 58/58 published evidence checksums matched; author correspondence pending. SDK/RV deferred; frozen KF-R09 UNRESOLVED, separate scoped model proof complete. Theorem 7.6 unverified.",
+      "status": "001A/B, 001C and 002 author readings reconciled; 003 independent engine VPS PASS 20/20, 48 sealed checksums, all eleven author readings accepted (not RV-reconciled). 001D-R1 independent engine VPS PASS 25/25, 58/58 published evidence checksums matched; all ten author readings accepted (not RV-reconciled). SDK/RV deferred; frozen KF-R09 UNRESOLVED, separate scoped model proof complete. Theorem 7.6 unverified.",
       "repositories": [
         {
           "name": "Pinned mathematical roadmap",
@@ -273,11 +273,11 @@
         },
         {
           "name": "001D stochastic relay report",
-          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/09b01a48917a8a2ac513d0ae6fe16b7762494e3c/rlt-kf-001d-stochastic/REPORT.md"
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/261cabeddfa797a8f4319851a5c82b875e451247/rlt-kf-001d-stochastic/REPORT.md"
         },
         {
           "name": "001D-R1 correction report",
-          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/09b01a48917a8a2ac513d0ae6fe16b7762494e3c/rlt-kf-001d-stochastic/r1/REPORT.md"
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/261cabeddfa797a8f4319851a5c82b875e451247/rlt-kf-001d-stochastic/r1/REPORT.md"
         },
         {
           "name": "001D-R1 sealed VPS evidence",
@@ -285,7 +285,11 @@
         },
         {
           "name": "001D author questions",
-          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/09b01a48917a8a2ac513d0ae6fe16b7762494e3c/rlt-kf-001d-stochastic/AUTHOR_QUESTIONS.md"
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/261cabeddfa797a8f4319851a5c82b875e451247/rlt-kf-001d-stochastic/AUTHOR_QUESTIONS.md"
+        },
+        {
+          "name": "001D accepted author reading",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/261cabeddfa797a8f4319851a5c82b875e451247/rlt-kf-001d-stochastic/AUTHOR_READING.md"
         }
       ],
       "accent": "gold"
