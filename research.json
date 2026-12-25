@@ -11,7 +11,7 @@
       "subtitle": "RLT-TOT-001 · Totem Router · AMAMLJ abstract model",
       "description": "001A and 001A-P independently accepted for stored-score verification: 464/466 correct, 233 distinct encoded payloads, zero wrong selections, zero flips. Port: 18/18 VPS stages, 41 mapped control categories, 113 subcases, 50 planted defects detected and 9/9 corrected independent reviewer challenges. Router PR #4 open. AMAMLJ 001C: 13 formal obligations, 21/21 replay stages, 33/33 reviewer predictions; accepted within abstract model scope. Pinned-weight inference proposed.",
       "url": "/RLT-TOT-001/",
-      "status": "December 24: 001A/001A-P and 001C accepted; Router PR #4 open, AMAMLJ contribution prepared pending licensing; production correspondence unverified.",
+      "status": "December 24: 001A/001A-P and 001C accepted; Router PR #4 open, AMAMLJ contribution prepared, not submitted pending licensing; production correspondence unverified.",
       "repositories": [
         {
           "name": "001A acceptance",
