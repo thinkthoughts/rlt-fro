@@ -6,6 +6,37 @@
   },
   "entries": [
     {
+      "id": "rlt-tot-001",
+      "title": "Totem — Verifiable agent coordination",
+      "subtitle": "RLT-TOT-001 · Totem Router · AMAMLJ (proposed)",
+      "description": "001A and 001A-P independently accepted for stored-score verification: 464/466 correct, 233 distinct encoded payloads, zero wrong selections, zero flips. Port: 18/18 VPS stages, 41 mapped control categories, 113 subcases, 50 planted defects detected and 9/9 corrected independent reviewer challenges. Pinned-weight inference and AMAMLJ protocol formalization proposed.",
+      "url": "/RLT-TOT-001/",
+      "status": "December 24: model-independent evaluation and port accepted by RLT; upstream submission/merge not verified, AMAMLJ formalization not implemented.",
+      "repositories": [
+        {
+          "name": "001A acceptance",
+          "url": "https://github.com/thinkthoughts/totem-router/blob/3e98e87d38bd8ff86294ab3c126954ba68b43c4c/research/rlt-tot-001/001A/INDEPENDENT-ACCEPTANCE.md"
+        },
+        {
+          "name": "001A-P independent acceptance",
+          "url": "https://github.com/thinkthoughts/totem-router/blob/e80beea01b64ff9e72e8dd497a9184a521729e9d/research/rlt-tot-001/001A-P/INDEPENDENT-ACCEPTANCE.md"
+        },
+        {
+          "name": "Upstream contribution branch",
+          "url": "https://github.com/thinkthoughts/totem-router/tree/rlt-tot-001a-pr"
+        },
+        {
+          "name": "Router upstream",
+          "url": "https://github.com/brandontautuan/totem-router"
+        },
+        {
+          "name": "AMAMLJ specification (proposed formalization)",
+          "url": "https://github.com/samiel-azmaien/amamlj/tree/2d28909edf084eb7c4c33e2a32d91598b0b365e1"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-rl-001",
       "title": "InfinityTwo — Exact finite exchange and PDE correspondence",
       "subtitle": "RLT-RL-001 · David Swanagon · Relational Lysis · Lean and RLT-RV",
