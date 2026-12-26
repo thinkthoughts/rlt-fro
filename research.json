@@ -6,6 +6,37 @@
   },
   "entries": [
     {
+      "id": "rlt-refuto-001",
+      "title": "Refuto & Errata — Certificate-to-claim correspondence",
+      "subtitle": "RLT-REFUTO-001 · replay integrity and witness availability",
+      "description": "RLT reproduced the planted-audit baseline and confirmed the maintainer's F-009 correction (Refuto PR #7): all 23 registered altered certificates rejected at the fixed revision. Errata v1.1.0: 22 PASS, 1 BLOCKED, 0 FAIL on the VPS; 151 checksums, ten helpers, 65 specification rows, one genuine Lean witness with a 17-instance control and seven reason-specific negative tests. Historical helper provenance remains blocked; the other 64 witnesses have not been independently replayed.",
+      "url": "/RLT-REFUTO-001/",
+      "status": "December 26: 001A and 001B1 accepted; 001B2 and 001C-R1 scope-qualified accepted; F-009 corrected upstream; helper provenance BLOCKED.",
+      "repositories": [
+        {
+          "name": "Research status",
+          "url": "https://github.com/thinkthoughts/Refuto/blob/bb3ab4899ab89aa8612f9a721d4f0ee5ecef81fe/research/rlt-refuto-001/PROJECT-STATUS.md"
+        },
+        {
+          "name": "Refuto issue #6",
+          "url": "https://github.com/pae-labs/Refuto/issues/6"
+        },
+        {
+          "name": "Upstream PR #7",
+          "url": "https://github.com/pae-labs/Refuto/pull/7"
+        },
+        {
+          "name": "Errata v1.1.0",
+          "url": "https://github.com/pae-labs/Errata/releases/tag/v1.1.0"
+        },
+        {
+          "name": "001C-R1 acceptance",
+          "url": "https://github.com/thinkthoughts/Refuto/blob/22dcc3515fc66c04c68e3bccb8fe4ecb957c3f42/research/rlt-refuto-001/001c-r1-addendum-001/ADDENDUM.md"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-tot-001",
       "title": "Totem — Verifiable agent coordination",
       "subtitle": "RLT-TOT-001 · Totem Router · AMAMLJ abstract model",
