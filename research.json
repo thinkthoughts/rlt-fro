@@ -6,6 +6,48 @@
   },
   "entries": [
     {
+      "id": "rlt-avnt-001",
+      "title": "avntSD — Solver-query correspondence",
+      "subtitle": "RLT-AVNT-001 · program verification and auditable query reporting",
+      "description": "Ayoub Issa’s avntSD enabled independent comparison of arithmetic semantics, actual SMT queries and emitted evidence. 12,482 arithmetic cases had zero disagreements; 10 registered correspondence cases covered 33 solver queries; Lean checked 31 theorems. The independently replayed 001D correction reports 33/33 queries rather than 26/33, with unchanged solver inputs and verdicts in the registered study. PR #10 is open, not merged.",
+      "url": "/RLT-AVNT-001/",
+      "status": "001A–D independently accepted within registered scope · public 001B/C evidence · PR #10 open",
+      "repositories": [
+        {
+          "name": "Upstream PR #10",
+          "url": "https://github.com/ayoubissa344-ship-it/avntsd/pull/10"
+        },
+        {
+          "name": "Evidence record",
+          "url": "https://github.com/thinkthoughts/avntsd/blob/986a840e196b3607fa1e74cd65b76ae5ead84083/RLT_AVNT_001D_ACCEPTANCE_R3.md"
+        },
+        {
+          "name": "Public archives",
+          "url": "https://github.com/thinkthoughts/avntsd/releases/tag/rlt-avnt-001-evidence-v1"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
+      "id": "rlt-bh-001",
+      "title": "Fractal Neural Synthesis — Whole-circuit unitarity",
+      "subtitle": "RLT-BH-001C-R2 · exact circuit composition",
+      "description": "Volkan Dagli’s public Fractal Neural Synthesis Paper 7 contribution proves an exact scaled inner-product identity for the even-register brickwork circuit in Lean 4.21.0. Eight headline theorems and 42 helpers; 73/73 independent VPS checks, with seven deliberately incorrect versions rejected. PR #10 was merged upstream December 24. Normalization is interpreted outside the Gaussian-integer model; floating-point error, entropy, and physical claims remain separate.",
+      "url": "/RLT-BH-001/",
+      "status": "73/73 independent VPS checks · PR #10 merged December 24",
+      "repositories": [
+        {
+          "name": "Upstream PR #10",
+          "url": "https://github.com/pCwOrM/fractal-neural-synthesis/pull/10"
+        },
+        {
+          "name": "Evidence record",
+          "url": "https://github.com/pCwOrM/fractal-neural-synthesis/blob/5870e4c918c7b67bdc72684b44028da0de6a1211/lean/PublishedCircuitUnitarity.lean"
+        }
+      ],
+      "accent": "green"
+    },
+    {
       "id": "rlt-refuto-001",
       "title": "Refuto & Errata — Certificate-to-claim correspondence",
       "subtitle": "RLT-REFUTO-001 · replay integrity and witness availability",
