@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observed": "2026-12-13",
+  "observed": "2026-12-27",
   "policy": {
     "In progress": "Preparing, testing, or draft PR not ready for review.",
     "Not acknowledged": "Non-draft contribution submitted; no substantive maintainer acknowledgment recorded in checked public upstream records.",
@@ -11,6 +11,33 @@
     "Closed — unmerged": "GitHub PR is closed without merge. This is a repository state, not evidence of a maintainer rejection."
   },
   "records": [
+    {
+      "id": "RLT-AVNT-PR-001",
+      "repository": "ayoubissa344-ship-it/avntsd",
+      "title": "Report every solver query in the verification ledger",
+      "commit": "bf70997e3e9b2603e1a37f7ccc368dfaa12ec7a1",
+      "pr": "https://github.com/ayoubissa344-ship-it/avntsd/pull/10",
+      "status": "Not acknowledged",
+      "github_state": "open",
+      "draft": false,
+      "observed": "2026-12-27",
+      "observation": "GitHub confirms open non-draft PR #10 on December 27, 2026. The maintainer previously invited the evidence and reporting follow-up; no review of this PR has been recorded.",
+      "verification": "Ayoub Issa’s avntSD enabled independent comparison of arithmetic semantics, actual SMT queries and emitted evidence. 12,482 arithmetic cases had zero disagreements; 10 registered correspondence cases covered 33 solver queries; Lean checked 31 theorems. The independently replayed 001D correction reports 33/33 queries rather than 26/33, with unchanged solver inputs and verdicts in the registered study. PR #10 is open, not merged. Acceptance: https://github.com/thinkthoughts/avntsd/blob/986a840e196b3607fa1e74cd65b76ae5ead84083/RLT_AVNT_001D_ACCEPTANCE_R3.md; public evidence: https://github.com/thinkthoughts/avntsd/releases/tag/rlt-avnt-001-evidence-v1"
+    },
+    {
+      "id": "RLT-BH-PR-001",
+      "repository": "pCwOrM/fractal-neural-synthesis",
+      "title": "Prove whole-circuit unitarity for the Paper 7 brickwork",
+      "commit": "4cf9b3828a8cb483048036818a7359b9b39ecfff",
+      "pr": "https://github.com/pCwOrM/fractal-neural-synthesis/pull/10",
+      "status": "Merged",
+      "github_state": "closed",
+      "draft": false,
+      "observed": "2026-12-27",
+      "observation": "GitHub confirms merge December 24, 2026 at 21:29:03 UTC.",
+      "verification": "Volkan Dagli’s public Fractal Neural Synthesis Paper 7 contribution proves an exact scaled inner-product identity for the even-register brickwork circuit in Lean 4.21.0. Eight headline theorems and 42 helpers; 73/73 independent VPS checks, with seven deliberately incorrect versions rejected. PR #10 was merged upstream December 24. Normalization is interpreted outside the Gaussian-integer model; floating-point error, entropy, and physical claims remain separate. Pinned merged source: https://github.com/pCwOrM/fractal-neural-synthesis/blob/5870e4c918c7b67bdc72684b44028da0de6a1211/lean/PublishedCircuitUnitarity.lean",
+      "merge_commit": "5870e4c918c7b67bdc72684b44028da0de6a1211"
+    },
     {
       "id": "RLT-LAW-PR-001",
       "repository": "pCwOrM/lean-tr-law",
