@@ -9,9 +9,9 @@
       "id": "rlt-avnt-001",
       "title": "avntSD — Solver-query correspondence",
       "subtitle": "RLT-AVNT-001 · program verification and auditable query reporting",
-      "description": "Ayoub Issa’s avntSD enabled independent comparison of arithmetic semantics, actual SMT queries and emitted evidence. 12,482 arithmetic cases had zero disagreements; 10 registered correspondence cases covered 33 solver queries; Lean checked 31 theorems. The independently replayed 001D correction reports 33/33 queries rather than 26/33, with unchanged solver inputs and verdicts in the registered study. PR #10 is open, not merged.",
+      "description": "Ayoub Issa’s avntSD enabled independent comparison of arithmetic semantics, actual SMT queries and emitted evidence. 12,482 arithmetic cases had zero disagreements; 10 registered correspondence cases covered 33 solver queries; Lean checked 31 theorems. The independently replayed 001D correction reports 33/33 queries rather than 26/33, with unchanged solver inputs and verdicts in the registered study. PR #10 merged upstream December 27, 2026; post-merge execution replay pending.",
       "url": "/RLT-AVNT-001/",
-      "status": "001A–D independently accepted within registered scope · public 001B/C evidence · PR #10 open",
+      "status": "001A–D independently accepted within registered scope · public 001B/C evidence · PR #10 merged · post-merge replay pending",
       "repositories": [
         {
           "name": "Upstream PR #10",
