@@ -1,6 +1,40 @@
 
 'use strict';
 
+// Research pages share this script; keep theme handling independent of the feed.
+(function initTheme() {
+  const key = 'rlt-theme';
+  const root = document.documentElement;
+  function bind() {
+    const button = document.getElementById('theme-toggle');
+    if (!button) return;
+    let theme = root.dataset.theme === 'dark' ? 'dark' : 'light';
+    try {
+      const saved = localStorage.getItem(key);
+      if (saved === 'dark' || saved === 'light') theme = saved;
+    } catch (_) {}
+
+    function apply(value) {
+      root.dataset.theme = value;
+      button.setAttribute('aria-pressed', String(value === 'dark'));
+      button.textContent = value === 'dark' ? '☼ Light' : '◐ Dark';
+    }
+
+    apply(theme);
+    button.addEventListener('click', () => {
+      const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      apply(next);
+      try { localStorage.setItem(key, next); } catch (_) {}
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bind, { once: true });
+  } else {
+    bind();
+  }
+})();
+
 // The JSON is the research record; this file only renders it.
 const message = document.querySelector('#message');
 const dismiss = document.querySelector('#dismiss');
