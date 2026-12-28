@@ -268,9 +268,9 @@
       "id": "rlt-kf-001",
       "title": "Normal Form — formal verification of stationary linear filters",
       "subtitle": "RLT-KF-001 · John Holder · Lean · RLT-RV",
-      "description": "001A/B, 001C and 002: independent VPS replay and author readings reconciled (23/23, 26/26 and 32/32 stages). 003: Lemma 7.6a, 20/20 independent engine-scope stages PASS; all eleven author readings accepted. 001D-R1: Proposition 3.1 stochastic relay derivation proved for the registered model; independent engine replay 25/25 PASS, all ten author readings accepted (not RV-reconciled). 004: Theorem 7.6 proved for the registered model; independent engine replay 28/28 PASS, 12/12 author readings accepted (not RV-reconciled). Full SDK/RV integration deferred for 003, 001D and 004. Next: Proposition 7.5(2), then Corollary 7.3, followed by a joint decision on SDK/RV integration; Corollary 7.4 and sharpness results 7.8–7.9 follow.",
+      "description": "001A/B, 001C and 002: independent VPS replay and author readings reconciled (23/23, 26/26 and 32/32 stages). 003: Lemma 7.6a, 20/20 independent engine-scope stages PASS; all eleven author readings accepted. 001D-R1: Proposition 3.1 stochastic relay derivation proved for the registered model; independent engine replay 25/25 PASS, all ten author readings accepted (not RV-reconciled). 004: Theorem 7.6 proved for the registered model; independent engine replay 28/28 PASS, 12/12 author readings accepted (not RV-reconciled). Full SDK/RV integration deferred for 003, 001D and 004. 005: Proposition 7.5(2) proved for finite signed-measure impulse responses; independent engine replay 24/24 PASS, 56/56 published evidence hashes verified, twelve author questions pending. Full SDK/RV integration remains deferred. Next: Corollary 7.3, then the joint SDK/RV decision gate; Corollary 7.4 and sharpness results 7.8–7.9 follow.",
       "url": "/RLT-KF-001/",
-      "status": "001A/B, 001C and 002 author readings reconciled; 003 independent engine VPS PASS 20/20, 48 sealed checksums, all eleven author readings accepted (not RV-reconciled). 001D-R1 independent engine VPS PASS 25/25, 58/58 published evidence checksums matched; all ten author readings accepted (not RV-reconciled). SDK/RV deferred; frozen KF-R09 UNRESOLVED, separate scoped model proof complete. 004 Theorem 7.6 proved for the registered model; independent engine VPS PASS 28/28, 64/64 published evidence hashes verified; 12/12 author readings accepted (not RV-reconciled); SDK/RV NOT_RUN (deferred). Next: Proposition 7.5(2), then Corollary 7.3, followed by a joint decision on SDK/RV integration; Corollary 7.4 and sharpness results 7.8–7.9 follow.",
+      "status": "001A/B, 001C and 002 author readings reconciled; 003 independent engine VPS PASS 20/20, 48 sealed checksums, all eleven author readings accepted (not RV-reconciled). 001D-R1 independent engine VPS PASS 25/25, 58/58 published evidence checksums matched; all ten author readings accepted (not RV-reconciled). SDK/RV deferred; frozen KF-R09 UNRESOLVED, separate scoped model proof complete. 004 Theorem 7.6 proved for the registered model; independent engine VPS PASS 28/28, 64/64 published evidence hashes verified; 12/12 author readings accepted (not RV-reconciled); SDK/RV NOT_RUN (deferred). 005: Proposition 7.5(2) proved for finite signed-measure impulse responses; independent engine replay 24/24 PASS, 56/56 published evidence hashes verified, twelve author questions pending. Full SDK/RV integration remains deferred. Next: Corollary 7.3, then the joint SDK/RV decision gate; Corollary 7.4 and sharpness results 7.8–7.9 follow.",
       "repositories": [
         {
           "name": "Pinned mathematical roadmap",
@@ -391,6 +391,18 @@
         {
           "name": "004 accepted author reading",
           "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/9ab09cd866bdd40436920001962f7dce296cb9e1/rlt-kf-004/AUTHOR_READING.md"
+        },
+        {
+          "name": "005 pinned report",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/a0d059fafc79b30978bae11a32d44aaed2d434aa/rlt-kf-005/REPORT.md"
+        },
+        {
+          "name": "005 sealed VPS evidence",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/tree/5044eb3a2e40a22ced63bf74598361061cd99271/rlt-kf-005/evidence/vps-acceptance"
+        },
+        {
+          "name": "005 author questions",
+          "url": "https://github.com/thinkthoughts/Bounded-Failure-Window/blob/a0d059fafc79b30978bae11a32d44aaed2d434aa/rlt-kf-005/AUTHOR_QUESTIONS.md"
         }
       ],
       "accent": "gold"
