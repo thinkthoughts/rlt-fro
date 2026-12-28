@@ -140,10 +140,14 @@
       "id": "rlt-rl-001",
       "title": "InfinityTwo — Exact finite exchange and PDE correspondence",
       "subtitle": "RLT-RL-001 · David Swanagon · Relational Lysis · Lean and RLT-RV",
-      "description": "001A: 259 original checks, 65 faults, six corrections, 33 Lean theorems and 14/14 VPS stages. 001B–D2: 12/12 independent VPS stages, 4,727 records per checker, 159 RLT proofs inventoried, exact bounded fractional exchange and explicit foundational limits. 001E/002: bounded finite-model arithmetic, matched-cost composition and 12/12 stages reproduced across three independent VPS runs. RLT-RV reconciliation remains INCOMPLETE (35/39 verified). 003A: independently ACCEPTED_SCOPED, 7/7 gates, 15,981 certified answer records, zero failures, 4,966 corrected records reproduced and zero unexplained differences. Strict DIFFERENT / NOT_SAME unchanged.",
+      "description": "001A: 259 original checks, 65 faults, six corrections, 33 Lean theorems and 14/14 VPS stages. 001B–D2: 12/12 independent VPS stages, 4,727 records per checker, 159 RLT proofs inventoried, exact bounded fractional exchange and explicit foundational limits. 001E/002: bounded finite-model arithmetic, matched-cost composition and 12/12 stages reproduced across three independent VPS runs. RLT-RV reconciliation remains INCOMPLETE (35/39 verified). 003A: independently ACCEPTED_SCOPED, 7/7 gates, 15,981 certified answer records, zero failures, 4,966 corrected records reproduced and zero unexplained differences. Strict DIFFERENT / NOT_SAME unchanged. 004A: 199/199 certified cells, 3,885/3,887 exact records, two machine-dependent timeouts, 29/29 hardening tests and all 17 hypothesis verdicts reproduced. The reading is a grouped binomial evaluation; cost depends on the dimensions and model.",
       "url": "/RLT-RL-001/",
-      "status": "December 27: 003A ACCEPTED_SCOPED; strict verdicts unchanged. Earlier 001A and 001B–D2 independently accepted; 001E/002 reproduced across three VPS runs. Author specifications and manuscript-dependent requirements remain open.",
+      "status": "December 28: 004A independently accepted in registered finite-exchange scope. December 27: 003A ACCEPTED_SCOPED; strict verdicts unchanged. Earlier 001A and 001B–D2 independently accepted; 001E/002 reproduced across three VPS runs. Author specifications and manuscript-dependent requirements remain open.",
       "repositories": [
+        {
+          "name": "004A independent acceptance",
+          "url": "https://github.com/thinkthoughts/InfinityTwo/blob/154b03662948aa7af94952a0f4930b409d94a7a8/RLT-RL-004A-ACCEPTANCE-ADDENDUM/ACCEPTANCE.md"
+        },
         {
           "name": "003A independent scoped acceptance",
           "url": "https://github.com/thinkthoughts/InfinityTwo/blob/cc0fdd2c8ae5e543f1db9ecf41d20b37396d1e94/RLT-RL-ACCEPT-003A-ADDENDUM/ACCEPTANCE.md"
