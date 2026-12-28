@@ -6,6 +6,25 @@
   },
   "entries": [
     {
+      "id": "rlt-cpfs-001",
+      "title": "CPFS and RLT-RV — Disciplined execution",
+      "subtitle": "RLT-CPFS-001A · independent verification of declared completion",
+      "description": "All 20 registered controls independently accepted. Genuine correction and deliberate sample-specific shortcut both pass 7/7 public behavioral cases; separately authored precommitted held-out cases show correction 24/24, shortcut 12/24 failures, zero execution errors. Genuine Lean checks distinguish proof validity, statement correspondence and axiom authorization. Private raw inputs remain undisclosed; CPFS Runner NOT_RUN.",
+      "url": "/RLT-CPFS-001/#acceptance",
+      "status": "001A independently accepted · 20/20 controls · 224/224 transferred evidence hashes · 001B proposed",
+      "repositories": [
+        {
+          "name": "Pinned acceptance",
+          "url": "https://github.com/thinkthoughts/rlt-rv/blob/891d8e469c99a6f21b56f05a5ae97726971fe20b/research/rlt-cpfs-001a/ACCEPTANCE-001.md"
+        },
+        {
+          "name": "Frozen candidate",
+          "url": "https://github.com/thinkthoughts/rlt-rv/tree/b4dfb3561d4ae5ab66f179e08203d9acb059c73d/research/rlt-cpfs-001a"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-avnt-001",
       "title": "avntSD — Solver-query correspondence",
       "subtitle": "RLT-AVNT-001 · program verification and auditable query reporting",
