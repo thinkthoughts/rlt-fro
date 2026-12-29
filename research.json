@@ -6,6 +6,29 @@
   },
   "entries": [
     {
+      "id": "rlt-dop-001",
+      "title": "Doppio — Independent verification",
+      "subtitle": "RLT-DOP-001 · executable reproduction, harness integrity and proof replay",
+      "description": "Ten byte-identical rebuilds across two hosts; the original 238 Arena inputs and 366 protected control records agree across both hosts. HC-001 developer comparison: 299 registered inputs, zero verdict disagreements with con-leche. Two harness findings reported upstream as Doppio issues #2 and #3; neither is a logical soundness violation. Full independent proof replay, Lean kernel check and Mathlib performance remain outstanding.",
+      "url": "/doppio/",
+      "status": "001A not accepted · 10/10 identical rebuilds · HC-001 developer candidate · independent proof replay outstanding",
+      "repositories": [
+        {
+          "name": "Pinned preliminary results",
+          "url": "https://github.com/thinkthoughts/doppio/blob/f9586eba4a3681a4b18a4d3eb7773eba53e7188c/research/rlt-dop-001/PRELIMINARY-RESULTS.md"
+        },
+        {
+          "name": "Upstream issue #2",
+          "url": "https://github.com/leanprover/doppio/issues/2"
+        },
+        {
+          "name": "Upstream issue #3",
+          "url": "https://github.com/leanprover/doppio/issues/3"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-cpfs-001",
       "title": "CPFS and RLT-RV — Disciplined execution",
       "subtitle": "RLT-CPFS-001A · independent verification of declared completion",
