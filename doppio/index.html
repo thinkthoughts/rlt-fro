@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RLT-DOP-001: independent reproduction of Doppio, byte-identical executable builds, verification-harness findings, and the outstanding binary soundness proof replay.">
+<title>Doppio · Independent Verification · RLT-FRO</title>
+<link rel="canonical" href="https://rlt-fro.now/doppio/">
+<link rel="stylesheet" href="/styles/site.css">
+<link rel="stylesheet" href="/styles/home.css">
+<style>
+.dop-page .section p,.dop-page .section li{max-width:85ch}
+.dop-page code{overflow-wrap:anywhere;word-break:break-word}
+.dop-page .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.dop-page table{width:100%;border-collapse:collapse;font-size:.94rem}
+.dop-page th,.dop-page td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.dop-page th{background:var(--paper2);font-weight:650}
+.dop-page tr:last-child td{border-bottom:0}
+.dop-page .nums th:not(:first-child),.dop-page .nums td:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.dop-page .open{color:var(--warm);font-weight:650}
+.dop-page .pass{color:var(--good);font-weight:650}
+.dop-page .feature-points dd{white-space:normal;text-align:right}
+.dop-page .project{display:block}
+.dop-page .records{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.dop-page .record-list li{margin:.5em 0}
+.dop-page .section-head{margin-bottom:20px}
+@media(max-width:720px){.dop-page .records{grid-template-columns:1fr}.dop-page th,.dop-page td{padding:8px 10px}.dop-page .header-inner{flex-wrap:wrap;padding:12px 0}.dop-page .navlinks{justify-content:flex-start}}
+</style>
+</head>
+<body class="home research-page dop-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell header-inner">
+<nav class="nav navlinks" aria-label="Research navigation">
+<a href="/">Research</a><a href="#results">Results</a><a href="#findings">Findings</a><a href="#roadmap">Roadmap</a><a href="#evidence">Evidence</a>
+<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">◐ Theme</button>
+</nav><a class="brand" href="/" aria-label="RLT-FRO home">RLT<span>-FRO</span></a>
+</div></header>
+<main class="shell" id="main">
+<section class="hero" aria-labelledby="project-title">
+<span class="kicker">RLT-DOP-001 · Open-source proof checking · Independent verification</span>
+<h1 id="project-title">Doppio<span class="accent">.</span></h1>
+<p class="hero-subtitle">Reproducing the executable. Testing the harness. Replaying the proof.</p>
+<p class="hero-body">Doppio, created by Daejun Park, Marc Brooker and Soonho Kong, is an x86-64 assembly Lean type checker with a machine-checked soundness argument tied to its executable. RLT-FRO investigates the reproducibility and verification boundary of this work independently, including the infrastructure needed to evaluate AI-generated optimizations without relying on an AI model's assurances.</p>
+<p class="hero-body"><strong>Current state · December 28, 2026:</strong> preliminary results reproduced; RLT-DOP-001A is <span class="open">not accepted</span>. Full binary soundness proof replay remains outstanding.</p>
+<div class="actions">
+<a class="primary" href="#results">Reproduced results</a>
+<a class="secondary" href="https://github.com/thinkthoughts/doppio/blob/f9586eba4a3681a4b18a4d3eb7773eba53e7188c/research/rlt-dop-001/PRELIMINARY-RESULTS.md">Pinned evidence summary</a>
+<a class="secondary" href="https://leanprover.github.io/doppio/">Original Doppio project</a>
+<a class="secondary" href="https://github.com/thinkthoughts/doppio">RLT research fork</a>
+</div>
+</section>
+
+<section class="section" id="results"><div class="section-head"><h2>Reproducible results</h2><span class="eyebrow">001A · partial results</span></div>
+<article class="rlt-feature">
+<div><h3>10 rebuilds, one executable</h3>
+<p>Five builds on the developer host and five on a separate Ubuntu 22.04 reviewer VPS produced the same SHA-256 as the pinned Doppio binary using GNU binutils 2.41. The original 238 Arena inputs reproduced the published 135 accepts, 95 rejects and 8 declines on both hosts; all 366 protected-input control records agreed.</p>
+<p>The corrected HC-001 harness subsequently recorded no verdict disagreement between Doppio and con-leche on 299 registered inputs on the developer host, including 21 defective copies rejected by both. This is a larger developer-side comparison, not an additional two-host reproduction.</p>
+<p><a href="https://github.com/thinkthoughts/doppio/blob/11b650f4c31d29d5b4fffdf541e81a128907330f/research/rlt-dop-001/001A/reconciliation/RECONCILIATION.md">Two-host reconciliation</a> · <a href="https://github.com/thinkthoughts/doppio/blob/4c580b2c95d3cc021dc0ce5002bd9489f12949d9/research/rlt-dop-001/001A/HC-001/REPORT.md">HC-001 developer report</a></p>
+</div>
+<div class="feature-points"><h4>Recorded observations</h4><dl>
+<div class="item"><dt>Byte-identical rebuilds</dt><dd>10 / 10</dd></div>
+<div class="item"><dt>Separate hosts</dt><dd>2</dd></div>
+<div class="item"><dt>Earlier Arena inputs, both hosts</dt><dd>238</dd></div>
+<div class="item"><dt>Protected control records</dt><dd>366 / 366</dd></div>
+<div class="item"><dt>Expanded HC-001 inputs (developer)</dt><dd>299</dd></div>
+<div class="item"><dt>Verdict disagreements (HC-001)</dt><dd>0</dd></div>
+</dl><p class="fine">Doppio and con-leche are related checkers. Agreement is empirical evidence, not a substitute for a soundness proof.</p></div>
+</article>
+<h3>Expanded comparison · HC-001 developer run</h3>
+<div class="table-wrap" role="region" aria-label="Results for 299 registered inputs" tabindex="0"><table class="nums">
+<thead><tr><th scope="col">Registered set</th><th scope="col">Inputs</th><th scope="col">Both accept</th><th scope="col">Both reject</th><th scope="col">Both decline</th></tr></thead>
+<tbody>
+<tr><th scope="row">Arena good</th><td>140</td><td>135</td><td>0</td><td>5</td></tr>
+<tr><th scope="row">Arena bad</th><td>98</td><td>0</td><td>95</td><td>3</td></tr>
+<tr><th scope="row">Frozen controls</th><td>31</td><td>13</td><td>12</td><td>6</td></tr>
+<tr><th scope="row">Defective copies</th><td>21</td><td>0</td><td>21</td><td>0</td></tr>
+<tr><th scope="row">Copies the format leaves open</th><td>9</td><td>4</td><td>5</td><td>0</td></tr>
+<tr><th scope="row">Total</th><td>299</td><td>152</td><td>133</td><td>14</td></tr>
+</tbody></table></div>
+<p class="fine">Declines are retained as declines, not counted as accepted or rejected proofs. This registered corpus is not the entire current Lean Kernel Arena.</p>
+</section>
+
+<section class="section" id="findings"><div class="section-head"><h2>Verification-harness findings</h2><span class="eyebrow">Upstream reports &amp; local corrections</span></div>
+<div class="records">
+<article class="project"><span class="eyebrow">DOP-F13 · Upstream issue #2</span><h3>Virtual-address reservation</h3><p>Extreme work-region requests of 60,000 and 63,000 GiB could fail with ENOMEM under 32-bit mmap randomization. The corrected start-test harness passed 12/12 groups at that setting. The original failures remain recorded under scoped exception RX-001. This concerns allocation-test behavior, not mathematical soundness.</p><a href="https://github.com/leanprover/doppio/issues/2">Upstream report →</a></article>
+<article class="project"><span class="eyebrow">DOP-F14 · Upstream issue #3</span><h3>Concurrent build of a shared module</h3><p>Two planted-test cases can compile <code>Cases.BadUsed</code> concurrently. The original VPS run scored 118/119 and the rerun 119/119. The developer reproduction supports a likely race; it does not prove the original VPS overlap. With prebuilding, 9/9 corrected runs scored 119/119.</p><a href="https://github.com/leanprover/doppio/issues/3">Upstream report →</a></article>
+<article class="project"><span class="eyebrow">DOP-F15 · Local finding</span><h3>Missing strict-refusal case</h3><p>HC-001 also corrected a memory-size test where the required refusal was not actually enforced. This finding is documented locally; no upstream report is claimed.</p><a href="https://github.com/thinkthoughts/doppio/blob/4c580b2c95d3cc021dc0ce5002bd9489f12949d9/research/rlt-dop-001/001A/HC-001/REPORT.md#the-corrections">Correction evidence →</a></article>
+<article class="project"><span class="eyebrow">HC-001 · Candidate controls</span><h3>Testing the verification harness itself</h3><p>54/54 registered harness controls and 14/14 correction controls held across developer runs. Local patches are applied to disposable copies; original test records and upstream source are unchanged. Independent acceptance of HC-001 remains outstanding.</p><a href="https://github.com/thinkthoughts/doppio/blob/4c580b2c95d3cc021dc0ce5002bd9489f12949d9/research/rlt-dop-001/001A/HC-001/REGISTRATION.md">Preregistered controls →</a></article>
+</div>
+</section>
+
+<section class="section" id="scope"><div class="section-head"><h2>What exactly is being verified?</h2></div>
+<article class="rlt-feature"><div>
+<h3>Binary soundness is distinct from end-to-end acceptance</h3>
+<p>Under the theorem's stated model and assumptions, if the identified Doppio executable accepts the bytes it reads, its verified reference checker con-leche accepts the declarations read from those bytes. The result does not by itself guarantee that a source statement matches its intended meaning, that the input is complete, that every valid export is accepted, or that a run meets a performance target.</p>
+<p>RLT-RV investigates the additional evidence needed for acceptance: exact executable identity, protected input delivery, target declaration coverage, proof replay, and statement correspondence. A matching path hash before and after a run alone does not establish which bytes the process read. An empty or truncated export may receive exit status zero without checking the intended declaration.</p>
+<p>The RLT study has not independently validated upstream's Mathlib instruction counts or the full proof. No RLT-RV-admitted outcome is claimed.</p>
+</div><div class="feature-points"><h4>Three distinct questions</h4>
+<dl><div class="item"><dt>Is the executable reproducible?</dt><dd>Observed</dd></div><div class="item"><dt>Do the checker verdicts agree?</dt><dd>Observed</dd></div><div class="item"><dt>Has the binary proof been independently replayed?</dt><dd class="open">Outstanding</dd></div></dl>
+<p class="fine"><a href="https://github.com/thinkthoughts/doppio/tree/e56b228b/research/rlt-dop-001">Phase 0 registration and trust boundary</a> · <a href="https://github.com/thinkthoughts/rlt-rv">RLT-RV</a></p>
+</div></article></section>
+
+<section class="section" id="roadmap"><div class="section-head"><h2>Research roadmap</h2><span class="eyebrow">Living project record</span></div>
+<div class="table-wrap" role="region" aria-label="Research gates" tabindex="0"><table>
+<thead><tr><th scope="col">Gate / stage</th><th scope="col">State</th><th scope="col">Scope</th></tr></thead><tbody>
+<tr><th scope="row">Phase 0</th><td class="pass">Registered</td><td>Archive identities, theorem boundary and acceptance criteria.</td></tr>
+<tr><th scope="row">A1–A3, A6a–b</th><td class="pass">Reproduced</td><td>Executable identity, rebuild determinism, Arena baseline and protected controls across two hosts.</td></tr>
+<tr><th scope="row">A6c / A6e</th><td>Deviation / rerun</td><td>Scoped RX-001 for A6c; A6e passed on rerun. First attempts retained.</td></tr>
+<tr><th scope="row">HC-001</th><td class="open">Developer candidate</td><td>Independent acceptance pending; proof and correspondence inconclusive.</td></tr>
+<tr><th scope="row">A4 / A5 / A6d / A6f</th><td class="open">Outstanding</td><td>Complete proof replay, Lean kernel check, full 100-case instruction-form tests, generated byte layer.</td></tr>
+<tr><th scope="row">A7</th><td class="open">Not run</td><td>Independent Mathlib performance measurement.</td></tr>
+<tr><th scope="row">001B onward</th><td class="open">Not started</td><td>Further registered correspondence, cross-checker, optimization and RLT-RV investigations subject to their own gates.</td></tr>
+</tbody></table></div>
+<p><strong>Immediate next step:</strong> a separately provisioned large-host replay with sealed evidence and kernel-level checks. Results will be appended here after reconciliation; a resource estimate is not an execution result.</p>
+<article class="rlt-feature"><div><h3>Related research · Lean Kernel Arena</h3><p>RLT-ARENA-001 is a separate investigation into benchmark inputs, checker execution, evidence integrity and the feasibility of a qualified native RLT fragment. Its scope is not an official RLT Arena submission. The A0-002 input-generation attempt remains blocked by a missing intake archive; no checker benchmark was executed by that attempt.</p><p><a href="https://github.com/thinkthoughts/lean-kernel-arena">Arena research fork</a> · <a href="https://github.com/thinkthoughts/lean-kernel-arena/tree/a2ffec9573cdd5e92c3477f6e6d97cf98f08b271/research/rlt-arena-001/001A/A0-002">Registered generation intake</a></p></div><div class="feature-points"><h4>Boundary</h4><p>RLT is not presented as an official Arena entrant. A Lean benchmark result and an RLT verification record are distinct artifacts.</p></div></article>
+</section>
+
+<section class="section" id="evidence"><div class="section-head"><h2>Evidence and pinned identities</h2></div>
+<article class="rlt-feature"><div><h3>Primary research records</h3><ul class="record-list">
+<li><a href="https://github.com/thinkthoughts/doppio/tree/e56b228b/research/rlt-dop-001">Phase 0 registration</a></li>
+<li><a href="https://github.com/thinkthoughts/doppio/blob/11b650f4c31d29d5b4fffdf541e81a128907330f/research/rlt-dop-001/001A/reconciliation/RECONCILIATION.md">001A two-host reconciliation and sealed evidence identities</a></li>
+<li><a href="https://github.com/thinkthoughts/doppio/blob/07ac19ba65a8c74925c238b70b72dcb1a58ce022/research/rlt-dop-001/001A/REVIEWER-DECISIONS-001.md">Reviewer decisions and exception RX-001</a></li>
+<li><a href="https://github.com/thinkthoughts/doppio/blob/4c580b2c95d3cc021dc0ce5002bd9489f12949d9/research/rlt-dop-001/001A/HC-001/REPORT.md">HC-001 developer report, controls and limitations</a></li>
+<li><a href="https://github.com/thinkthoughts/doppio/blob/07ac19ba65a8c74925c238b70b72dcb1a58ce022/research/rlt-dop-001/001A/replay/RUNBOOK.md">Larger-host replay runbook</a></li>
+<li><a href="https://github.com/thinkthoughts/doppio/blob/f9586eba4a3681a4b18a4d3eb7773eba53e7188c/research/rlt-dop-001/PRELIMINARY-RESULTS.md">Public preliminary evidence index</a></li></ul>
+</div><div class="feature-points"><h4>Exact study pins</h4>
+<p>Doppio source<br><code>519cff12133ef034313107a7b46c8822be52f905</code></p>
+<p>Executable SHA-256<br><code>ad803a392c206e5ace44983dac0fac5e2b6b59371b280e47b41e69c58fa17bfa</code></p>
+<p>con-leche source<br><code>e3f386afa3429c9cae6e8f1280710eb23a120683</code></p>
+<p>Lean 4.37.0 · GNU binutils 2.41</p>
+</div></article>
+<p class="fine">Doppio and con-leche are upstream projects of their respective authors. RLT-FRO's work is an independent research assessment, not a collaboration, endorsement, certification or replacement for upstream proof guarantees. See the <a href="/attribution/">research attribution policy</a>.</p>
+</section>
+</main><footer class="footer"><div class="shell"><a href="/">RLT-FRO research</a> · <a href="/RV/">Reciprocal verification</a> · <a href="/attribution/">Attribution</a></div></footer>
+<script src="/site.js"></script>
+</body></html>
