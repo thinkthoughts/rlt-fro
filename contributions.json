@@ -124,14 +124,15 @@
       "repository": "TOTOGT/DM3-lab",
       "title": "Harden R10 declaration-specific axiom report validation",
       "pr": "https://github.com/TOTOGT/DM3-lab/pull/42",
-      "status": "Under review",
-      "github_state": "open",
+      "status": "Merged",
+      "github_state": "closed",
       "draft": false,
-      "observed": "2026-12-18",
-      "observation": "Pablo provided a substantive review, correction and four regression cases; corrected parser reproduced by RLT. GitHub confirms open and unmerged.",
+      "observed": "2026-12-29",
+      "observation": "GitHub confirms merge on 2026-12-21T20:54:41Z at 8f8b513da58e7cc04f78b2a71ac73ee56b3c95c3. Public parser results retain their original scope; merged-revision replay not performed in this update.",
       "verification": "Historical 17/17 tests and 15/15 comparative cases; expanded suite 19/21 on original parser and 21/21 after Pablo's correction. Parser behavior only; no new Euler kernel replay asserted.",
       "commit": "eb1c27b91b4e2e465c83cbbfa2090e65bfdc6cff",
-      "mergeable": true
+      "merged_at": "2026-12-21T20:54:41Z",
+      "merge_commit": "8f8b513da58e7cc04f78b2a71ac73ee56b3c95c3"
     },
     {
       "id": "RLT-FP-001",
@@ -443,13 +444,14 @@
       "title": "Harden R10 declaration-specific axiom report validation",
       "commit": "eb1c27b91b4e2e465c83cbbfa2090e65bfdc6cff",
       "pr": "https://github.com/TOTOGT/DM3-lab/pull/42",
-      "status": "Under review",
-      "github_state": "open",
+      "status": "Merged",
+      "github_state": "closed",
       "draft": false,
       "verification": "Historical 17/17 tests and 15/15 comparative cases; expanded suite 19/21 on original parser and 21/21 after Pablo's correction. Parser behavior only; no new Euler kernel replay asserted.",
-      "observed": "2026-12-18",
-      "observation": "Pablo provided a substantive review, correction and four regression cases; corrected parser reproduced by RLT. GitHub confirms open and unmerged.",
-      "mergeable": true
+      "observed": "2026-12-29",
+      "observation": "GitHub confirms merge on 2026-12-21T20:54:41Z at 8f8b513da58e7cc04f78b2a71ac73ee56b3c95c3. Public parser results retain their original scope; merged-revision replay not performed in this update.",
+      "merged_at": "2026-12-21T20:54:41Z",
+      "merge_commit": "8f8b513da58e7cc04f78b2a71ac73ee56b3c95c3"
     },
     {
       "id": "RLT-ATTEST-001C",

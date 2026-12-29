@@ -809,7 +809,7 @@
       "subtitle": "Euler 1747 · Schubert geometry · RLT-RV",
       "description": "Independent mathematical research exchange, public R10 parser review, pinned Schubert evidence and reusable RLT verification software. Pablo's correction and four regression tests reproduced by RLT: 21/21 corrected parser tests.",
       "url": "/RV/",
-      "status": "December 18: PR #42 under review, open and unmerged; joint Euler report publication pending mutual approval; geometric identification and external Schubert review pending.",
+      "status": "December 29: PR #42 merged December 21; joint Euler report publication and external Schubert review pending. Optional interoperability proposed, not run.",
       "repositories": [
         {
           "name": "PR #42",
@@ -834,6 +834,18 @@
         {
           "name": "RLT-RV",
           "url": "https://github.com/thinkthoughts/rlt-rv"
+        },
+        {
+          "name": "G6 Euler research",
+          "url": "https://g6llc.github.io/euler-1747.html"
+        },
+        {
+          "name": "DM3 verification register",
+          "url": "https://totogt.github.io/geometry/book7/verify/euler.html"
+        },
+        {
+          "name": "Proposed interoperability and reconciliation",
+          "url": "https://github.com/thinkthoughts/rlt-rv/blob/c10e00b4beeb4022f1234c9251aa2177c895339d/DM3-INTEROPERABILITY.md"
         }
       ],
       "accent": "blue"
