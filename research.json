@@ -241,10 +241,14 @@
       "id": "rlt-monoclinic-lean",
       "title": "Monoclinic classification · Stage 056",
       "subtitle": "RLT-MONOCLINIC-001E-A · Stage 056 whole-repository assessment",
-      "description": "Independent assessment of John A. Evans’s new Lean release: architecture, declaration inventory, archived verification evidence, mathematical scope and trust boundaries. The PreLean companion proof remains preserved; the new baseline audit is preregistered and has not begun.",
+      "description": "Independent assessment of John A. Evans’s new Lean release: architecture, declaration inventory, archived verification evidence, mathematical scope and trust boundaries. Bounded VPS replay reproduced all 24 calculation groups and the 83-module Theorem 11.2 cone; full Lean rebuild and independent-kernel replay remain outstanding.",
       "url": "/RLT-MONOCLINIC-LEAN/",
-      "status": "Preregistered · 9 audit obligations NOT_RUN",
+      "status": "Bounded VPS acceptance PASS · 30 December 2026",
       "repositories": [
+        {
+          "name": "VPS acceptance record",
+          "url": "https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification/blob/278b8c1c3897ca1a2f4079d41da89719bcb39432/rlt/acceptance/MONOCLINIC-001E-A-VPS-RECORD.md"
+        },
         {
           "name": "Audit specification",
           "url": "https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean/blob/6157a2cb5a378cc6e637817978859175564aeb3b/RLT-MONOCLINIC-001E-A.md"
