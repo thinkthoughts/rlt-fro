@@ -238,6 +238,25 @@
       "accent": "blue"
     },
     {
+      "id": "rlt-monoclinic-lean",
+      "title": "Monoclinic classification · Stage 056",
+      "subtitle": "RLT-MONOCLINIC-001E-A · Stage 056 whole-repository assessment",
+      "description": "Independent assessment of John A. Evans’s new Lean release: architecture, declaration inventory, archived verification evidence, mathematical scope and trust boundaries. The PreLean companion proof remains preserved; the new baseline audit is preregistered and has not begun.",
+      "url": "/RLT-MONOCLINIC-LEAN/",
+      "status": "Preregistered · 9 audit obligations NOT_RUN",
+      "repositories": [
+        {
+          "name": "Audit specification",
+          "url": "https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean/blob/6157a2cb5a378cc6e637817978859175564aeb3b/RLT-MONOCLINIC-001E-A.md"
+        },
+        {
+          "name": "Pinned upstream release",
+          "url": "https://github.com/johndtuesday/Incompressible_Monoclinic_Classification/tree/f3ee6f1cbee971b332490dfb650b1ba795d7d4a1"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-oxi-001-integration",
       "title": "RLT-OXI-001 — Independent same-export backend comparison",
       "subtitle": "RLT-RV · SDK-004C · O1/F01 · O2",
