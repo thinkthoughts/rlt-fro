@@ -241,13 +241,21 @@
       "id": "rlt-evans",
       "title": "The Reading Level Test of John Evans' Open Source Repositories",
       "subtitle": "RLT-EVANS · consolidated repository research report",
-      "description": "Fifteen findings across four scoped repository inputs: independent reproducibility, mathematical derivations, statement correspondence, formal proofs, verification controls and cross-repository results. Full joint Stage 056 integration remains open.",
+      "description": "Eighteen findings across four scoped repository inputs, including a sealed cross-classification investigation: effective rank 40, conditional 39-law sufficiency, spherical completion and orthotropic equivalence. Human mathematical review and full joint Stage 056 integration remain open.",
       "url": "/RLT-EVANS/",
-      "status": "Pilot report v0.1 · bounded bridge acceptance PASS",
+      "status": "Pilot report v0.2 · 001C sealed · T-C11 human review pending",
       "repositories": [
         {
-          "name": "Full report and findings register",
-          "url": "https://github.com/thinkthoughts/rlt-fro/blob/73c4bec72fb89d6b20e507e60c4b18a0e947ab97/RLT-EVANS/REPORT.md"
+          "name": "Current report and findings register",
+          "url": "https://github.com/thinkthoughts/rlt-fro/blob/main/RLT-EVANS/REPORT.md"
+        },
+        {
+          "name": "Conversation status",
+          "url": "https://github.com/thinkthoughts/rlt-fro/blob/main/RLT-EVANS/conversation-status/2026-12-31.md"
+        },
+        {
+          "name": "Sealed 001C mathematical report",
+          "url": "https://github.com/thinkthoughts/Incompressible_Transversely_Isotropic_Classification_PreLean/blob/a2a931a86f90b0bee6f4c3f9a67ec6867f4891b3/rlt/TRANSVERSE-001C/REPORT.md"
         },
         {
           "name": "RLT report template",
