@@ -241,10 +241,14 @@
       "id": "rlt-monoclinic-lean",
       "title": "Monoclinic classification · Stage 056",
       "subtitle": "RLT-MONOCLINIC-001E-A · Stage 056 whole-repository assessment",
-      "description": "Independent assessment of John A. Evans’s new Lean release: architecture, declaration inventory, archived verification evidence, mathematical scope and trust boundaries. Bounded VPS replay reproduced all 24 calculation groups and the 83-module Theorem 11.2 cone; full Lean rebuild and independent-kernel replay remain outstanding.",
+      "description": "Independent assessment of John A. Evans’s new Lean release: architecture, declaration inventory, archived verification evidence, mathematical scope and trust boundaries. Bounded VPS replay reproduced all 24 calculation groups and the 83-module Theorem 11.2 cone. Eight follow-up Ericksen-side bridge declarations checked; actual Stage 056 integration, full Lean rebuild and independent-kernel replay remain outstanding.",
       "url": "/RLT-MONOCLINIC-LEAN/",
       "status": "Bounded VPS acceptance PASS · 30 December 2026",
       "repositories": [
+        {
+          "name": "Smooth-law bridge composition",
+          "url": "https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification/blob/889ac508a38de25a34373a3d108b42390e9567fd/rlt/monoclinic-001e-b/ATTEMPT-004.md"
+        },
         {
           "name": "VPS acceptance record",
           "url": "https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification/blob/278b8c1c3897ca1a2f4079d41da89719bcb39432/rlt/acceptance/MONOCLINIC-001E-A-VPS-RECORD.md"
