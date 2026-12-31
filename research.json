@@ -238,6 +238,25 @@
       "accent": "blue"
     },
     {
+      "id": "rlt-evans",
+      "title": "The Reading Level Test of John Evans' Open Source Repositories",
+      "subtitle": "RLT-EVANS · consolidated repository research report",
+      "description": "Fifteen findings across four scoped repository inputs: independent reproducibility, mathematical derivations, statement correspondence, formal proofs, verification controls and cross-repository results. Full joint Stage 056 integration remains open.",
+      "url": "/RLT-EVANS/",
+      "status": "Pilot report v0.1 · bounded bridge acceptance PASS",
+      "repositories": [
+        {
+          "name": "Full report and findings register",
+          "url": "https://github.com/thinkthoughts/rlt-fro/blob/73c4bec72fb89d6b20e507e60c4b18a0e947ab97/RLT-EVANS/REPORT.md"
+        },
+        {
+          "name": "RLT report template",
+          "url": "https://github.com/thinkthoughts/rlt-fro/blob/918c0fddef7b53701c48d17b49d8cbfa3a9daf39/RLT-REPORT-TEMPLATE.md"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-monoclinic-lean",
       "title": "From spherical exclusion to a shared classification",
       "subtitle": "RLT-MONOCLINIC · Ericksen–Stage 056 bridge",
