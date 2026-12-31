@@ -239,9 +239,9 @@
     },
     {
       "id": "rlt-monoclinic-lean",
-      "title": "Monoclinic classification · Stage 056",
-      "subtitle": "RLT-MONOCLINIC-001E-A · Stage 056 whole-repository assessment",
-      "description": "Independent assessment of John A. Evans’s new Lean release: architecture, declaration inventory, archived verification evidence, mathematical scope and trust boundaries. Bounded VPS replay reproduced all 24 calculation groups and the 83-module Theorem 11.2 cone. Follow-up bounded acceptance reproduced ten bridge declarations (including two against the relocated Stage 056 interface) and ten adversarial controls. Original Ravel consumer, full joint integration and independent-kernel replay remain outstanding.",
+      "title": "From spherical exclusion to a shared classification",
+      "subtitle": "RLT-MONOCLINIC · Ericksen–Stage 056 bridge",
+      "description": "An alternative moving-frame proof led to an audit of John A. Evans’s full Lean release and a checked mathematical connection between the smooth-law and C³-law classifications. Ten bridge declarations and ten adversarial controls passed bounded VPS acceptance; the original Stage 056 consumer and full joint integration remain open.",
       "url": "/RLT-MONOCLINIC-LEAN/",
       "status": "Bounded VPS acceptance PASS · 30 December 2026",
       "repositories": [
