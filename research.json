@@ -185,10 +185,10 @@
     {
       "id": "rlt-bh-001",
       "title": "Fractal Neural Synthesis — Whole-circuit unitarity",
-      "subtitle": "RLT-BH-001C-R2 · exact circuit composition",
-      "description": "Volkan Dagli’s public Fractal Neural Synthesis Paper 7 contribution proves an exact scaled inner-product identity for the even-register brickwork circuit in Lean 4.21.0. Eight headline theorems and 42 helpers; 73/73 independent VPS checks, with seven deliberately incorrect versions rejected. PR #10 was merged upstream December 24. Normalization is interpreted outside the Gaussian-integer model; floating-point error, entropy, and physical claims remain separate.",
+      "subtitle": "RLT-BH-001C-R2 · exact circuit composition · v6.1",
+      "description": "Paper 7 v6.1 incorporates the merged RLT whole-circuit unitarity proof: 8 headline theorems and 42 helpers, 73/73 independent VPS acceptance checks and 7/7 incorrect variants rejected for v6.0 contribution. Upstream v6.1 lists 28 headline theorems in two modules and green CI; independent v6.1 replay is pending.",
       "url": "/RLT-BH-001/",
-      "status": "73/73 independent VPS checks · PR #10 merged December 24",
+      "status": "PR #10 merged December 24 · v6.1 announced January 1 · 001D proposed",
       "repositories": [
         {
           "name": "Upstream PR #10",
@@ -197,9 +197,48 @@
         {
           "name": "Evidence record",
           "url": "https://github.com/pCwOrM/fractal-neural-synthesis/blob/5870e4c918c7b67bdc72684b44028da0de6a1211/lean/PublishedCircuitUnitarity.lean"
+        },
+        {
+          "name": "Paper 7 v6.1",
+          "url": "https://doi.org/10.5281/zenodo.25873642"
+        },
+        {
+          "name": "RLT-DAGLI report",
+          "url": "https://rlt-fro.now/RLT-DAGLI/"
+        },
+        {
+          "name": "001D registration",
+          "url": "https://github.com/thinkthoughts/fractal-neural-synthesis/blob/a8293019e65f7ee46e8aa77700039b3e8ed30085/rlt/bh-001d/REGISTRATION.md"
         }
       ],
       "accent": "green"
+    },
+    {
+      "id": "rlt-dagli",
+      "title": "The Reading Level Test of Volkan Dagli’s Open Source Repositories",
+      "subtitle": "RLT-DAGLI · consolidated repository research report",
+      "description": "RLT’s public review of Paper 7 reproduced 1,491 telemetry values, checked 20 original Lean theorems across three kernels, and contributed whole-circuit unitarity (PR #10, 73/73 VPS acceptance). Paper 7 v6.1 credits RLT and includes the contribution; independent v6.1 follow-up is registered, execution pending.",
+      "url": "/RLT-DAGLI/",
+      "status": "v6.1 released (author-reported) · PR #10 merged · 001D proposed",
+      "repositories": [
+        {
+          "name": "Full report",
+          "url": "https://github.com/thinkthoughts/rlt-fro/blob/main/RLT-DAGLI/REPORT.md"
+        },
+        {
+          "name": "Conversation status",
+          "url": "https://github.com/thinkthoughts/rlt-fro/blob/main/RLT-DAGLI/conversation-status/2027-01-01.md"
+        },
+        {
+          "name": "Paper 7 v6.1",
+          "url": "https://doi.org/10.5281/zenodo.25873642"
+        },
+        {
+          "name": "001D registration",
+          "url": "https://github.com/thinkthoughts/fractal-neural-synthesis/blob/a8293019e65f7ee46e8aa77700039b3e8ed30085/rlt/bh-001d/REGISTRATION.md"
+        }
+      ],
+      "accent": "blue"
     },
     {
       "id": "rlt-refuto-001",
