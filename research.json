@@ -6,6 +6,37 @@
   },
   "entries": [
     {
+      "id": "rlt-hcf",
+      "title": "The Reading Level Test of Higher Category Formalization’s Open Source Repositories",
+      "subtitle": "RLT-HCF · HTT replay and Higher Algebra source correspondence",
+      "description": "RLT reproduced the exact-head native HTT PR #1986 build (19,735 targeted and 27,361 full jobs), then isolated a reproducible false rejection in OxiLean and reported issue #9. The PR subsequently merged; the independent checker audit remains partial. Higher Algebra is the next proposed source-correspondence study (RLT-HA-001A), with human readings and machine evidence recorded separately.",
+      "url": "/RLT-HCF/",
+      "status": "HTT native replay PASS · OxiLean issue #9 open · HA-001A proposed",
+      "repositories": [
+        {
+          "name": "RLT report and findings register",
+          "url": "https://github.com/thinkthoughts/rlt-fro/blob/main/RLT-HCF/REPORT.md"
+        },
+        {
+          "name": "Historical HTT evidence",
+          "url": "https://github.com/thinkthoughts/higher-topos-theory/blob/4ed575053dffc1bb1046023291ba54a7f6a54edb/research/rlt-htt-001a/EXACT-HEAD-STOP.md"
+        },
+        {
+          "name": "OxiLean issue #9",
+          "url": "https://github.com/cool-japan/oxilean/issues/9"
+        },
+        {
+          "name": "Higher Algebra fork",
+          "url": "https://github.com/thinkthoughts/higher-algebra"
+        },
+        {
+          "name": "Higher Algebra review guide",
+          "url": "https://github.com/higher-category-formalization/.github/blob/c722ed3d1bf66baf367dbe6fe934555c20ba4afa/profile/REVIEW-HA.md"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-dop-001",
       "title": "Doppio — Independent verification",
       "subtitle": "RLT-DOP-001 · executable reproduction, harness integrity and proof replay",
