@@ -37,6 +37,33 @@
       "accent": "green"
     },
     {
+      "id": "rlt-hassana",
+      "title": "The Reading Level Test of Hassana Labs’ Quantum Circuit Research",
+      "subtitle": "RLT-HASSANA-001 · AI-assisted discovery and circuit-to-theorem correspondence",
+      "description": "RLT-HASSANA-001: 91 released Lean library modules reproduced, six legal fault witnesses checked, and all four circuit effect sets computed at developer level. Exact-distance proof bundles and independent acceptance remain outstanding; noise-placement check A2 retains its registered FAIL.",
+      "url": "/RLT-HASSANA/",
+      "status": "001A/B developer evidence sealed · A2 FAIL retained · full-distance proofs BLOCKED · independent acceptance pending",
+      "repositories": [
+        {
+          "name": "Preregistration",
+          "url": "https://github.com/thinkthoughts/full-distance-bb-lean/blob/6703eb7eb542184498a589510bdf0385cebd9ea3/rlt/RLT-HASSANA-001/PREREGISTRATION.md"
+        },
+        {
+          "name": "Sealed developer results",
+          "url": "https://github.com/thinkthoughts/full-distance-bb-lean/blob/6703eb7eb542184498a589510bdf0385cebd9ea3/rlt/RLT-HASSANA-001/001B/RESULTS.md"
+        },
+        {
+          "name": "Amendment-001",
+          "url": "https://github.com/thinkthoughts/full-distance-bb-lean/blob/6703eb7eb542184498a589510bdf0385cebd9ea3/rlt/RLT-HASSANA-001/AMENDMENT-001.md"
+        },
+        {
+          "name": "Hassana Labs preprint",
+          "url": "https://doi.org/10.5281/zenodo.25296188"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-langlands",
       "title": "The Reading Level Test of the Langlands Program",
       "subtitle": "RLT-LANGLANDS-001A · Foundational language and mathematical correspondence",
