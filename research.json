@@ -6,6 +6,29 @@
   },
   "entries": [
     {
+      "id": "rlt-langlands",
+      "title": "The Reading Level Test of the Langlands Program",
+      "subtitle": "RLT-LANGLANDS-001A · Foundational language and mathematical correspondence",
+      "description": "Independent study beginning with RLT’s own pinned proof kernel and prior research. Registered baseline inventory, source reading, 15 vocabulary terms and a finite modulo-5 character exercise with 16 ordered pairs. Proof implementation follows review of the frozen specification; broader mathematical correspondence is a separate obligation.",
+      "url": "/RLT-LANGLANDS/",
+      "status": "001A registered · execution and independent acceptance pending",
+      "repositories": [
+        {
+          "name": "RLT research registration",
+          "url": "https://github.com/thinkthoughts/rlt/blob/56e5e32a6969fcc744bd78cdfc24c7c5dd208143/research/rlt-langlands-001/001A/PREREGISTRATION.md"
+        },
+        {
+          "name": "Specification and controls",
+          "url": "https://github.com/thinkthoughts/rlt/blob/56e5e32a6969fcc744bd78cdfc24c7c5dd208143/research/rlt-langlands-001/001A/SPECIFICATION.json"
+        },
+        {
+          "name": "Langlands program (orientation)",
+          "url": "https://en.wikipedia.org/w/index.php?title=Langlands_program&oldid=1394263755"
+        }
+      ],
+      "accent": "blue"
+    },
+    {
       "id": "rlt-hcf",
       "title": "The Reading Level Test of Higher Category Formalization’s Open Source Repositories",
       "subtitle": "RLT-HCF · HTT replay and Higher Algebra source correspondence",
