@@ -6,6 +6,37 @@
   },
   "entries": [
     {
+      "id": "rlt-rh",
+      "title": "The Reading Level Test of the Riemann Hypothesis",
+      "subtitle": "RLT-RH-001 · Invariance, projection and formal correspondence",
+      "description": "A structural reformulation of RH as a fixed-point equivalence; 12 frozen Lean statements and 33 amended controls independently replayed. Math Note 01 distinguishes general idempotence from RH-specific invariance. Manuscript v3 accepted by its author; v3 registry replay and publication pending.",
+      "url": "/RLT-RH/",
+      "status": "S6 and S7-R1 accepted within scope · v3 author-accepted · v3 registry VPS replay pending",
+      "repositories": [
+        {
+          "name": "S6 independent acceptance",
+          "url": "https://github.com/thinkthoughts/rlt/blob/deb7485f1ee8e0cc8119ec158bdd59569ef3f939/research/rlt-rh-001/ACCEPTANCE.md"
+        },
+        {
+          "name": "S7-R1 registry acceptance",
+          "url": "https://github.com/thinkthoughts/rlt/blob/deb7485f1ee8e0cc8119ec158bdd59569ef3f939/research/rlt-rh-001/S7-ACCEPTANCE.md"
+        },
+        {
+          "name": "Math Note 01",
+          "url": "https://github.com/thinkthoughts/rlt/blob/deb7485f1ee8e0cc8119ec158bdd59569ef3f939/research/rlt-rh-001/MATH-NOTE-01.md"
+        },
+        {
+          "name": "Manuscript v3 author acceptance",
+          "url": "https://github.com/thinkthoughts/rlt/blob/45953a354ff504c4b35d3345cfaa981c1d6c1eb4/research/rlt-rh-001/V3-ACCEPTANCE.md"
+        },
+        {
+          "name": "Historical preliminary audit",
+          "url": "/RLT-RH-001/"
+        }
+      ],
+      "accent": "green"
+    },
+    {
       "id": "rlt-langlands",
       "title": "The Reading Level Test of the Langlands Program",
       "subtitle": "RLT-LANGLANDS-001A · Foundational language and mathematical correspondence",
