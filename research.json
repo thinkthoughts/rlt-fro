@@ -9,9 +9,9 @@
       "id": "rlt-rh",
       "title": "The Reading Level Test of the Riemann Hypothesis",
       "subtitle": "RLT-RH-001 · Invariance, projection and formal correspondence",
-      "description": "A structural reformulation of RH as a fixed-point equivalence; 12 frozen Lean statements and 33 amended controls independently replayed. Math Note 01 distinguishes general idempotence from RH-specific invariance. Manuscript v3 accepted by its author; v3 registry replay and publication pending.",
+      "description": "A structural reformulation of RH as a fixed-point equivalence; 12 frozen Lean statements and 33 amended controls independently replayed. Math Notes 01 and 02 distinguish selector idempotence, complementary selection and RH-specific invariance. Manuscript v3 accepted and registered; independent VPS regression 414/414 PASS.",
       "url": "/RLT-RH/",
-      "status": "S6 and S7-R1 accepted within scope · v3 author-accepted · v3 registry VPS replay pending",
+      "status": "S6 and S7-R1 accepted within scope · v3 author-accepted and registered · VPS 414/414 PASS",
       "repositories": [
         {
           "name": "S6 independent acceptance",
@@ -32,6 +32,10 @@
         {
           "name": "Historical preliminary audit",
           "url": "/RLT-RH-001/"
+        },
+        {
+          "name": "V3 registry acceptance",
+          "url": "https://github.com/thinkthoughts/rlt/blob/88bef1f5bd471529ec7419f8e7669fe677d42a96/research/rlt-rh-001/V3-REGISTRY-ACCEPTANCE.md"
         }
       ],
       "accent": "green"
